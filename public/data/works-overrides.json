@@ -1,0 +1,11 @@
+{
+  "_doc": "Manual overrides for cases where enrich-works.ts picks the wrong Wikipedia page. Key = workId (slug of title-mediaType, exactly as it appears in works.json). Value = either the Wikipedia article title (string), or { wikiTitle?, annualViews?, note? } for advanced cases (e.g. setting a manual annual-views number when the work isn't on Wikipedia at all). The script re-fetches whenever an entry here changes.",
+
+  "kbc-tv": "Kaun Banega Crorepati",
+
+  "lokah-film": {
+    "wikiTitle": "Lokah Chapter 1: Chandra",
+    "annualViews": 4000,
+    "note": "Manual obscurity bump — Wikipedia shows ~5M views from a viral release window, but it's a regional Malayalam film that reads as quite obscure to most viewers."
+  }
+}

@@ -1,0 +1,2811 @@
+{
+  "episodes": [
+    {
+      "id": "79014e75-c371-4819-bf0c-f7ebed699349",
+      "videoId": "OoViN6no9IY",
+      "youtubeUrl": "https://youtube.com/watch?v=OoViN6no9IY",
+      "title": "Abhishek Upmanyu | Sunil Grover, Hera Pheri and Anurag Kashyap | The Longest Interview Season 3",
+      "guestName": "Abhishek Upmanyu",
+      "publishedAt": "2025-03-29T07:00:07-07:00",
+      "extractedAt": "2026-04-09T12:13:31.625Z",
+      "recommendations": [
+        {
+          "title": "Black Friday",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Black Friday When I saw it, I became so crazy about that movie that when I moved to Mumbai, I had to live in Mahim. I have to live there.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Pieces of a Woman",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "There was a shot of yours where you were saying that look, I will tell you a movie. You don't need to read anything about it. Just dive into it. Watch it now. And the name of your movie was Pieces of a Woman.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Jimmy Carr",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, I think over a period of years he has now developed that because people are not as unique as they think. So, they will hackle and he will say something.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Don Rickles",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Yeah, you know, so it was like, everyone was like, okay, okay, I mean, you can say whatever you want. Yeah, yeah, like at one point, I think Tanmay will scold all of us from today onwards. Tanmay will scold all of us.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Steve Martin",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "One is Steve Martin's tribute to which is who is that? Simon. Simon Garfunkel's main singer's name was who was Simon, right? I think Simon.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Woody Allen",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Another very good one is Woody Allen's which is New York 2002 later, the Oscar one you are talking about? The Moscow one. Yeah, the foot fetish one where like the foot notes one where he... Yes, yes, that one. That one is also very good.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Richard Pryor",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Richard Pryor, I think definitely is probably one of the best. Who are dead. Groucho Marx, Jack Benny, there is one.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Raju Srivastav",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "In India, Raju Srivastav, I think Raju Srivastav is one of the best I think who has ever been. What is your favorite Raju Srivastav bit?",
+          "confidence": 0.9
+        },
+        {
+          "title": "Amanullah Khan",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Oh, Amanullah Khan is my favorite. Of all time, of all comedians. I mean, I liked him a lot. He is also dead. I didn't mention his name. He is the best.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Hera Pheri",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Hera Pheri was the first movie that made me like really laugh out loudly that what is happening? What kind of talks are these that are so funny? Like I lost my mind.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Andhadhun",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Other than that, recently I liked many good movies. I liked Andhadhun a lot.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Khosla Ka Ghosla",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "So Khosla Ka Ghosla is probably one of the funniest, well-made movies. And the nuances of the middle class it has captured. That too in Delhi, and Boman Irani, oh my god, a Parsi playing a Delhi guy, how he did it, it just remains a mystery.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Andaz Apna Apna",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Andaz Apna Apna of course, Hera Pheri, all of them are liked by everyone.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Mr. & Mrs. Khiladi",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What is your favorite Akshay Kumar film? Mr. & Mrs. Khiladi. No, I mean, he started when he was doing comedy. I think he started with that movie. He became funny before that.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Water",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I said, this is what is happening. What is this? After that, I immediately tried to see everywhere how I could rewatch the movie. And there was a screening somewhere. I watched it again.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Fire",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "He said, you have to watch all the movies like Water, Air, Fire, four. Okay, Fire too. What Earth? Earth. Yes, so this trilogy. Earth. What is theirs? Yes, 1998. What is it, man? Okay, yes.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Earth",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "He said, you have to watch all the movies like Water, Air, Fire, four. Okay, Fire too. What Earth? Earth. Yes, so this trilogy. Earth. What is theirs? Yes, 1998. What is it, man? Okay, yes.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Door",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Then I also watched Door. Yes. I got a bit bored with that too. But I think I can watch it now.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Udta Punjab",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I came to Mumbai after watching Udta Punjab. Udta Punjab was also very good. Yes, that was also that. It was a golden period of Bollywood, man. 2007.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Chak De! India",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Chak De! India was there. Taare Zameen Par was there. Welcome was there. Then our Udta Punjab, no, Udta Punjab was later.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Taare Zameen Par",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Chak De! India was there. Taare Zameen Par was there. Welcome was there. Then our Udta Punjab, no, Udta Punjab was later.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Welcome",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Chak De! India was there. Taare Zameen Par was there. Welcome was there. Then our Udta Punjab, no, Udta Punjab was later.",
+          "confidence": 0.9
+        },
+        {
+          "title": "P.K.",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I went to watch PK. Did you wrestle well? Wow, wow, wow, enjoyed watching it. Did you go to watch PK or Dangal? I went to watch PK.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Dangal",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I went to watch PK or Dangal? I went to watch PK. Dangal is very funny.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Dev D",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "And his DJ film, what is it called? Almost Pyaar with DJ. Yes. So you are saying you watch all his movies. Did you watch Almost Pyaar with DJ in the theatre? And I enjoyed it a lot.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Fight Club",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Social Network is first. Then Fight Club, then Seven. Oh, my favorite. Fincher said, right? Sit down, man. That's great.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Se7en",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Social Network is first. Then Fight Club, then Seven. Oh, my favorite. Fincher said, right? Sit down, man. That's great.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Snatch",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "It reminds me of Snatch too. I also really like that movie. That movie is very funny.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Moneyball",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Did you see Moneyball? Oh, you like Moneyball. I love Moneyball. That movie is very good.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Big Short",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "The Big Short is also highly rewatchable. Okay. You are talking about the housing crisis movie. Yes, yes. The one with Ryan Gosling, Steve Carell.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Parasite",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Parasite is my favorite. I think I have watched that at least 10 times. I even bought the storyboard book they published. It's the exact storyboard. I have that book at my center table at home. Whenever I want, I bring it out to look at it. Parasite is my favorite.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Memories of Murder",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "And Memories of Murder is also very good. Oh yes. And filmmakers like it more.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Somewhere",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I will tell you a movie. One of my favorite movies is by Sofia Coppola. Francis Ford Coppola's daughter. Who made The Godfather? Yes. The name of the film is Somewhere.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Social Network",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "That's probably in my top. Top five also. Yeah, The Social Network is a beautiful movie, man. How? How? I watched it in the theater too.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Zen in the Art of Standup Comedy",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "There is one book which is called Zen in the Art of Standup Comedy by J. Senki. Oh, because my favorite is Zen in the Art of Writing.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Embrace the Pause: A Story of Comedy",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "After that, I think there is one book which is called Embrace the Pause: The Tie of Tower of Comedy. That book is very good about how to be a comedian and what you should keep in mind. And especially about pauses, it talks quite well.",
+          "confidence": 0.8
+        },
+        {
+          "title": "How to Kill in Comedy",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "Then there is a book called How to Kill in Comedy by Steve North, which is about developing a comedy character on stage and how to do it and what. That book is very good.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Finding Your Comedy Genius",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "And Adam Bloom's book has come, Finding Your Comedy Genius, which is, I think, the most in-depth book written for a working comedian.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Normal People",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "Did you read Norm's book? Yes, of course. What is it called? Norm McDonald's Memoirs. We heard that. I mean, I heard his audiobook.",
+          "confidence": 0.8
+        },
+        {
+          "title": "All About Me",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "I will recommend one to you. Boman sir recommended it to me. So you might like it. Mel Brooks' book, All About Me. Again, he himself narrated it.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Hitchhiker's Guide to the Galaxy",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "The Hitchhiker's Guide to the Galaxy, so many people told me it's so funny. I read the first chapter, it was very funny. Yes, very funny. Then I couldn't read further.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Catcher in the Rye",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "So that's Catcher in the Rye. I know this about it, that it's dedicated to his mother.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Louie C.K. specials",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "I think after Brian Regan, I walked on the moon, which is a full special. That whole special is tight. I don't think there is any special tighter than that. In the entire history of comedy, I don't think there is anything as tight and as airtight.",
+          "confidence": 0.9
+        },
+        {
+          "title": "9/11 jokes",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "There is one bit between the two towers, going down. One is 9/11 deniers. Correct. One is when he goes on Rogan and tells Rogan that turn on the TV, God, I'm not... Yeah. One is Half a 9/11. Yes. Each one of these is genius.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Dave Chappelle specials",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "It's like too much. I understand, but why are you so bothered? So much after you're getting million-dollar specials. You're earning millions of dollars. You're at the top of the top. So I don't know what kind of trolling is affecting you that much.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Barry",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "Barry, no doubt, one of my favorites. The way it gets better with every season. That bike sequence, yeah, yeah. Even the fourth season when it starts and when she has become a star and the way they shot the whole thing.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Master of None",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "Master of None, Season 2. Oh yes, that was also very good. Master of None Season 2 was also very good. Yeah, yeah. And then it gets better in Season 3.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Succession",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "Did you watch Succession? Yes, I did. How did you like it? It was good. I liked it a lot. The whole plot is very good.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Crashing",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Did you watch Crashing? Pete Holmes' one. What's his name? I watched the first season of Pete Holmes. How did you find it? I found it good.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Modern Love",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "Then the second thing that made me cry after that John thing was an episode in Modern Love. Where there is a gay couple trying to adopt a kid and then it finally happens for them.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Super Boys of Malegaon",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I watched Super Boys of Malegaon recently. And in the end, I felt a little emotional. I said, it made me cry. It made me cry, poor thing. What is happening?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Varun Grover",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "My favorite comedian in India is Varun Grover. I think only because his point of view is very original or very unadulterated by other comedy influences.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Tarang Hardikar",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "There is this guy Tarang Hardikar. Tarang Tarang. Man, I find him very funny these days. Very funny. Tarang is amazing.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Daniel Kitson",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "There are a couple of comedians I think people should discover. If you get into stand-up because they are not easily available. One is Daniel Kitson. I don't know if a lot of people have heard about him.",
+          "confidence": 0.8
+        },
+        {
+          "title": "James Acaster",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "James Acaster is my current favorite comedian. That banana one? Yes. She goes, oh, we are given free bananas today. The banana turned to leave. She goes, wait a second. I said, given free bananas. I didn't say all the bananas are free.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Stewart Lee",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "You should watch Stewart Lee. I think he is a very good comedian. Start with a special called If You Prefer a Milder Comedian, and then there is a special called Carpet Remnant World.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Andrew Schulz",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I don't even like Andrew Schulz. I don't like anything about him. I don't like his work, I don't like his podcast, I don't like his face, I don't like his mustache, I don't like his hair. I hate his wife and children too.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Louis C.K.",
+          "mediaType": "other",
+          "relationType": "influence",
+          "evidenceSnippet": "Then I stole something from Louis. Someone stole something from Stuart Lee. So stealing like this, I realized that nothing is happening. I have to do my own.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Louie",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "Which is your favorite show by a comedian where they are playing themselves? Like the Louie one, that genre. I think Louie, Louie just takes it. Yeah, yeah, yeah. There is nobody.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Jailbirds",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "I watched Jailbirds recently. And in the end, I felt a little emotional. I said, it made me cry. It made me cry, poor thing. What is happening?",
+          "confidence": 0.6
+        },
+        {
+          "title": "Aakash Gupta",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, Aakash Gupta, a comedian, him and I, we don't talk normally. We only talk about Khosla Ka Ghosla. Both of us like this movie so much.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Amit Tandon",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I call Amit Tandon, Amit sir. I call Mahip Singh, Mahip sir.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Mahip Singh",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I call Amit Tandon, Amit sir. I call Mahip Singh, Mahip sir.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Conan O'Brien",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "But Conan comes really close because Conan is funny in himself. I think Conan's other things, apart from his interviews. Oh man, genius.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Craig Ferguson",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Craig Ferguson, I think is, he's my favorite at the top. But Conan comes really close because Conan is funny in himself.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Hot Ones",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "I know you know about it. It's going to happen with you people, you don't know what real danger looks like anymore. Man, he finished it. I haven't seen a podcast at that level in the history of podcasts.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Bobby Lee",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bobby Lee also came on it. And like he pretended he pooped. No, and everyone was like, he really pooped? Because there's a 1% chance Bobby might actually do it. There's no big deal.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Theo Von",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "His podcast I like the most among all the podcasters, Tom Segura, Andrew Schulz, all these guys, Theo Von for me is the best. I like him the most.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Tim Dillon",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "I think Tim Dillon is also a comedian. I don't know if people have heard about him. He is one of the best. But you can't find him easily. You have to download a separate app which is called Bandcamp or something.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Impeccable Theory of the Privileged",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "He has two albums. One is Welton Shang, which is a German word, and the other is The Impeccable Theory of the Privileged. These two albums are very good.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Interminable Suicide of Gregory Church",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "And he has a storytelling show which is called The Interminable Suicide of Gregory Church.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Tarkovsky",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "He has that style, you know, that film feel. He has that. Yes, actually, man. I mean, she has been in the film industry for like 30 years now.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Mel Brooks",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "Mel Brooks' book, All About Me. Again, he himself narrated it. So, I have a very big bias towards audiobooks where the narrator is the author.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Eddie Murphy",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I think he has that diversity that I feel as a writer, actor, comedian, like you have in performing arts.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Bill Hader",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "He has that diversity that I feel as a writer, actor, comedian, like you have in performing arts.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Pete Holmes",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "I watched the first season of Pete Holmes. How did you find it? I found it good. But I didn't want to engage in that because that world was very familiar to me.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Jack Benny",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Richard Pryor, I think definitely is probably one of the best. Who are dead. Groucho Marx, Jack Benny, there is one.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Groucho Marx",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Richard Pryor, I think definitely is probably one of the best. Who are dead. Groucho Marx, Jack Benny, there is one.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Comedy Circus",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "I have watched all of it. Comedy Circus. Yes. I watched it for quite some time.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Kiku Sharda",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kiku Sharda, Bharti, Sudesh, Krishna and Sunil Grover. Sunil Grover is probably, yeah, the best out of these. Then Sudesh Lahiri and Bharti. And then Krishna and Kiku. Yes, like that.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Bharti Singh",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kiku Sharda, Bharti, Sudesh, Krishna and Sunil Grover. Sunil Grover is probably, yeah, the best out of these. Then Sudesh Lahiri and Bharti. And then Krishna and Kiku. Yes, like that.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Sudesh Lehri",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kiku Sharda, Bharti, Sudesh, Krishna and Sunil Grover. Sunil Grover is probably, yeah, the best out of these. Then Sudesh Lahiri and Bharti. And then Krishna and Kiku. Yes, like that.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Krushna Abhishek",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kiku Sharda, Bharti, Sudesh, Krishna and Sunil Grover. Sunil Grover is probably, yeah, the best out of these. Then Sudesh Lahiri and Bharti. And then Krishna and Kiku. Yes, like that.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Sunil Grover",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kiku Sharda, Bharti, Sudesh, Krishna and Sunil Grover. Sunil Grover is probably, yeah, the best out of these. Then Sudesh Lahiri and Bharti. And then Krishna and Kiku. Yes, like that.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Koffee with Karan",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Let's talk about Indian TV. Let's talk a bit about Koffee with Karan. Rank in order of... you decide the order. I'll give you five names.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Amitabh Bachchan",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "What is your favorite Sunil Grover character? The way he has done Amitabh Bachchan. And Salman, he did Salman recently. That's both, you use both.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Salman Khan",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "What is your favorite Sunil Grover character? The way he has done Amitabh Bachchan. And Salman, he did Salman recently. That's both, you use both.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Shah Rukh Khan",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And the jokes are very good. You know Rani Mukerji. And if you deny something, you become Rani Mukerji. Facial expressions. And if anyone wants to know what the real laughter of Shah Rukh Khan and Salman Khan is, you will get to know in that.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Rani Mukerji",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And the jokes are very good. You know Rani Mukerji. And if you deny something, you become Rani Mukerji. Facial expressions. And if anyone wants to know what the real laughter of Shah Rukh Khan and Salman Khan is, you will get to know in that.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Mashhoor Gulati",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And when Mashhoor Gulati comes and everyone sits. Yes. So when he speaks English.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Arjun Kapoor",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I mean, when I was starting comedy, we used to think we had to write all the bits like this. This is what comedy writing should be. And every bit I will write like this, it should be tight, tight, tight.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Zakir Khan",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "So then I realized, you know what? I should just accept who I am now. It's fine. I can't fight what's happening. I said, this is it. Now let's see what happens with this. You can't change your image in front.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Arjan Bajwa",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I think the first movie that made me feel like, okay, I should watch filmmaking properly. Black Friday. When I saw it, I became so crazy about that movie that when I moved to Mumbai, I had to live in Mahim.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Pawan Malhotra",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And Pawan Malhotra in it, man, what acting? Man, what acting? Even Gajraj and how good are they in it?",
+          "confidence": 0.9
+        },
+        {
+          "title": "Gajraj Rao",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And Pawan Malhotra in it, man, what acting? Man, what acting? Even Gajraj and how good are they in it?",
+          "confidence": 0.9
+        },
+        {
+          "title": "Anurag Kashyap",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "From then on, Anurag Kashyap, I said, man, whatever this guy makes, I will watch everything.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Preity Zinta",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "My references are Preity Zinta. I will talk to you about Chandigarh, man. Oh, Chandigarh, I went crazy about it.",
+          "confidence": 0.9
+        },
+        {
+          "title": "John Oliver",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "I was watching an episode of John Oliver when the George Floyd incident happened. And at the end, a black woman says a lot of things, her social monologue is so powerful.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Dave Chappelle",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I felt like, why are you so bothered? So much after you're getting million-dollar specials. You're earning millions of dollars. You're at the top of the top.",
+          "confidence": 0.8
+        },
+        {
+          "title": "George Floyd incident",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I was watching an episode of John Oliver when the George Floyd incident happened. And at the end, a black woman says a lot of things, her social monologue is so powerful.",
+          "confidence": 0.7
+        },
+        {
+          "title": "8:46",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Dave Chappelle. That was also very, very powerful. Yeah, that was quite powerful. But I didn't cry that much in it.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Troy Story",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I said, wow, what happened? What is happening? It's like, it's like we have to go back to walking on four legs. We stood up. We made a pole. That thing which was close to life.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Health Anxiety",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "The health anxiety special. I can still stand by that and it's a good representation of what I was at that time.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Cryotherapy",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I have done cryotherapy. I have done all the therapies.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Red Light Therapy",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I have done cryotherapy. I have done all the therapies. I have done all the therapies. Red light therapy, I have done all of them.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Ike",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "That's Ike. Ike. The Hindi version of Ike. Work. Work. If you don't work, your body breaks down.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Airbnb",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "And outside of Airbnb, what are the places? So there's a website called One Fine Stay. I don't know if it's just nice houses. All over the world.",
+          "confidence": 0.7
+        },
+        {
+          "title": "One Fine Stay",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "So there's a website called One Fine Stay. I don't know if it's just nice houses. All over the world.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Hollywood",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "And there were horses in the house. Horses. The owner of the house had horses. Now, man, I was stuck there alone. I said, what will I do here alone? Man, I'm getting bored.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sofia Coppola",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I will tell you a movie. One of my favorite movies is by Sofia Coppola. Francis Ford Coppola's daughter. Who made The Godfather? Yes.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Godfather",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Sofia Coppola. Francis Ford Coppola's daughter. Who made The Godfather? Yes.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Fincher",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "My Fincher favorite is Social Network first, then Fight Club, then Seven. Oh, my favorite. Fincher said, right? Sit down, man. That's great.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Lit School",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "You can experience challenge-based learning at The LIT School, Bangalore. To know more about them, we have put their links in the description.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Audible",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "You can get Audible free for 2 months by clicking on this link in the description. And please do click on it.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Farmley",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "Farmley sends these beautiful hampers for the guest this time. You should definitely check out Farmley.",
+          "confidence": 0.8
+        }
+      ]
+    },
+    {
+      "id": "fa3b8627-ebfa-456f-b144-5be3fc1a0ff2",
+      "videoId": "rvCBCxXmFjg",
+      "youtubeUrl": "https://youtube.com/watch?v=rvCBCxXmFjg",
+      "title": "Karunesh Talwar | Game of Thrones, Gangs of Wasseypur and Fahadh Faasil | The Longest Interview S3",
+      "guestName": "Karunesh Talwar",
+      "publishedAt": "2025-05-17T07:00:06-07:00",
+      "extractedAt": "2026-04-09T12:28:24.502Z",
+      "recommendations": [
+        {
+          "title": "Baby Driver",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "You know, baby driver, I find that movie to be very shoddy. Like, that's the first line of our precap. It's a movie where the character is driving a car while listening to music. Then there's a lot of action, and that's it. What's the story? Who should I feel bad for? Whose side should I be on? What's the redemption arc?",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Tree of Life",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "They showed a tree for two and a half hours with voiceovers coming in with distorted audio. I was like, what is this, man? What is the point of this?",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Harry Potter and the Goblet of Fire",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Did you put your name into the Goblet of Fire, Harry? he asked calmly. No, said Harry. Dumbledore said calmly. You know, if this was in the movie, how would you read this line? Did you put your name into the Goblet of Fire, Harry? This was the movie where they changed Dumbledore, wasn't it? In the third one, sorry. But in the fourth one, he went completely mad. He became completely insane, that Dumbledore, man. I was like, what is he doing?",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Inglourious Basterds",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "So my favorite movie of all time is Inglourious Basterds. Like, what a movie, man. The enjoyment I got from watching that character take so many bullets, the feeling I got that, yeah, yeah, what about the rest of you? What are your voices? How can you professionally do this? How?",
+          "confidence": 0.9,
+          "creator": "Quentin Tarantino"
+        },
+        {
+          "title": "Delhi Darlings",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Delhi Darlings. It's about Delhi housewives who are very rich, and you won't be able to decide if they are spending their money or their time more uselessly. Like, which of their habits is more unhealthy? Are their interpersonal relationships more toxic, or are their opinions on the world? It's a massive, like, it's a very fascinating insight into how certain people think, right?",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Dubai Bling",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Dubai Bling is Delhi Darlings on steroids, because it's Dubai now. Like, so the showing off and the materialism and that culture is at another level now.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Real Housewives of Beverly Hills",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Oh dude. If you have ever seen, like, all their problems, all their problems are not problems. They don't even exist. And they have taken these problems so seriously that when actual problems arise, they completely fall apart because one hair moves here to here, they go crazy.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Raja Hindustani",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What's your earliest movie-watching memory? I think Raja Hindustani, Hum Hain Rahi Pyar Ke, those Aamir Khan movies. I was a big Aamir Khan fan when I was growing up.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Hum Hain Rahi Pyar Ke",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What's your earliest movie-watching memory? I think Raja Hindustani, Hum Hain Rahi Pyar Ke, those Aamir Khan movies. I was a big Aamir Khan fan when I was growing up.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Dumb and Dumber",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What are some of your favorite comedy films? Dumb and Dumber as a kid was one of my favorites. I used to love Superbad as a teenager.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Superbad",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What are some of your favorite comedy films? Dumb and Dumber as a kid was one of my favorites. I used to love Superbad as a teenager.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Hera Pheri",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "What's your favorite Priyadarshan film? Hera Pheri. Hera Pheri is leagues ahead of everything else. Hungama, Hulchul, all those are there, but I haven't seen anything like Hera Pheri.",
+          "confidence": 0.9,
+          "creator": "Priyadarshan"
+        },
+        {
+          "title": "Hungama",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "In India, obviously, Hera Pheri, Hungama, Hulchul. To be honest, I haven't watched as much as you would imagine I have.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Hulchul",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "In India, obviously, Hera Pheri, Hungama, Hulchul. To be honest, I haven't watched as much as you would imagine I have.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Meri Bhains Ko Anda Kyun Mara",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "But there was a show that used to come on TV that I used to binge-watch, and its name was Meri Bhains Ko Anda Kyun Mara? I mean, after so many years, you heard this name, right?",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Khosla Ka Ghosla",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I really like Khosla Ka Ghosla. I really like Oye Lucky! Lucky Oye!",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Oye Lucky! Lucky Oye!",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I really like Khosla Ka Ghosla. I really like Oye Lucky! Lucky Oye!",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Welcome",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "No Entry. I watched all these when they came out. And I still really like Welcome. So yeah, these are the ones I watched and enjoyed.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "No Entry",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "No Entry. I watched all these when they came out. And I still really like Welcome. So yeah, these are the ones I watched and enjoyed.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Padosan",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I was a huge fan of Padosan. Padosan is one of those movies that as a kid, I was watching it every day. There was a phase when I was watching it every day during lunch.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Barry",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "TV shows? Barry, to a certain extent. Louie, obviously. Like, is my favorite TV comedy that I have ever seen.",
+          "confidence": 0.8,
+          "creator": "Bill Hader"
+        },
+        {
+          "title": "Louie",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "TV shows? Barry, to a certain extent. Louie, obviously. Like, is my favorite TV comedy that I have ever seen.",
+          "confidence": 0.9,
+          "creator": "Louis C.K."
+        },
+        {
+          "title": "Trailer Park Boys",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "Trailer Park Boys is a show that's set in Halifax in Canada. I think where there's just a bunch of like four absolute morons trying to get rich. Like, that's the premise of the show.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Hacks",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "There's a show called Hacks, which is also based on comedy. It's about an aging comedian who hires a young writer. And the differences in their viewpoints and ideologies, and the conflicts that arise because of that, are what it's about.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "The Good Place",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "The Good Place is a show that I absolutely loved. What else in comedies? Parks and Recreation.",
+          "confidence": 0.9,
+          "creator": "Michael Schur"
+        },
+        {
+          "title": "Parks and Recreation",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "The Good Place is a show that I absolutely loved. What else in comedies? Parks and Recreation.",
+          "confidence": 0.9,
+          "creator": "Michael Schur"
+        },
+        {
+          "title": "The Man on the Inside",
+          "mediaType": "tv",
+          "relationType": "recommended",
+          "evidenceSnippet": "And another show by Michael Schur recently, which perhaps not many people have seen, but it was endearing and heartwarming and funny throughout, and in the end, it made me cry like a child. It's called The Man on the Inside. I would really recommend that show.",
+          "confidence": 0.8,
+          "creator": "Michael Schur"
+        },
+        {
+          "title": "Interstellar",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "But my point is that I like art that tells you what it is. This is what I am, enjoy. You know, don't, I don't like room for interpretation. Like, you know, maybe because I'm too stupid to interpret what's going on. But sometimes that thing is used as a cop-out. Like, there are some rare moments where I'm like, I really liked Interstellar as a movie. Also because I'm a space nerd. And also because the end really got me.",
+          "confidence": 0.8,
+          "creator": "Christopher Nolan"
+        },
+        {
+          "title": "The Pianist",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "You know, you must have liked The Pianist. [Laughter] You're doing that talk show thing, right? Like, where a comedian has a bit, and they plug it in, like, do you like your aunt's son? That's a very strange question to ask. How do you know I had thoughts about him?",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Gangs of Wasseypur 2",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "So, which came first, Krrish or Avatar? No one gives a [censored] about the first one. So I don't care about Krrish. Why should I watch the sequel? James Cameron has said he is dedicating the next 10 years to Avatar. He said this a long time ago. But I, from Avatar 1 itself, you didn't hold me. That's the thing. So, why would I? He didn't say, like, I'm showing this, and that. And that Awkward thing that came out. Like, I'm a very strong hater of that movie. Like, I didn't watch the second one because I could tell from afar that it's that VFX and all that stuff they made. That it's not in that zone. I'd rather play the video game. But I can't watch the movie. Sorry, I interrupted you. No, no, it's that only. The overconfidence and the elitism you have. We'll make six parts of this. Season 2 renewed before the second release, you know. Bro, you didn't get us in the first half. Gangs of Wasseypur 2 came first or Inglourious Basterds came first? Inglourious Basterds. Then the Gangs of Wasseypur 2. That's my favorite Bollywood film of all time. Gangs of Wasseypur. That's it. It's like going to a movie is like a party, it's like a carnival, like a feeling. It's like there was everything, and I loved it. You know, everything I went to, everything I tried, everything I saw, it immersed me completely. Like Gangs of Wasseypur is one of those, like, mind-blowing pieces of art where I'm like, I haven't seen anything like it.",
+          "confidence": 0.9,
+          "creator": "Anurag Kashyap"
+        },
+        {
+          "title": "Avatar",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, which came first, Krrish or Avatar? No one gives a [censored] about the first one. So I don't care about Krrish. Why should I watch the sequel? James Cameron has said he is dedicating the next 10 years to Avatar. He said this a long time ago. But I, from Avatar 1 itself, you didn't hold me.",
+          "confidence": 0.7,
+          "creator": "James Cameron"
+        },
+        {
+          "title": "Krrish",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, which came first, Krrish or Avatar? No one gives a [censored] about the first one. So I don't care about Krrish. Why should I watch the sequel?",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Aavesham",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I recently heard about Fahadh Faasil from Upmanyu and he told me so much and kept telling me, so I watched Aavesham and I really enjoyed it. It was a great film. Again, it's Indian, it's mainstream. Yeah, it's entertaining. What is it? It's just entertaining. That's what I like.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Hogi Pyar Ki Jeet",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Like, I was watching Hum Hain Rahi Pyar Ke every day. And you know, we recently talked about this, so what did I do yesterday for the research for this episode? I knew there were many. Yesterday I sat down and watched Hum Hain Rahi Pyar Ke.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Dil Chahta Hai",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I don't know what underrated but there are a couple of films where he does funny things very likably. Namely Dil Chahta Hai, Rang De Basanti, Raja Hindustani to a certain extent, Hum Hain Rahi Pyar Ke to a certain extent. There was a certain freshness about his way of being funny.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Rang De Basanti",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I don't know what underrated but there are a couple of films where he does funny things very likably. Namely Dil Chahta Hai, Rang De Basanti, Raja Hindustani to a certain extent, Hum Hain Rahi Pyar Ke to a certain extent. There was a certain freshness about his way of being funny.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Andaz Apna Apna",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Andaz Apna Apna, yeah, obviously. That's, you know, but again, it's one of those things that when I was in college, everyone was saying, watch it, so I watched it and enjoyed it a lot. And now I only vaguely remember it.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Perks of Being a Wallflower",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "And the ones that I remember are movies I got so obsessed with that I watched them 15, 20, 20 times. I must have watched Inglourious Basterds 25-30 times by now. I've watched Perks of Being a Wallflower quite a lot because it, I really related with the title. Not the title character, but the main character in that film, the protagonist.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Whiplash",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "I loved that film. I had a great time watching it. Although obviously, I know it's about, you know, the tutor's toxic methods and all that. No, everyone doesn't consider it toxic. You know, the more I read about it, it's like, you know, the mentor and the student relationship. It kind of decides how successful you will be from a capitalistic standpoint.",
+          "confidence": 0.8,
+          "creator": "Damien Chazelle"
+        },
+        {
+          "title": "The Dictator",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I think that's the first scene of Like, it's one of the greatest when cinema peaks. It's a short film in itself. You are shring enemies of the state, are you not? Yes, you shring them on Any fly. What's on you? It is unbelievable. It is flawless.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "A Song of Ice and Fire",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "A Song of Ice and Fire, Harry Potter. Both those series are like, the first things that come to mind. You know, again, one of those things where I got obsessively into both of them. I'm a huge nerd of both universes, and all the books, in the case of A Song of Ice and Fire, I've read more than five to seven times.",
+          "confidence": 0.9,
+          "creator": "George R.R. Martin"
+        },
+        {
+          "title": "Harry Potter",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "A Song of Ice and Fire, Harry Potter. Both those series are like, the first things that come to mind. You know, again, one of those things where I got obsessively into both of them. I'm a huge nerd of both universes, and all the books, in the case of A Song of Ice and Fire, I've read more than five to seven times.",
+          "confidence": 0.9,
+          "creator": "J.K. Rowling"
+        },
+        {
+          "title": "Harry Potter and the Order of the Phoenix",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "But even later, when I read, there's a very specific portion that I completely omit, which one, which one, which one, which one, which one? The one where they go with Madam Maxime to offer gifts to the giants and all that. I'm like, I don't want to know all this, man. Just get to the story quickly. What happened to Harry? That's a big portion in the middle where I think Hagrid and Madam Maxime go to appease the giants and all that. So yeah, I really liked The Half-Blood Prince book. That's a terrific book.",
+          "confidence": 0.8,
+          "creator": "J.K. Rowling"
+        },
+        {
+          "title": "Harry Potter and the Half-Blood Prince",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "But even later, when I read, there's a very specific portion that I completely omit, which one, which one, which one, which one, which one? The one where they go with Madam Maxime to offer gifts to the giants and all that. I'm like, I don't want to know all this, man. Just get to the story quickly. What happened to Harry? That's a big portion in the middle where I think Hagrid and Madam Maxime go to appease the giants and all that. So yeah, I really liked The Half-Blood Prince book. That's a terrific book.",
+          "confidence": 0.9,
+          "creator": "J.K. Rowling"
+        },
+        {
+          "title": "Heidi",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "So, like, when I was a kid, I was really into books. In fact, I got so obsessed with books, like there was a book called Heidi, written by Johanna Spyri, or Johanna, I don't know how to pronounce it. But there was a TV show of it, a cartoon that I used to watch. And I was really, I found it a very moving story. So I told my mom, I want the book.",
+          "confidence": 0.9,
+          "creator": "Johanna Spyri"
+        },
+        {
+          "title": "The Illustrated Classics",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "I really got into it. And this is a credit to my mother. She's a reader, and she got me into this. Remember the Illustrated Classics used to come. One side had a picture of that scene, and the other side had the text, right? So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "The Three Musketeers",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Alexandre Dumas"
+        },
+        {
+          "title": "Twenty Thousand Leagues Under the Sea",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Jules Verne"
+        },
+        {
+          "title": "Around the World in 80 Days",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Jules Verne"
+        },
+        {
+          "title": "Jane Eyre",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Charlotte Brontë"
+        },
+        {
+          "title": "Moby Dick",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Herman Melville"
+        },
+        {
+          "title": "Robinson Crusoe",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So all the classics, like The Three Musketeers, Twenty Thousand Leagues Under the Sea, Around the World in 80 Days, Jane Eyre, Moby Dick, Robinson Crusoe, on which Cast Away was based. All these books, I have read them all.",
+          "confidence": 0.8,
+          "creator": "Daniel Defoe"
+        },
+        {
+          "title": "The Hound of the Baskervilles",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "And that's how I was introduced to Sherlock Holmes, because The Hound of the Baskervilles, which is my favorite Sherlock Holmes book, I think it came as an Illustrated Classic, and I read it. After that, I read all the Sherlock Holmes books.",
+          "confidence": 0.9,
+          "creator": "Arthur Conan Doyle"
+        },
+        {
+          "title": "Mallory Towers",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So, after reading Harry Potter, I started reading books of that template, like books about children in boarding schools and all those girls' stories that happen in girls' boarding schools. I was like, okay, girls' stories will do. I don't even need to relate to them. I'll read this too. So, Mallory Towers, St. Clare's, Enid Blyton's books, The Famous Five, Secret Seven. I started all these after reading Harry Potter.",
+          "confidence": 0.8,
+          "creator": "Enid Blyton"
+        },
+        {
+          "title": "St. Clare's",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So, after reading Harry Potter, I started reading books of that template, like books about children in boarding schools and all those girls' stories that happen in girls' boarding schools. I was like, okay, girls' stories will do. I don't even need to relate to them. I'll read this too. So, Mallory Towers, St. Clare's, Enid Blyton's books, The Famous Five, Secret Seven. I started all these after reading Harry Potter.",
+          "confidence": 0.8,
+          "creator": "Enid Blyton"
+        },
+        {
+          "title": "The Famous Five",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So, after reading Harry Potter, I started reading books of that template, like books about children in boarding schools and all those girls' stories that happen in girls' boarding schools. I was like, okay, girls' stories will do. I don't even need to relate to them. I'll read this too. So, Mallory Towers, St. Clare's, Enid Blyton's books, The Famous Five, Secret Seven. I started all these after reading Harry Potter.",
+          "confidence": 0.8,
+          "creator": "Enid Blyton"
+        },
+        {
+          "title": "Secret Seven",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "So, after reading Harry Potter, I started reading books of that template, like books about children in boarding schools and all those girls' stories that happen in girls' boarding schools. I was like, okay, girls' stories will do. I don't even need to relate to them. I'll read this too. So, Mallory Towers, St. Clare's, Enid Blyton's books, The Famous Five, Secret Seven. I started all these after reading Harry Potter.",
+          "confidence": 0.8,
+          "creator": "Enid Blyton"
+        },
+        {
+          "title": "Fahrenheit 451",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "You should read Fahrenheit 451. It's a book by my favorite author, Ray Bradbury. You should also listen to its audiobook on Audible. It's about a world where the government burns books so that people don't read more. So the firefighters don't come to extinguish fires. They come to start them. That's crazy.",
+          "confidence": 0.8,
+          "creator": "Ray Bradbury"
+        },
+        {
+          "title": "The Hitchhiker's Guide to the Galaxy",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "I recently read the first book of The Hitchhiker's Guide to the Galaxy. Amazing. Like, again, hilariously and endlessly fascinating. I really enjoyed that too. So that's another recommendation.",
+          "confidence": 0.9,
+          "creator": "Douglas Adams"
+        },
+        {
+          "title": "Attitude: The Secret of Stand-Up Comedy",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "There's a book called Attitude: The Secret to Stand-Up Comedy, which unlocked a lot of things for us that we either subconsciously understood or didn't understand at all. That's one book I really like.",
+          "confidence": 0.8,
+          "creator": "Greg Dean"
+        },
+        {
+          "title": "I'm Dying Up Here",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "There's a book called I'm Dying Up Here, which also has a show based on it. I haven't seen the show. But that book, man, it is so inspiring. And it's like, you know, that feeling you get that for us to be able to do this, people have made immense sacrifices in the past. Like, respect what they have put into this craft, you know, and understand what a privilege it is to be able to do comedy right now. Like, it has a very deep insight into that book.",
+          "confidence": 0.8,
+          "creator": "William Knoedelseder"
+        },
+        {
+          "title": "The Rosie Project",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "So, I recently finally read a book after a long time called The Rosie Project, which I really loved. It's a very funny book. It's about a neurodivergent character who has Asperger's. What is Asperger's? I don't know exactly myself.",
+          "confidence": 0.9,
+          "creator": "Graeme Simsion"
+        },
+        {
+          "title": "Normal Gossip",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "One of my favorite podcasts, which my girlfriend actually introduced me to, is called Normal Gossip. Because I really like laughing at other people's misfortunes. That's why I watch reality TV so much. So, Normal Gossip is basically people anonymously sending in stories about what happened at their workplace? What happened in their building? Who cheated on whom? Who broke whose heart?",
+          "confidence": 0.9,
+          "creator": "Kelsey McKinney"
+        },
+        {
+          "title": "All T R U",
+          "mediaType": "podcast",
+          "relationType": "discussed",
+          "evidenceSnippet": "Theo Von's podcast, All T R U. Me, because of like recent developments and everything. There's a lot of hate that he's also getting, a lot of it justified as well. What recent? Oh, he platformed Trump. He turned out to be a super, like, Trump guy.",
+          "confidence": 0.7,
+          "creator": "Theo Von"
+        },
+        {
+          "title": "Tuesday's With Stories",
+          "mediaType": "podcast",
+          "relationType": "discussed",
+          "evidenceSnippet": "He has a podcast. What is it called? It's a podcast with Mark Normand called Tuesdays with Stories. Is it? What is it? It's a very insider comedy podcast. You know, they talk about their gigs. Anything. They talk about things. They talk about watching a movie, working on some material. This joke bombed there, it worked there.",
+          "confidence": 0.8,
+          "creator": "Mark Normand"
+        },
+        {
+          "title": "The Comedian's Comedian",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "So, I would really recommend this podcast to all comedians. Everyone knows it, but it's called The Comedian's Comedian by Stuart Goldsmith. It's a very insider comedy podcast. It only talks about comedy. So I really like that.",
+          "confidence": 0.9,
+          "creator": "Stuart Goldsmith"
+        },
+        {
+          "title": "Ek Ladhi Paav",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "I recently started listening to an Indian podcast, Ek Ladhi Paav. Siddharth Shetty and Tushar Pujari, two comedians, do this podcast. And it's so unpretentious, so honest, so entertaining. Plus, Sudha Murty, she's so poor, man. That poor thing. They always say, 'We are very simple.' 'I once wanted to travel by local train.' 'I told Murthy to buy all the attention for me.'",
+          "confidence": 0.8,
+          "creator": "Siddharth Shetty"
+        },
+        {
+          "title": "Food, Inc.",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "I was really moved by watching Food, Inc. when I was in my late teens. Food, Inc. is a documentary about animal cruelty, about the meat industry, about chemicals in food and stuff like that.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Home-made Goan Fish Curry Rice",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "One is, I can't believe it. I've gatekept this place a lot, and I want it to be a small business. I want them to do well. That's why I'm saying it. But I don't want more people to come because it's a place very close to my heart. Home-made Goan Fish Curry Rice is the name of the place, and they serve home-made Goan fish curry rice. That's it. It's an uncle's house. And outside, there are six tables, plastic chairs. Go and eat. Man, that's my favorite restaurant in the world.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Petisco",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Apart from that, Grums, Petisco. Petisco is probably consistently my favorite restaurant in Goa. Very close to Grums. Like, both are very neck and neck. No, no, close in terms of quality. Petisco is in Panjim. That's it. That's it, Tattaki Sarva. All three are in Panjim. Petisco, Tattaki Sarva. That's it. I think those are the top five. The rest have some good dishes.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Tattaki Sarva",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Apart from that, Grums, Petisco. Petisco is probably consistently my favorite restaurant in Goa. Very close to Grums. Like, both are very neck and neck. No, no, close in terms of quality. Petisco is in Panjim. That's it. That's it, Tattaki Sarva. All three are in Panjim. Petisco, Tattaki Sarva. That's it. I think those are the top five. The rest have some good dishes.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Joseph's Bakery",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "In bakeries, Joseph's Bakery is one that's very homestyle, everything is like ₹30, ₹40. That kind of thing. Oh, it's amazing, man. It's amazing. That's also nearby, in Mapusa. So, yeah, if you want to get knocked out, I can press a few buttons on my phone.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "Cherrapunji",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "In India, man, um, I really liked the Northeast. Give me genuine recommendations for the Northeast. From where? I really enjoyed Cherrapunji. Is that the place where it rains the most? Yes, yes. And man, we stayed in a hotel where there were cottages, and next to the cottages, there were just gorges and gorges. So, like, there's a cottage, then a gorge, then another cottage, then a gorge, and there are clouds in the gorge.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Shillong",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "Then I went to Shillong. These are the only two places I've been to in the Northeast. But it felt like I had seen the trailer of a very amazing movie, and now I have to go back.",
+          "confidence": 0.8,
+          "creator": ""
+        },
+        {
+          "title": "New Zealand",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "I would just suggest that if you get one chance to travel in your life, go to New Zealand. In my opinion, like, anybody watching this, like, no, it's a breathtaking place. Go to New Zealand, get a rental car, and see the whole country in 15 days.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Rome",
+          "mediaType": "other",
+          "relationType": "favorite",
+          "evidenceSnippet": "And my favorite city in the world is Rome. I would love to go back there. I only spent five or six days there. But man, like, there's a Gucci showroom right next to where Julius Caesar got stabbed. You know, there's a guy selling gelato, and then there's, you know, like, Mussolini gave a speech here. You know, I'm like, what kind of city is this? It's the newest old city I've ever seen in my life. And the food was just breathtaking. So yeah.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "La Vecchia Roma",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "But a recommendation for Rome. Like, you know how they say, 'When in Rome.' There's a suburb in Rome called Monti. It's not a tourist area. Monti, Monti. M-O-N-T-I. Okay? It's not a tourist area, and there's a restaurant there called La Vecchia Roma. Okay? You couldn't get reservations online when I went, at least. I don't know now. It opens around 12:00 or 12:30. You have to line up from 12:30. If you get lucky, you get in.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Half-Life 2",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "Yes. 500% yes. With every atom of my body, I would recommend Half-Life 2. When did it come out? Half-Life 1 came in 1999. Half-Life 2 came in 2004, and they changed the gaming industry forever.",
+          "confidence": 0.9,
+          "creator": ""
+        },
+        {
+          "title": "Half-Life: Alyx",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Then in 2019, Half-Life: Alyx game, which was the VR game. So, these Valve, their production company, they make innovation-based games. Like, we'll only bring new technology when we make a game. So they are not making them. They say that such technology doesn't exist. They are in their own world.",
+          "confidence": 0.7,
+          "creator": ""
+        },
+        {
+          "title": "Soodhu Kavvum",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I think that's the first scene of Like, it's one of the greatest when cinema peaks. It's a short film in itself. You are shring enemies of the state, are you not? Yes, you shring them on Any fly. What's on you? It is unbelievable. It is flawless. I think that's the first scene of Like, it's one of the greatest when cinema peaks. It's a short film in itself. You are shring enemies of the state, are you not? Yes, you shring them on Any fly. What's on you? It is unbelievable. It is flawless.",
+          "confidence": 0.6,
+          "creator": ""
+        }
+      ]
+    },
+    {
+      "id": "4a33ab93-b85a-4bce-8c0f-4760e8abe63f",
+      "videoId": "hXmdstgFxso",
+      "youtubeUrl": "https://youtube.com/watch?v=hXmdstgFxso",
+      "title": "Vir Das | Irrfan, Stand-up Comedy and Fool Volume | The Longest Interview Season 3",
+      "guestName": "Vir Das",
+      "publishedAt": "2025-07-19T07:00:07-07:00",
+      "extractedAt": "2026-04-09T12:49:21.492Z",
+      "recommendations": [
+        {
+          "title": "Fool's Volume",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "Veer ka abhi ek naya stand up special aaya hai on Netflix called Fool Volume, which I thoroughly enjoyed — that you should also go and check out.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Outsider",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "Its Called The Outsider And It Is For People Who Feel Like They Don't Belong People Who Feel Like There Missfits. It's Not A Chronical Of Success. It's A Walk Through Of Stupidity In Life.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Oscar Wars",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "There Is A Book That You Have To Read Called Oscar Wars. Very Nice.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Young Frankenstein",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Young Frankenstein is my favorite movie and uh, jo bhi rules the na cinema ke, at that time, woh tod diye unhone.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Studio",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I was like, but I am in a comedy. I have, uh, but you have to write a role that outs that the tonal conflict of of him vis-à-vis the rest of them pops really well. You know the first thing I Google after watching The Studio.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Happy Patel",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And also, I directed a movie recently and uh, it's called Happy Patel Khatarnak Jasoos, and I play Happy Patel and Aamir produced it, and it will be out — out when it's out. But the first note that we gave to actors on day one is that none of you know you are in a comedy.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Godfather Notebook",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "The Godfather Notebook. That Francis Ford Coppola Narrated Himself. And When He Was Making The Film He Basically Made A Prompt Book Where He Stuck One Page Of The Book And Wrote Notes On It.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Situation Room",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "So In The White House There Is The Situation Room. That Situation Room Has Been Previ To Osama Bin Ladin Being Found The Cuban Missile Crisis With Kennedy.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Directing Actors",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "And I Will Recommend One More. This Was Nice. I Did It Before I Directed. Its Called Directing Actors By Judith Weston. And He Was A Nice Kind Of Dos And Donts As A Director.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Shadow and the Dark",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "Please If You Have The Time Please Buy And Check Out The Shadow In The Dark By Zara Raj.",
+          "confidence": 0.9,
+          "creator": "Zara Raj"
+        },
+        {
+          "title": "Mohammad Ali Autobiography",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "This Is From The 1975 Match And I Think He Won The Last The Match And It Is From That. This Is How He Ends It.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Megapropolis",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And Apparently A Character Breaks The Fourth Wall. In It. So Apparently There Is A Moment Where Adam Driver Like Looks Into Camera And Gives A Full Monologue As The Character Of The Movie To The People In The Cinema.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Razzies",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "What That Award Which They Give To Worst Films Of The Year Are Razzie. Razzie He Won The Razzie Last Year And Like Coppola Put Out Such A Beautiful Post I Accept This With Grace",
+          "confidence": 0.7
+        },
+        {
+          "title": "Mehta Boys",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I Love That Film. Right? I Just Want To Mention For Two Reasons. Number One Very Good Movie. As A First Time Director Very Interesting Camera Choices And Risky Camera Choices.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Black Bag",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "Black Bag Is Very Good. Steven Soderbergh Very Nice. Its Should Be A Spy Movie But Its Actually Like A Witty Drama. So Check That Out.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Old Friends",
+          "mediaType": "tv",
+          "relationType": "recommended",
+          "evidenceSnippet": "Did You See The Tina Fey Show They Just Came Out? Its About 50 Year Olds They Are Three Times. The Netflix One? Four Seasons. Yes, Four Seasons. Ha, So Thats Very-Very Good, So To Check That Out.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Godfather: A Film We Can't Refuse",
+          "mediaType": "podcast",
+          "relationType": "discussed",
+          "evidenceSnippet": "There Is A Book Podcast Called The Godfather A Film We Can't Refuse, Which Is Interviews Of All Of The People Who Made The Godfather And Why It Appeals To So Many People A Cross The Globe.",
+          "confidence": 0.7
+        },
+        {
+          "title": "S.B. Strong",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "On Audible There Is This Thing Called S.B. Strong. Dude It Is So Good. I Heard The First Episode The Split Tongue One. It Is So Raw, So Unique.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Rise and Fall of the Third Reich",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Am Listening To The Rise The Fall Of The Third Reich By William L. Shirer. Shirer Who Was The Radio Broadcaster Through World War Two For Cbss.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sherlock Holmes and the Christmas Demon",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "So I Like Fanfiction. Fan Fiction Audio Books. So After Arthur Conan Doyle Did His Slate Of Sherlock Holmes A Thousand People Wrote Their Sherlock Holmes.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Mike Birbiglia's Working It Out",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "For Comedy Mike Birbiglia Has A Podcast Called Working It Out And I Think Thats The Best Comedy Podcast.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Village",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "New York City The Village Comedy Cellar You Know Friday Night I Am Going On Stage At 10:40.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Lakshya",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now. If They Are To Replace The Khans, They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Rang De Basanti",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Which Is Your Favorite Aamir Khan Performance? Rang De Basanti? Nice. Without A Doubt That Moment Now When He Is Eating The Roti And The Tear Falls.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Delhi Belly",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "When We Audition Actors For Delhi Belly, It Was A Very Tough. This Thing Because All Of Us Like But Why Did You Go To The Place? You Know.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Oye Lucky! Lucky Oye!",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "If I Do India Uh Delhi Is Oye Lucky. Yeah Oye Lucky Really Gets Delhi Delhi. You Know I Think Really Really Well.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Sulemani Keeda",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Think Really Really Well There Is A Movie Called Sulemani Keeda. Oh! I Love It. Really Showcases Bombay Really Really Well. It Said Mostly Here From What I Remember.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Dil Se..",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And Then I Think Dil Se Maybe For Kashmir.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Slumdog Millionaire",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Get The Story Behind Slumdog Millionaire I Get Why Its Popular I Get That Shantaram Is A Massive Book And I Get That Its Popular But I Am I Sometimes I Can Tell When A Foreign Director Has Focused Very Hard On The American Actor.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Shantaram",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "Its The Same As A Apple TV Shantaram. Its The Same As A Tet? Did They Shoot In Bombay For Tenet? Yeah They Do A Bad Job You Know Of That Stuff But I Get The Story Behind Slumdog Millionaire I Get Why Its Popular I Get That Shantaram Is A Massive Book.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Tenet",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Its The Same As A Apple TV Shantaram. Its The Same As A Tet? Did They Shoot In Bombay For Tenet? Yeah They Do A Bad Job You Know Of That Stuff.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Delhi Boys",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "My Friend Is In It Its Been Six Years In The Making Seven Years In A Making So Sometimes When We Sit Here And Like Yaar Itna Time Lag Raha Hai.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Kikás",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kikás Is My Favorite Superhero Film. I Like Kikás. Vigil Auntie Underdog Vigil Auntie Not Confident With Girls. Uh So Kind Of Loser Visual Auntie As Well. I Like Dat. I Like Kikás.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Captain America: Civil War",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "The Last Film I Have Walked Out Of Was The Captain America Then You One I Think That Was Over Ya Jump Intashak Ho Gaya.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Avengers: Endgame",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "My Research Team Was Telling Me You Like Marvel After Picture And Game After Picture? Speak No End. And Game. What Was Good After End Game?",
+          "confidence": 0.7
+        },
+        {
+          "title": "WandaVision",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "The Two Of Them Came Together The Guy With The Bindi Yaar. The Ha. WandaVision. Like Was That Apparently Like Rohan Joshi Was Telling Me That Was Amazing.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Marvels",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Now Thunderbolts Is Something Which People Are Saying Is Good. Not Dev Not Seen Enough People In Skin Tight Clothing Defy Gravity.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Mike Nichols: A Life",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "I Would Like To Recommend A Book To You. Its Called Mike Nichols A Life. It Is The Autobiography. It Is The Biography Of The Guy Who Made The Graduate.",
+          "confidence": 0.9,
+          "creator": "Mike Nichols"
+        },
+        {
+          "title": "Fizwizz",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, We Have Something That We Call Fizwizz. F Y S W Y S. Fizwizz. Okay. And Its Your Struggle Whats Your Solution? Right.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Ra.One",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And Then They Can Do Anything With It And You Also Have A Responsibility. Bro Like I Cant Judge I Was In Delhi Belly And Go Agone?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Chennai Express",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "We Have Bangalore Days We Have Chennai Express Chennai Express How Do You Think Chennai Feels About You Declaring That Is The Representative Over Here.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Mission Impossible",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "I Will Go For Mission Impossible. Uh I Love A Spy Movie. Nothing Better Than A Good Spy Movie.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Taare Zameen Par",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "I Will Go For Sitare Zameen Par. Hmm. I For Sure. What A Refreshing You Know Entry In A World Of Similar Cinema.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Satyamev Jayate",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like In In The Peak Of Television. I Think Aamir Could Have Hosted 10 Kadams Or KBC Or Any One Of These Things And He Chose Satyamev Jayate.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Godfather",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Recently In Fact Yesterday I Just Came From My Shoot For Jaipur And I Had To Crack It. I Was Planning To Buy Another One For Bombay. I Am Like No Bro I Have To Crack PS Because I Don't Want To Put It In The Back.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Godfather Part II",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Recently In Fact Yesterday I Just Came From My Shoot For Jaipur And I Had To Crack It. I Was Planning To Buy Another One For Bombay. I Am Like No Bro I Have To Crack PS Because I Don't Want To Put It In The Back.",
+          "confidence": 0.7
+        },
+        {
+          "title": "P.S. I Love You",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I Recently In Fact Yesterday I Just Came From My Shoot For Jaipur And I Had To Crack It. I Was Planning To Buy Another One For Bombay. I Am Like No Bro I Have To Crack PS Because I Don't Want To Put It In The Back.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Godfather Coda: The Death of Michael Corleone",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "The Godfather Coda: The Death Of Michael Corleone. I Recently In Fact Yesterday I Just Came From My Shoot For Jaipur And I Had To Crack It. I Was Planning To Buy Another One For Bombay. I Am Like No Bro I Have To Crack PS Because I Don't Want To Put It In The Back.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Jawan",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "My Demand Is That Instead Of Voting For Religion, Money, Caste, Religion, Sect, When Someone Comes To Ask For Your Vote, You Question Them.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Pathaan",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "My Demand Is That Instead Of Voting For Religion, Money, Caste, Religion, Sect, When Someone Comes To Ask For Your Vote, You Question Them.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Simpsons",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "And Then I Think Dil Se Maybe For Kashmir. Yeah I Have Never Seen A Western Movie Capture Bombay Really Well. Do Not Mean Thats Still Pending. What Emotion Do You Get When You See The Slumdog Millionaire?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Piers Morgan Podcast",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "Its Very Bad But I Like It. Uh Piers Morgan's Podcast. Because Its Like Watching Jerry Springer. You Know Its Like To Me Thats The Saas-Bahu Ar Podcast.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Working It Out",
+          "mediaType": "podcast",
+          "relationType": "favorite",
+          "evidenceSnippet": "For Comedy Mike Birbiglia Has A Podcast Called Working It Out And I Think Thats The Best Comedy Podcast.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Inside",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "So Then We Ever, Lets Go. Now We Are Talking About Special. And Then Netflix Was Like, Okay, Send Us The Drives, Etcetera, Etcetera. And I Was Like, I Can Email It To You From My Phone.",
+          "confidence": 0.7
+        },
+        {
+          "title": "India's Got Talent",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "So I Think Were Heading Into A India's Got Talent. What A Perfect Example If Audience Getting Behind You Know.",
+          "confidence": 0.7
+        },
+        {
+          "title": "New York, I Love You",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "New York Is When Harry Met Sally. There Is No Better Showcase For New York Sass. Yeah You Not I Mean Because New York Is All Sass.",
+          "confidence": 0.7
+        },
+        {
+          "title": "When Harry Met Sally...",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "New York Is When Harry Met Sally. There Is No Better Showcase For New York Sass. Yeah You Not I Mean Because New York Is All Sass.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Untouchables",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Untouchables I Think Does Chicago Really Well? If I Do India Uh Delhi Is Oye Lucky.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Interview",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Great Indian Kapil Show",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "KBC",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like In In The Peak Of Television. I Think Aamir Could Have Hosted 10 Kadams Or KBC Or Any One Of These Things And He Chose Satyamev Jayate.",
+          "confidence": 0.7
+        },
+        {
+          "title": "10 Ka Dum",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like In In The Peak Of Television. I Think Aamir Could Have Hosted 10 Ka Dum Or KBC Or Any One Of These Things And He Chose Satyamev Jayate.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Big Bang Theory",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Office",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Friends",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Crown",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Game of Thrones",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Money Heist",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Boys",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Stranger Things",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sacred Games",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Mirzapur",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Panchayat",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Masaba Masaba",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Kota Factory",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Bandish Bandits",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Family Man",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Made In Heaven",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "She",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Bard of Blood",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Paatal Lok",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "You Know Like If You Look At The 30 35 40 Year Old Actors Of Today? Man And Have They Hit That Star At? They Should Have Been There By Now.",
+          "confidence": 0.7
+        }
+      ]
+    },
+    {
+      "id": "17e73762-f302-45ae-a808-4deac569ff01",
+      "videoId": "Dei2g1hZnaY",
+      "youtubeUrl": "https://youtube.com/watch?v=Dei2g1hZnaY",
+      "title": "Anurag Kashyap | Manjummel Boys, Gangs of Wasseypur, Park Chan-wook, AI | The Longest Interview S3",
+      "guestName": "Anurag Kashyap",
+      "publishedAt": "2025-09-20T08:15:07-07:00",
+      "extractedAt": "2026-04-30T11:24:48.763Z",
+      "recommendations": [
+        {
+          "title": "Lokah",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "The audacity is more in Malayalam filmmakers now. Look at Lokah. It was made in 12 Cr, with all the visual effects. 12 Cr won't even get you hair or makeup in Bollywood.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Manjummel Boys",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I saw Manjummel Boys, I was totally gobsmacked. And there was a cut in that film. The kid jump in a water and it cuts to the fall into the cave. I was so surprised.",
+          "confidence": 0.7
+        },
+        {
+          "title": "No Other Choice",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Ever since I watched No Other Choice, I don't feel like watching any film.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Oldboy",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "After Oldboy he's made another equally great film. He has hit the ball so far out of the park, you can't even see it anymore.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Parasite",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "People will forget Parasite. If I tell people here to watch No Other Choice, - They will only think of remaking it.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Burning",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "And I think you also like the film Burning. - Yeah, I like Burning. I like Lee Chang-dong also.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Godfather Notebook",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "And there's this Francis Ford Coppola audiobook... - called The Godfather Notebook, please do listen to it.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Gangs of Wasseypur",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "This is my pirated CD of Gangs of Wasseypur... - My career exists because of piracy.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Marriage Story",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Films like Marriage Story, Blue Valentine, Kramer vs Kramer… Personally, I prefer films about falling out of love more than falling in love. Blue Valentine, Marriage Story, Kramer vs Kramer.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Blue Valentine",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Films like Marriage Story, Blue Valentine, Kramer vs Kramer… Personally, I prefer films about falling out of love more than falling in love. Blue Valentine, Marriage Story, Kramer vs Kramer.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Kramer vs Kramer",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Films like Marriage Story, Blue Valentine, Kramer vs Kramer… Personally, I prefer films about falling out of love more than falling in love. Blue Valentine, Marriage Story, Kramer vs Kramer.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Roses",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "There's another film now in theatres, The Roses. The Roses will make your jaw drop to the floor.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Ponman",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I asked him how he does something like Ponman after making Minnal Murali... And he was like \"no no, I wasted two years of my life trying to do Shaktimaan.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Minnal Murali",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I asked him how he does something like Ponman after making Minnal Murali... And he was like \"no no, I wasted two years of my life trying to do Shaktimaan.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Shaktimaan",
+          "mediaType": "tv",
+          "relationType": "discussed",
+          "evidenceSnippet": "And he was like \"no no, I wasted two years of my life trying to do Shaktimaan. God, how do you even survive that in that industry.\"",
+          "confidence": 0.7
+        },
+        {
+          "title": "Ghachar Ghochar",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "Ghachar Ghochar is also like… it's a great book. - Ghachar Ghochar is a great book.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Succession Season 2",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "All the scripts from Succession Season 2. - We used to learn screenwriting from such books... Only Faber and Faber used to publish scripts back then.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Kennedy",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "In Kennedy, the roads looked empty because it was set during Covid. We shot only at night between 2 AM and 4 AM to get empty roads.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Bandar",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "We went with our film Bandar in TIFF. I gave an interview there.. Someone asked me why I don’t want to make blockbusters.",
+          "confidence": 0.7
+        },
+        {
+          "title": "War 2",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "the whole world expected War 2 to do well, and then Saiyaara, a low budget film, became a massive hit. And War 2 couldn’t.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Saiyaara",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "the whole world expected War 2 to do well, and then Saiyaara, a low budget film, became a massive hit.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Phir Kabhi",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Like Nihit’s short film Phir Kabhi, which was presented by you.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Dug Dug",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And my very close friend Ritwik Pareek’s film Dug Dug, also presented by you.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Humans in the Loop",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Kiran Rao released 'Humans in the Loop.'",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sabar Bonda",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Nikhil Advani and others helped in releasing Sabar Bonda.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Stolen",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Four of us came together to release Stolen.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Jugnuma",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And tomorrow Jugnuma is releasing. Guneet is also involved, and me too.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Barn Burning",
+          "mediaType": "book",
+          "relationType": "influence",
+          "evidenceSnippet": "When I spoke to the director, I asked if he had read Murakami’s short story Barn Burning. That’s where Burning comes from, and I love Burning so much.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Decision to Leave",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "How did you like Decision to Leave? - I thought it was brilliant, and that climax is unforgettable There’s so much freshness in it.",
+          "confidence": 0.9
+        },
+        {
+          "title": "The Handmaiden",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "When he was making The Handmaiden, I remember being on the jury at Busan in 2015. He was shooting Handmaiden then.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Stoker",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "When he made Stoker I asked him about working in Hollywood.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Challengers",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Luca made Challengers, stole the film from the studio, ran back to his village, edited it there, and only then called the producers to come watch.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Adolescence",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "But sir, every now and then something like Adolescence gets made. That only happens when it’s truly independent.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Bourne Ultimatum",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "The Bourne Ultimatum. United 93 I absolutely loved. Until then I didn’t even know who Paul Greengrass was.",
+          "confidence": 0.8
+        },
+        {
+          "title": "United 93",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "The Bourne Ultimatum. United 93 I absolutely loved. Until then I didn’t even know who Paul Greengrass was.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Bourne series",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "United 93 was the second one for me, then I started the Bourne series and it just kept going non-stop.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Captain Phillips",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "Captain Phillips too. Then he disappeared for a while and only now has come back with another film",
+          "confidence": 0.7
+        },
+        {
+          "title": "Oscar Wilde",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Oscar Wilde said, for some people, what they don’t know simply doesn’t exist.",
+          "confidence": 0.6
+        },
+        {
+          "title": "The Battles of Algiers",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "Like Battles of Algiers, am I saying it right? Because of you I watched the whole film. I loved it so much.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Nishanchi",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Nishanchi is Salim-Javed soaked into my childhood. It’s not a gangster film.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Trishul",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "What will you call Trishul? A crime film, a drama, or a gangster film?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Deewar",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "What about Deewar? It’s a story of two brothers and a mother, Right?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Chaar Phool Hain Aur Duniya Hai",
+          "mediaType": "film",
+          "relationType": "recommended",
+          "evidenceSnippet": "Recently I recommended a documentary on YouTube called ‘Chaar Phool Hain Aur Duniya Hai.’ by Achal Mishra. Have you seen it?",
+          "confidence": 0.9
+        },
+        {
+          "title": "Goli Maar Bheje",
+          "mediaType": "music",
+          "relationType": "discussed",
+          "evidenceSnippet": "During the time of the song Goli Maar Bheje, the first version had a line ‘Bum ke niche gham lagake gham udaade.’ And Gulzar Saab said gham not gum.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Kaminey",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Like in Kaminey’s dialogue.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Hunger",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Steve McQueen? - Hunger. That one ten-minute single take shot with Michael Fassbender. One take, 10 minute shot. Bless them.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Shame",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Pushing it and taking is ahead Shame is also great, in fact I like all his films.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Small Axe",
+          "mediaType": "tv",
+          "relationType": "favorite",
+          "evidenceSnippet": "His Small Axe series is also very good, But Hunger is on another level.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Somewhere",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Sofia Coppola? - For me, Somewhere is more special than Lost in Translation. Thank you sir, that is my favourite fim.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Lost in Translation",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Sofia Coppola? - For me, Somewhere is more special than Lost in Translation. Thank you sir, that is my favourite fim. Lost in Translation is definitely a great film, but Somewhere is my favorite.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Banshees of Inisherin",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Martin McDonagh? I love all his films. The Banshees of Inisherin was unbelievable, but I also love Three Billboards a lot.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Three Billboards",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Martin McDonagh? I love all his films. The Banshees of Inisherin was unbelievable, but I also love Three Billboards a lot.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Meiyazhagan",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Prem Kumar’s Meiyazhagan? Again, about two people. I haven’t seen it, but I’ve heard a lot.",
+          "confidence": 0.7
+        },
+        {
+          "title": "War of the Roses",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Then go watch the original, War of the Roses. Same subject, but two very different approaches.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Manchester by the Sea",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Manchester by the Sea, Revolutionary Road, also in the same space.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Revolutionary Road",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Manchester by the Sea, Revolutionary Road, also in the same space.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Vinod Kumar Shukla documentary",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "There’s a great discussion about this in a Vinod Kumar Shukla documentary where Manav Kaul asks whether it’s necessary to take consent when writing about people you know.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Akele Hum Akele Tum",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Kramer vs Kramer was remade in Hindi as Akele Hum Akele Tum, right?",
+          "confidence": 0.7
+        },
+        {
+          "title": "Elia Kazan quote",
+          "mediaType": "other",
+          "relationType": "influence",
+          "evidenceSnippet": "This is my phone's wallpaper of Elia Kazan's quote from 3 years. \"The real challenge is not simply to survive. Hell, anyone can do it. - It's to survive as yourself, undiminished.\"",
+          "confidence": 0.8
+        },
+        {
+          "title": "Double Indemnity",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Double Indemnity is based on a book by James M. Cain written by Raymond Chandler. One Raymond Chandler adapted the James M. Cain's book for Billy Wilder. I hear and my jaw drops. So you know it's like... Double Indemnity is a great film.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Lost Weekend",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "There's another film that he had done about the Lost Weekend, about alcoholism. Lost Weekend is too personal to me.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Sunset Boulevard",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "Sunset Boulevard fast was I going, officer? I'd say around 90. is too personal to me.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Bala",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bala. Sethu to Pardesi. Nandha, Pitamagan.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Sethu",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bala. Sethu to Pardesi. Nandha, Pitamagan.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Pardesi",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bala. Sethu to Pardesi. Nandha, Pitamagan.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Nandha",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bala. Sethu to Pardesi. Nandha, Pitamagan.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Pithamagan",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Bala. Sethu to Pardesi. Nandha, Pitamagan.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Naan Kadavul",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "But the film that really, really had an impact on me was Naan Kadavul. And why Naan Kadavul? Because if Naan Kadavul hadn't been made, this film wouldn't exist.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Raman Raghav 2.0",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Where Raman Raghav 2.0 shot, where Ugly shot, all the locations are Where Kennedy shot, I didn't repeat it.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Ugly",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Where Raman Raghav 2.0 shot, where Ugly shot, all the locations are Where Kennedy shot, I didn't repeat it.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Gulaal",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I was also affected by Delhi but where I grew up, That's when I understood why people from Bombay could not make Satya.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Satya",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "That's when I understood why people from Bombay could not make Satya.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Subramaniapuram",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "Subramanianpuram gave me the courage to... pick up that script when it came my way via Zeishan Quadri, that story.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Paruthiveeran",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "And there's Paruthiveeran. - Yes. That pushed me in that direction. Like, go and do. Go the limit because also it gives you courage in various ways.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Yuva",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Karthi was assistant when I was doing Yuva.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Guru",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And on Guru as a writer.",
+          "confidence": 0.7
+        },
+        {
+          "title": "A.R.M.",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I call them audacious because you know movie A.R.M. - Which one? Tovino Thomas's A.R.M. made in 16 crores. With all the visual effects.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sinners",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "And you just said in one interview about Nishanchi, that it has a better double role than the Sinners. II feel so.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Pilot V10",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "A product that I purchased for Pen. Pen? Which one? Pilot V10. I use that to write.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Cinema Speculation",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "So, this, Cinema Speculation... I know that. I know the book. uh I know the book. Actually, it's one of those books that I... It was very difficult reading the book, so much.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Mike Nichols: A Life",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "I am currently reading Mike Nichols' biography. It's beautiful.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Billy Wilder",
+          "mediaType": "film",
+          "relationType": "influence",
+          "evidenceSnippet": "Cameron Crowe You Billy Wilder. Cameron Crowe did same thing as Hitchcock/Truffaut with Billy Wilder. Outstanding",
+          "confidence": 0.8
+        },
+        {
+          "title": "Notes from Underground",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "If someone wants to read Dostoevsky for the first time, you talk about Crime and Punishment. Where do they start? - It's very simple. Start from Notes from Underground.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Crime and Punishment",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "Then read Crime and Punishment.",
+          "confidence": 0.7
+        },
+        {
+          "title": "The Outsider",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "And what about Camus? Anything from Albert Camus? Start with The Outsider.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Diwaar Mein Ek Khidki Rehti Thi",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "Vinod Kumar Shukla's? - Diwaar Mein Ek Khidki Rehti Thi. - That is the in point.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Leaves of Grass",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "This book, Walt Whitman's Leaves of Grass Sir, their market rate is 1 crore rupees for first edition.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Hitchcock by Truffaut",
+          "mediaType": "book",
+          "relationType": "recommended",
+          "evidenceSnippet": "For aspiring filmmakers I always gift them Hitchcock by Truffaut. We have it here, right? Show us, we have a copy.",
+          "confidence": 0.9
+        },
+        {
+          "title": "Kurosawa's autobiography",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "Kurosawa's autobiography is very amazing.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Bergman's",
+          "mediaType": "book",
+          "relationType": "favorite",
+          "evidenceSnippet": "Bergman's. - Bergman might talked about his loose motion in that book.",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Social Network",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "There is a reason why Aron Sorkin wrote Social Network and he wants to make a sequel to it. About how it has fallen apart.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Film Heritage Foundation",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "And for me, my only person who I look up to as a hero is Shivendra Singh Dungarpur who's... Doing a phenomenal job of bringing that cinema - to theatres, restoring those. - Film Heritage.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Black Friday",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "We don't have our own films. We don't have a good print of Black Friday.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Paanch",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "Do we have physical of Paanch? - Yes. - But people can't easily...",
+          "confidence": 0.7
+        },
+        {
+          "title": "Cockfighter",
+          "mediaType": "book",
+          "relationType": "discussed",
+          "evidenceSnippet": "There many like You Cockfighter.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Woody Allen movies",
+          "mediaType": "film",
+          "relationType": "favorite",
+          "evidenceSnippet": "I love Woody Allen movies - Yes. Right?",
+          "confidence": 0.8
+        },
+        {
+          "title": "The Godfather",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "My childhood went to the railway stations' book stores. That has been such an important part of my life.. - Beautiful. uh My last few questions, sir, this The LIT School, this is also our sponsor. It a Bangalore based school which on experiential learning.",
+          "confidence": 0.6
+        },
+        {
+          "title": "The LIT School",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "The LIT School is a Bangalore based school where they conduct experiential learning programs.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Audible",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Audible is a part of my daily routine. I use it almost every day while I go out on walks.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Farmley Date Bites",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "Farmley is our snacking partners. You must have seen some food items on our table. You have seen Makhana but there are also Farmley Date Bites.",
+          "confidence": 0.6
+        },
+        {
+          "title": "Hansal Mehta",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "I believe that the best filmmaker, the best cook amongst the filmmakers is Hansal Mehta. - Oh yes.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Tiffin Room",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "That their Tiffin Room. Where you can have - local... We go for a walk and we do local breakfast.",
+          "confidence": 0.8
+        },
+        {
+          "title": "O'ver Coffee",
+          "mediaType": "other",
+          "relationType": "recommended",
+          "evidenceSnippet": "Otherwise... O'ver Coffee is good",
+          "confidence": 0.7
+        },
+        {
+          "title": "Sandheep Reddy Vanga post",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "You did good segment In your daughter Aaliyah's podcast where she confronted you about your post with Vanga. What? in the world was the Sandeep Reddy Vanga post.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Aaliyah's podcast",
+          "mediaType": "podcast",
+          "relationType": "discussed",
+          "evidenceSnippet": "You did good segment In your daughter Aaliyah's podcast where she confronted you about your post with Vanga.",
+          "confidence": 0.7
+        },
+        {
+          "title": "Hitchcock",
+          "mediaType": "film",
+          "relationType": "discussed",
+          "evidenceSnippet": "I would call Hitchcock one of the greatest filmmakers. But it doesn't mean that he as a person does not come with his complications.",
+          "confidence": 0.8
+        },
+        {
+          "title": "Quentin Tarantino",
+          "mediaType": "other",
+          "relationType": "discussed",
+          "evidenceSnippet": "And it was narrated by Quentin Tarantino himself. I really like those audiobooks.",
+          "confidence": 0.7
+        }
+      ]
+    }
+  ]
+}

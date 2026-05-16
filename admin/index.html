@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Longest Interview — Recs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','sans-serif'] } } } }</script>
+  <style>
+    @keyframes fadeUp { from { opacity:0; transform:translateY(10px) } to { opacity:1; transform:translateY(0) } }
+    .card { animation: fadeUp .25s ease both }
+    .clamp3 { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden }
+    ::-webkit-scrollbar { width:5px } ::-webkit-scrollbar-thumb { background:#d4d4d4; border-radius:4px }
+  </style>
+</head>
+<body class="bg-stone-50 font-sans">
+
+<!-- ── Header ────────────────────────────────────────────────────────── -->
+<header class="bg-black text-white">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex items-center justify-between gap-4">
+    <div>
+      <p class="text-xs font-bold tracking-widest text-stone-500 uppercase mb-0.5">Chalchitra Talks</p>
+      <h1 class="text-2xl sm:text-3xl font-black tracking-tight">The Longest Interview</h1>
+      <p class="text-stone-400 text-sm mt-1">Films, books &amp; more — recommended by the guests</p>
+    </div>
+    <div class="flex items-center gap-2">
+      <button onclick="openManage()"
+        class="flex-shrink-0 flex items-center gap-1.5 bg-stone-800 text-white text-sm font-bold px-4 py-2.5 rounded-xl hover:bg-stone-700 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+        Manage
+      </button>
+      <button onclick="openModal()"
+        class="flex-shrink-0 flex items-center gap-1.5 bg-white text-black text-sm font-bold px-4 py-2.5 rounded-xl hover:bg-stone-100 transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+        Add Episode
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ── Filter bar ────────────────────────────────────────────────────── -->
+<div class="sticky top-0 z-20 bg-white border-b border-stone-200 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap gap-2 items-center">
+    <div id="type-filters" class="flex gap-1.5 flex-wrap"></div>
+    <button id="dedupe-btn" onclick="toggleDedupe()"
+      class="flex-shrink-0 flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors"
+      title="Merge duplicate titles into one card">
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+      <span id="dedupe-label">Deduped</span>
+    </button>
+    <div class="flex gap-2 flex-1 min-w-0">
+      <input id="search" type="text" placeholder="Search titles, guests, creators…" oninput="onSearch(this.value)"
+        class="flex-1 min-w-0 text-sm border border-stone-200 rounded-lg px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-black" />
+      <select id="guest-sel" onchange="onGuestChange(this.value)"
+        class="text-sm border border-stone-200 rounded-lg px-2 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-black">
+        <option value="">All guests</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- ── Stats ─────────────────────────────────────────────────────────── -->
+<div class="max-w-6xl mx-auto px-4 sm:px-6 pt-5 pb-1">
+  <p id="stats" class="text-sm text-stone-400"></p>
+</div>
+
+<!-- ── Grid ──────────────────────────────────────────────────────────── -->
+<main class="max-w-6xl mx-auto px-4 sm:px-6 py-4 pb-20">
+  <div id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+  <div id="empty" class="hidden text-center py-24">
+    <div class="text-6xl mb-4">🎬</div>
+    <p class="text-lg font-semibold text-stone-600">No recommendations yet</p>
+    <p class="text-sm text-stone-400 mt-1">Click <strong>Add Episode</strong> to process a Chalchitra Talks video</p>
+  </div>
+</main>
+
+<!-- ── Add Episode modal ─────────────────────────────────────────────── -->
+<div id="modal" class="hidden fixed inset-0 z-50">
+  <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModal()"></div>
+  <div class="absolute inset-x-4 bottom-4 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:w-full sm:max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden">
+
+    <div class="px-6 py-5 border-b border-stone-100 flex items-center justify-between">
+      <h2 class="text-base font-bold">Add Episode</h2>
+      <button onclick="closeModal()" class="text-stone-400 hover:text-black text-2xl leading-none transition-colors">&times;</button>
+    </div>
+
+    <form id="add-form" onsubmit="handleSubmit(event)" class="px-6 py-5 space-y-4">
+      <div>
+        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1.5">YouTube URL</label>
+        <input id="f-url" type="text" required placeholder="https://youtube.com/watch?v=…"
+          class="w-full border border-stone-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-black" />
+      </div>
+      <div>
+        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1.5">Guest Name</label>
+        <input id="f-guest" type="text" required placeholder="e.g. Zakir Khan"
+          class="w-full border border-stone-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-black" />
+      </div>
+      <div id="f-model-wrap">
+        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1.5">AI Model</label>
+        <select id="f-model"
+          class="w-full border border-stone-200 rounded-lg px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-black">
+          <option value="">Detecting available models…</option>
+        </select>
+      </div>
+      <div id="f-pass-wrap">
+        <label class="block text-xs font-bold text-stone-500 uppercase tracking-wider mb-1.5">Password</label>
+        <input id="f-pass" type="password" placeholder="Admin password"
+          class="w-full border border-stone-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-black" />
+      </div>
+
+      <!-- progress -->
+      <div id="f-progress" class="hidden p-3 bg-stone-50 border border-stone-200 rounded-lg flex items-center gap-2.5">
+        <svg class="w-4 h-4 animate-spin flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"/>
+        </svg>
+        <p id="f-progress-msg" class="text-sm text-stone-600"></p>
+      </div>
+
+      <!-- error -->
+      <div id="f-error" class="hidden p-3 bg-red-50 border border-red-200 rounded-lg">
+        <p id="f-error-msg" class="text-sm text-red-700"></p>
+      </div>
+
+      <button id="f-btn" type="submit"
+        class="w-full bg-black text-white font-bold py-2.5 rounded-xl hover:bg-stone-800 transition-colors disabled:opacity-40 disabled:cursor-not-allowed">
+        Extract Recommendations
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ── Manage modal ───────────────────────────────────────────────────────── -->
+<div id="manage-modal" class="hidden fixed inset-0 z-50">
+  <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeManage()"></div>
+  <div class="absolute inset-x-4 top-1/2 -translate-y-1/2 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 sm:w-full sm:max-w-lg bg-white rounded-2xl shadow-2xl overflow-hidden max-h-[80vh] flex flex-col">
+
+    <div class="px-6 py-5 border-b border-stone-100 flex items-center justify-between flex-shrink-0">
+      <h2 class="text-base font-bold">Manage</h2>
+      <button onclick="closeManage()" class="text-stone-400 hover:text-black text-2xl leading-none transition-colors">&times;</button>
+    </div>
+
+    <div class="overflow-y-auto flex-1 px-6 py-5 space-y-6">
+
+      <!-- By Episode -->
+      <div>
+        <h3 class="text-xs font-bold text-stone-500 uppercase tracking-wider mb-3">Delete by Episode</h3>
+        <div id="manage-episodes" class="space-y-2"></div>
+      </div>
+
+      <!-- By Type -->
+      <div>
+        <h3 class="text-xs font-bold text-stone-500 uppercase tracking-wider mb-3">Delete by Category</h3>
+        <div id="manage-types" class="space-y-2"></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+// ── Config ────────────────────────────────────────────────────────────────
+const TYPES = {
+  all:     { label: 'All',       emoji: '',    bg: '' },
+  film:    { label: 'Films',     emoji: '🎬',  bg: 'bg-indigo-50 text-indigo-700 border-indigo-100' },
+  book:    { label: 'Books',     emoji: '📚',  bg: 'bg-amber-50 text-amber-700 border-amber-100' },
+  tv:      { label: 'TV',        emoji: '📺',  bg: 'bg-emerald-50 text-emerald-700 border-emerald-100' },
+  podcast: { label: 'Podcasts',  emoji: '🎙️', bg: 'bg-purple-50 text-purple-700 border-purple-100' },
+  music:   { label: 'Music',     emoji: '🎵',  bg: 'bg-rose-50 text-rose-700 border-rose-100' },
+  other:   { label: 'Other',     emoji: '✨',  bg: 'bg-stone-100 text-stone-600 border-stone-200' },
+};
+const RELATIONS = { recommended:'Recommended', favorite:'Favorite', inspired_by:'Inspired by', influence:'Influence', discussed:'Discussed' };
+const BTN_BASE   = 'px-3 py-1.5 text-sm font-medium rounded-lg border transition-colors';
+const BTN_OFF    = 'border-stone-200 bg-white text-stone-600 hover:bg-stone-50';
+const BTN_ON     = 'border-black bg-black text-white';
+
+// ── State ─────────────────────────────────────────────────────────────────
+let episodes = [], filter = 'all', search = '', guest = '', dedupe = true;
+
+// ── Init ──────────────────────────────────────────────────────────────────
+(async () => {
+  // Build type filter buttons
+  const bar = document.getElementById('type-filters');
+  Object.entries(TYPES).forEach(([key, cfg]) => {
+    const b = document.createElement('button');
+    b.className = BTN_BASE + ' ' + (key === 'all' ? BTN_ON : BTN_OFF);
+    b.textContent = cfg.emoji ? `${cfg.emoji} ${cfg.label}` : cfg.label;
+    b.onclick = () => { filter = key; bar.querySelectorAll('button').forEach(x => x.className = BTN_BASE + ' ' + BTN_OFF); b.className = BTN_BASE + ' ' + BTN_ON; render(); };
+    bar.appendChild(b);
+  });
+
+  // Check if password is required + populate model selector
+  const cfg = await fetch('/api/config').then(r => r.json()).catch(() => ({}));
+  if (!cfg.requiresPassword) document.getElementById('f-pass-wrap').style.display = 'none';
+  const modelSel = document.getElementById('f-model');
+  if (cfg.models && cfg.models.length > 0) {
+    modelSel.innerHTML = cfg.models.map((m, i) =>
+      `<option value="${esc(m.id)}"${i === 0 ? ' selected' : ''}>${esc(m.label)}</option>`
+    ).join('');
+  } else {
+    modelSel.innerHTML = '<option value="">No models available — check GEMINI_API_KEY</option>';
+  }
+
+  await loadData();
+})();
+
+// ── Data ──────────────────────────────────────────────────────────────────
+// Assign S{n}:E{m} labels to every episode, grouped by season extracted from title
+function assignEpisodeLabels(eps) {
+  const seasonRe = /season\s*(\d+)/i;
+  const counters = {};
+  eps.forEach(ep => {
+    const m = (ep.title || '').match(seasonRe);
+    const s = m ? parseInt(m[1]) : 0;
+    counters[s] = (counters[s] || 0) + 1;
+    ep._label = s > 0 ? `S${s}:E${counters[s]}` : `E${counters[s]}`;
+  });
+}
+
+async function loadData() {
+  const d = await fetch('/api/recommendations').then(r => r.json()).catch(() => ({ episodes: [] }));
+  episodes = d.episodes || [];
+  assignEpisodeLabels(episodes);
+  render();
+  // Populate guest dropdown
+  const guests = [...new Set(episodes.map(e => e.guestName))].sort();
+  const sel = document.getElementById('guest-sel');
+  sel.innerHTML = '<option value="">All guests</option>' + guests.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join('');
+}
+
+// ── Filters ───────────────────────────────────────────────────────────────
+function onSearch(v) { search = v.toLowerCase(); render(); }
+function onGuestChange(v) { guest = v; render(); }
+function toggleDedupe() {
+  dedupe = !dedupe;
+  const btn   = document.getElementById('dedupe-btn');
+  const label = document.getElementById('dedupe-label');
+  if (dedupe) {
+    btn.className = 'flex-shrink-0 flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 transition-colors';
+    label.textContent = 'Deduped';
+  } else {
+    btn.className = 'flex-shrink-0 flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border border-stone-200 bg-white text-stone-500 hover:bg-stone-50 transition-colors';
+    label.textContent = 'Show dupes';
+  }
+  render();
+}
+
+// ── Deduplication ─────────────────────────────────────────────────────────
+function normTitle(t) {
+  return (t||'').toLowerCase().replace(/[^a-z0-9]/g, '');
+}
+
+function dedupeRecs(recs) {
+  const map = new Map();
+  for (const r of recs) {
+    const key = normTitle(r.title) + '||' + r.mediaType;
+    if (!map.has(key)) {
+      map.set(key, {
+        ...r,
+        snippets: [{ text: r.evidenceSnippet, guestName: r.ep?.guestName, youtubeUrl: r.ep?.youtubeUrl, epTitle: r.ep?.title, label: r.ep?._label }],
+        sources:  [{ guestName: r.ep?.guestName, youtubeUrl: r.ep?.youtubeUrl, epTitle: r.ep?.title, label: r.ep?._label }],
+      });
+    } else {
+      const m = map.get(key);
+      // Add snippet if meaningfully different
+      const normNew = normTitle(r.evidenceSnippet);
+      if (normNew && !m.snippets.some(s => normTitle(s.text) === normNew)) {
+        m.snippets.push({ text: r.evidenceSnippet, guestName: r.ep?.guestName, youtubeUrl: r.ep?.youtubeUrl, epTitle: r.ep?.title, label: r.ep?._label });
+      }
+      // Add source episode if new guest
+      if (!m.sources.some(s => s.guestName === r.ep?.guestName)) {
+        m.sources.push({ guestName: r.ep?.guestName, youtubeUrl: r.ep?.youtubeUrl, epTitle: r.ep?.title, label: r.ep?._label });
+      }
+      // Keep highest confidence
+      if ((r.confidence||0) > (m.confidence||0)) m.confidence = r.confidence;
+    }
+  }
+  return [...map.values()];
+}
+
+// ── Render ────────────────────────────────────────────────────────────────
+function render() {
+  let recs = episodes.flatMap(ep => (ep.recommendations || []).map(r => ({ ...r, ep })));
+  if (filter !== 'all') recs = recs.filter(r => r.mediaType === filter);
+  if (guest)  recs = recs.filter(r => r.ep.guestName === guest);
+  if (search) recs = recs.filter(r =>
+    (r.title||'').toLowerCase().includes(search) ||
+    (r.creator||'').toLowerCase().includes(search) ||
+    (r.ep?.guestName||'').toLowerCase().includes(search)
+  );
+
+  if (dedupe) recs = dedupeRecs(recs);
+
+  recs.sort((a, b) => (b.confidence||0) - (a.confidence||0));
+
+  const total = episodes.reduce((n, e) => n + (e.recommendations?.length||0), 0);
+  const shown = recs.length;
+  document.getElementById('stats').textContent =
+    `${shown.toLocaleString()} shown · ${total.toLocaleString()} total across ${episodes.length} episode${episodes.length !== 1 ? 's' : ''}`;
+
+  const grid  = document.getElementById('grid');
+  const empty = document.getElementById('empty');
+
+  if (recs.length === 0) { grid.innerHTML = ''; empty.classList.remove('hidden'); return; }
+  empty.classList.add('hidden');
+  grid.innerHTML = recs.map((r, i) => card(r, i)).join('');
+}
+
+function card(r, i) {
+  const t   = TYPES[r.mediaType] || TYPES.other;
+  // For deduped cards use sources/snippets; fall back to original single-rec fields
+  const sources  = r.sources  || [{ guestName: r.ep?.guestName, youtubeUrl: r.ep?.youtubeUrl, epTitle: r.ep?.title, label: r.ep?._label }];
+  const snippets = r.snippets || (r.evidenceSnippet ? [{ text: r.evidenceSnippet, guestName: r.ep?.guestName, label: r.ep?._label }] : []);
+  const multiGuest = sources.length > 1;
+
+  // relation label — show only when single source (otherwise mixed)
+  const rel = !multiGuest ? (RELATIONS[r.relationType] || r.relationType || '') : `${sources.length} episodes`;
+
+  // Snippets HTML (max 2, attribute guest when multiple sources)
+  const snippetsHtml = snippets.slice(0, 2).map(s => `
+    <p class="text-xs text-stone-400 italic leading-relaxed clamp3">
+      "${esc(s.text||'')}"${multiGuest && s.guestName ? `<span class="not-italic text-stone-300"> — ${esc(s.guestName)}</span>` : ''}
+    </p>`).join('');
+
+  // Footer: guest names + watch links
+  const guestNames = sources.map(s => esc(s.guestName||'')).join(', ');
+  const watchLinks = sources.map(s =>
+    `<a href="${esc(s.youtubeUrl||'#')}" target="_blank" rel="noopener"
+      class="text-xs text-stone-400 hover:text-black transition-colors whitespace-nowrap" title="${esc(s.epTitle||s.guestName||'')}">
+      ${esc(s.label || 'Watch')} ↗</a>`
+  ).join('');
+
+  return `
+  <div class="card bg-white rounded-xl border ${multiGuest ? 'border-emerald-200' : 'border-stone-200'} p-4 flex flex-col gap-3 hover:shadow-md transition-shadow" style="animation-delay:${i*15}ms">
+    <div class="flex items-start justify-between gap-2">
+      <span class="inline-flex items-center gap-1 text-xs font-semibold px-2 py-1 rounded-md border ${t.bg}">${t.emoji ? t.emoji+' ' : ''}${t.label}</span>
+      <span class="text-xs ${multiGuest ? 'text-emerald-600 font-semibold' : 'text-stone-400 font-medium'} whitespace-nowrap">${rel}</span>
+    </div>
+    <div>
+      <a href="https://www.google.com/search?q=${encodeURIComponent((r.title||'') + (r.creator ? ' ' + r.creator : ''))}" target="_blank" rel="noopener"
+        class="group inline-flex items-center gap-1.5 hover:text-stone-600 transition-colors">
+        <h3 class="font-bold text-stone-900 leading-snug group-hover:underline">${esc(r.title||'')}</h3>
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-stone-300 group-hover:text-stone-500 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      </a>
+      ${r.creator ? `<p class="text-sm text-stone-500 mt-0.5">${esc(r.creator)}</p>` : ''}
+    </div>
+    ${snippetsHtml}
+    <div class="mt-auto pt-2.5 border-t border-stone-100">
+      <div class="flex items-center justify-between gap-2 flex-wrap">
+        <span class="text-xs font-medium text-stone-500 truncate">${guestNames}</span>
+        <div class="flex items-center gap-3">${watchLinks}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+// ── Modal ─────────────────────────────────────────────────────────────────
+function openModal()  { document.getElementById('modal').classList.remove('hidden'); document.body.style.overflow='hidden'; }
+function closeModal() { document.getElementById('modal').classList.add('hidden'); document.body.style.overflow=''; resetForm(); }
+function resetForm()  {
+  document.getElementById('add-form').reset();
+  document.getElementById('f-progress').classList.add('hidden');
+  document.getElementById('f-error').classList.add('hidden');
+  const btn = document.getElementById('f-btn'); btn.disabled = false; btn.textContent = 'Extract Recommendations';
+}
+
+async function handleSubmit(e) {
+  e.preventDefault();
+  const url   = document.getElementById('f-url').value.trim();
+  const gname = document.getElementById('f-guest').value.trim();
+  const pass  = document.getElementById('f-pass').value;
+  const model = document.getElementById('f-model').value;
+
+  document.getElementById('f-error').classList.add('hidden');
+  document.getElementById('f-progress').classList.remove('hidden');
+  setProgress('Starting…');
+  const btn = document.getElementById('f-btn'); btn.disabled = true; btn.textContent = 'Processing…';
+
+  try {
+    const r = await fetch('/api/extract', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url, guestName: gname, password: pass, model }),
+    });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || 'Server error');
+
+    await streamJob(d.jobId);
+    closeModal();
+    await loadData();
+  } catch (err) {
+    document.getElementById('f-progress').classList.add('hidden');
+    document.getElementById('f-error').classList.remove('hidden');
+    document.getElementById('f-error-msg').textContent = err.message || 'Something went wrong — check the server logs.';
+    btn.disabled = false; btn.textContent = 'Extract Recommendations';
+  }
+}
+
+function streamJob(jobId) {
+  return new Promise((resolve, reject) => {
+    const es = new EventSource(`/api/stream/${jobId}`);
+    let settled = false;
+    const done = (fn) => { if (settled) return; settled = true; es.close(); fn(); };
+
+    es.addEventListener('progress', e => setProgress(JSON.parse(e.data).message));
+    es.addEventListener('done',     e => done(() => { setProgress(JSON.parse(e.data).message); resolve(); }));
+    es.addEventListener('error',    e => {
+      try { done(() => reject(new Error(JSON.parse(e.data).error || 'Processing failed'))); }
+      catch { done(() => reject(new Error('Processing failed'))); }
+    });
+    es.onerror = () => { if (!settled) done(() => reject(new Error('Connection lost — the process may still be running. Refresh in a minute.'))); };
+  });
+}
+
+function setProgress(msg) { document.getElementById('f-progress-msg').textContent = msg; }
+
+// ── Manage modal ──────────────────────────────────────────────────────────
+function openManage() {
+  renderManage();
+  document.getElementById('manage-modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+function closeManage() {
+  document.getElementById('manage-modal').classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+function renderManage() {
+  // Episodes list
+  const epEl = document.getElementById('manage-episodes');
+  if (episodes.length === 0) {
+    epEl.innerHTML = '<p class="text-sm text-stone-400">No episodes yet.</p>';
+  } else {
+    epEl.innerHTML = episodes.map(ep => {
+      const count = (ep.recommendations || []).length;
+      return `
+      <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-stone-100 hover:border-stone-200 bg-stone-50">
+        <div class="min-w-0">
+          <p class="text-sm font-semibold text-stone-800 truncate">${esc(ep.guestName)}</p>
+          <p class="text-xs text-stone-400 truncate">${count} recommendation${count !== 1 ? 's' : ''}</p>
+        </div>
+        <button onclick="deleteEpisode('${ep.id}','${esc(ep.guestName)}')"
+          class="flex-shrink-0 flex items-center gap-1 text-xs font-medium text-red-600 hover:text-red-700 hover:bg-red-50 px-2.5 py-1.5 rounded-lg border border-red-100 hover:border-red-200 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+          Delete
+        </button>
+      </div>`;
+    }).join('');
+  }
+
+  // Types list — only show types that actually exist in the data
+  const typeCounts = {};
+  episodes.forEach(ep => (ep.recommendations || []).forEach(r => {
+    typeCounts[r.mediaType] = (typeCounts[r.mediaType] || 0) + 1;
+  }));
+  const typeEl = document.getElementById('manage-types');
+  const existing = Object.entries(typeCounts).filter(([,n]) => n > 0);
+  if (existing.length === 0) {
+    typeEl.innerHTML = '<p class="text-sm text-stone-400">No categories yet.</p>';
+  } else {
+    typeEl.innerHTML = existing.map(([type, count]) => {
+      const t = TYPES[type] || TYPES.other;
+      return `
+      <div class="flex items-center justify-between gap-3 p-3 rounded-lg border border-stone-100 hover:border-stone-200 bg-stone-50">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1 text-xs font-semibold px-2 py-1 rounded-md border ${t.bg}">${t.emoji ? t.emoji+' ' : ''}${t.label}</span>
+          <span class="text-xs text-stone-400">${count} item${count !== 1 ? 's' : ''}</span>
+        </div>
+        <button onclick="deleteType('${type}','${t.label}')"
+          class="flex-shrink-0 flex items-center gap-1 text-xs font-medium text-red-600 hover:text-red-700 hover:bg-red-50 px-2.5 py-1.5 rounded-lg border border-red-100 hover:border-red-200 transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+          Delete all
+        </button>
+      </div>`;
+    }).join('');
+  }
+}
+
+async function deleteEpisode(id, guestName) {
+  if (!confirm(`Delete all recommendations from "${guestName}"? This cannot be undone.`)) return;
+  const r = await fetch(`/api/episodes/${id}`, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({}) });
+  if (!r.ok) { alert('Delete failed'); return; }
+  await loadData();
+  renderManage();
+}
+
+async function deleteType(type, label) {
+  if (!confirm(`Delete ALL "${label}" recommendations across every episode? This cannot be undone.`)) return;
+  const r = await fetch(`/api/type/${type}`, { method: 'DELETE', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({}) });
+  if (r.ok) {
+    const d = await r.json();
+    await loadData();
+    renderManage();
+    if (filter === type) { filter = 'all'; document.querySelectorAll('#type-filters button').forEach((b,i) => b.className = BTN_BASE + ' ' + (i===0?BTN_ON:BTN_OFF)); render(); }
+  } else { alert('Delete failed'); }
+}
+
+// ── Utils ─────────────────────────────────────────────────────────────────
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+</script>
+</body>
+</html>

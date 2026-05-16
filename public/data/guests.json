@@ -1,0 +1,26 @@
+{
+  "anurag-kashyap": {
+    "name": "Anurag Kashyap",
+    "bio": "Khatarnak filmmaker and actor known for his works in Hindi cinema.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Anurag_Kashyap_02.jpg/330px-Anurag_Kashyap_02.jpg",
+    "source": "https://en.wikipedia.org/wiki/Anurag_Kashyap"
+  },
+  "vir-das": {
+    "name": "Vir Das",
+    "bio": "Renowned Indian comedian, actor and musician.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Vir_Das_at_the_2024_Edinburgh_Festival_Fringe_%28cropped%29.jpg/330px-Vir_Das_at_the_2024_Edinburgh_Festival_Fringe_%28cropped%29.jpg",
+    "source": "https://en.wikipedia.org/wiki/Vir_Das"
+  },
+  "abhishek-upmanyu": {
+    "name": "Abhishek Upmanyu",
+    "bio": "Comedian, specials director and a full-time bakchod.",
+    "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_k6F6RkEpJ7qntsElloPtcaA42bjzZDT5wq5cJhE1zcWPU=s160-c-k-c0x00ffffff-no-rj",
+    "source": "https://www.youtube.com/@aupmanyu"
+  },
+  "karunesh-talwar": {
+    "name": "Karunesh Talwar",
+    "bio": "Standup comedian, mostly.",
+    "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_mC41gP742as65lTzubHaDTTIVV9IEQAA68jKnidpxgoBk=s160-c-k-c0x00ffffff-no-rj",
+    "source": "https://www.youtube.com/@KaruneshTalwar"
+  }
+}
