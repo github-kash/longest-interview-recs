@@ -7,7 +7,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:16:12.884Z",
     "llmScore": 75,
-    "llmReason": "The generic title makes specific recognition low; only enthusiasts would likely know a particular work."
+    "llmReason": "The generic title makes specific recognition low; only enthusiasts would likely know a particular work.",
+    "image": null
   },
   "911-jokes-other": {
     "title": "9/11 jokes",
@@ -15,7 +16,8 @@
     "wikiTitle": "Humor based on the September 11 attacks",
     "wikiUrl": "https://en.wikipedia.org/wiki/Humor_based_on_the_September_11_attacks",
     "annualViews": 76060,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "a-song-of-ice-and-fire-book": {
     "title": "A Song of Ice and Fire",
@@ -23,7 +25,13 @@
     "wikiTitle": "A Song of Ice and Fire",
     "wikiUrl": "https://en.wikipedia.org/wiki/A_Song_of_Ice_and_Fire",
     "annualViews": 2309916,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/dc/A_Song_of_Ice_and_Fire_book_collection_box_set_cover.jpg",
+      "w": 256,
+      "h": 390
+    }
   },
   "arm-film": {
     "title": "A.R.M.",
@@ -41,7 +49,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:16:16.663Z",
     "llmScore": 98,
-    "llmReason": "Sounds like a personal project, mentioned in passing. Very unlikely to have public recognition."
+    "llmReason": "Sounds like a personal project, mentioned in passing. Very unlikely to have public recognition.",
+    "image": null
   },
   "aavesham-film": {
     "title": "Aavesham",
@@ -67,7 +76,8 @@
     "wikiTitle": "Airbnb",
     "wikiUrl": "https://en.wikipedia.org/wiki/Airbnb",
     "annualViews": 889385,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "akele-hum-akele-tum-film": {
     "title": "Akele Hum Akele Tum",
@@ -83,7 +93,8 @@
     "wikiTitle": "All About Me",
     "wikiUrl": "https://en.wikipedia.org/wiki/All_About_Me",
     "annualViews": 11532,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "all-t-r-u-podcast": {
     "title": "All T R U",
@@ -93,7 +104,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:16:32.098Z",
     "llmScore": 30,
-    "llmReason": "Popular comedian's podcast, recently drew widespread attention for controversial guest."
+    "llmReason": "Popular comedian's podcast, recently drew widespread attention for controversial guest.",
+    "image": null
   },
   "amanullah-khan-other": {
     "title": "Amanullah Khan",
@@ -101,7 +113,8 @@
     "wikiTitle": "Amanullah Khan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Amanullah_Khan",
     "annualViews": 164392,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "amit-tandon-other": {
     "title": "Amit Tandon",
@@ -109,7 +122,8 @@
     "wikiTitle": "Amit Tandon",
     "wikiUrl": "https://en.wikipedia.org/wiki/Amit_Tandon",
     "annualViews": 62493,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "amitabh-bachchan-other": {
     "title": "Amitabh Bachchan",
@@ -117,7 +131,8 @@
     "wikiTitle": "Amitabh Bachchan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
     "annualViews": 2473716,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "andaz-apna-apna-film": {
     "title": "Andaz Apna Apna",
@@ -141,7 +156,8 @@
     "wikiTitle": "Andrew Schulz",
     "wikiUrl": "https://en.wikipedia.org/wiki/Andrew_Schulz",
     "annualViews": 1062445,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "anurag-kashyap-film": {
     "title": "Anurag Kashyap",
@@ -157,7 +173,8 @@
     "wikiTitle": "Arjan Bajwa",
     "wikiUrl": "https://en.wikipedia.org/wiki/Arjan_Bajwa",
     "annualViews": 119740,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "arjun-kapoor-other": {
     "title": "Arjun Kapoor",
@@ -165,7 +182,8 @@
     "wikiTitle": "Arjun Kapoor",
     "wikiUrl": "https://en.wikipedia.org/wiki/Arjun_Kapoor",
     "annualViews": 831554,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "around-the-world-in-80-days-book": {
     "title": "Around the World in 80 Days",
@@ -173,7 +191,13 @@
     "wikiTitle": "Around the World in Eighty Days",
     "wikiUrl": "https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days",
     "annualViews": 349911,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Verne_Tour_du_Monde.jpg/330px-Verne_Tour_du_Monde.jpg",
+      "w": 330,
+      "h": 491
+    }
   },
   "attitude-the-secret-of-stand-up-comedy-book": {
     "title": "Attitude: The Secret of Stand-Up Comedy",
@@ -183,7 +207,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:19:28.966Z",
     "llmScore": 75,
-    "llmReason": "Specialized book for stand-up comedy enthusiasts; unlikely known outside the craft."
+    "llmReason": "Specialized book for stand-up comedy enthusiasts; unlikely known outside the craft.",
+    "image": null
   },
   "audible-other": {
     "title": "Audible",
@@ -193,7 +218,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:19:37.023Z",
     "llmScore": 5,
-    "llmReason": "Extremely popular audiobook platform, frequently advertised across various media, including podcasts."
+    "llmReason": "Extremely popular audiobook platform, frequently advertised across various media, including podcasts.",
+    "image": null
   },
   "avatar-film": {
     "title": "Avatar",
@@ -257,7 +283,8 @@
     "wikiTitle": "Barn Burning",
     "wikiUrl": "https://en.wikipedia.org/wiki/Barn_Burning",
     "annualViews": 34432,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "barry-tv": {
     "title": "Barry",
@@ -275,7 +302,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:19:47.819Z",
     "llmScore": 90,
-    "llmReason": "Vague title \"Bergman's\" and obscure content reference suggest very limited public recognition, even for enthusiasts."
+    "llmReason": "Vague title \"Bergman's\" and obscure content reference suggest very limited public recognition, even for enthusiasts.",
+    "image": null
   },
   "bharti-singh-other": {
     "title": "Bharti Singh",
@@ -283,7 +311,8 @@
     "wikiTitle": "Bharti Singh",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bharti_Singh",
     "annualViews": 653395,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "bill-hader-other": {
     "title": "Bill Hader",
@@ -291,7 +320,8 @@
     "wikiTitle": "Bill Hader",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bill_Hader",
     "annualViews": 1608811,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "billy-wilder-film": {
     "title": "Billy Wilder",
@@ -333,7 +363,8 @@
     "wikiTitle": "Bobby Lee",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bobby_Lee",
     "annualViews": 974006,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "bourne-series-film": {
     "title": "Bourne series",
@@ -409,7 +440,8 @@
     "wikiTitle": "Cherrapunji",
     "wikiUrl": "https://en.wikipedia.org/wiki/Cherrapunji",
     "annualViews": 154641,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "cinema-speculation-book": {
     "title": "Cinema Speculation",
@@ -417,7 +449,13 @@
     "wikiTitle": "Cinema Speculation",
     "wikiUrl": "https://en.wikipedia.org/wiki/Cinema_Speculation",
     "annualViews": 43140,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/1/1e/Cinema_Speculation_%28Quentin_Tarantino%29.png",
+      "w": 255,
+      "h": 383
+    }
   },
   "cockfighter-book": {
     "title": "Cockfighter",
@@ -425,7 +463,13 @@
     "wikiTitle": "Cockfighter",
     "wikiUrl": "https://en.wikipedia.org/wiki/Cockfighter",
     "annualViews": 23248,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/9/97/Cockfighter_poster.jpg",
+      "w": 260,
+      "h": 396
+    }
   },
   "comedy-circus-tv": {
     "title": "Comedy Circus",
@@ -441,7 +485,8 @@
     "wikiTitle": "Conan O'Brien",
     "wikiUrl": "https://en.wikipedia.org/wiki/Conan_O'Brien",
     "annualViews": 2164322,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "craig-ferguson-other": {
     "title": "Craig Ferguson",
@@ -449,7 +494,8 @@
     "wikiTitle": "Craig Ferguson",
     "wikiUrl": "https://en.wikipedia.org/wiki/Craig_Ferguson",
     "annualViews": 812316,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "crashing-tv": {
     "title": "Crashing",
@@ -467,7 +513,13 @@
     "wikiTitle": "Crime and Punishment",
     "wikiUrl": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
     "annualViews": 1088369,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/4b/Crimeandpunishmentcover.png",
+      "w": 255,
+      "h": 391
+    }
   },
   "cryotherapy-other": {
     "title": "Cryotherapy",
@@ -475,7 +527,8 @@
     "wikiTitle": "Cryotherapy",
     "wikiUrl": "https://en.wikipedia.org/wiki/Cryotherapy",
     "annualViews": 156404,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "dangal-film": {
     "title": "Dangal",
@@ -493,7 +546,8 @@
     "wikiTitle": "Daniel Kitson",
     "wikiUrl": "https://en.wikipedia.org/wiki/Daniel_Kitson",
     "annualViews": 65653,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "dave-chappelle-other": {
     "title": "Dave Chappelle",
@@ -501,7 +555,8 @@
     "wikiTitle": "Dave Chappelle",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dave_Chappelle",
     "annualViews": 1618853,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "dave-chappelle-specials-other": {
     "title": "Dave Chappelle specials",
@@ -511,7 +566,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:28:01.415Z",
     "llmScore": 5,
-    "llmReason": "Dave Chappelle is a household name in comedy and entertainment."
+    "llmReason": "Dave Chappelle is a household name in comedy and entertainment.",
+    "image": null
   },
   "decision-to-leave-film": {
     "title": "Decision to Leave",
@@ -587,7 +643,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:28:12.004Z",
     "llmScore": 75,
-    "llmReason": "A niche instructional book for actors and directors, known within the film community but not widely."
+    "llmReason": "A niche instructional book for actors and directors, known within the film community but not widely.",
+    "image": null
   },
   "diwaar-mein-ek-khidki-rehti-thi-book": {
     "title": "Diwaar Mein Ek Khidki Rehti Thi",
@@ -597,7 +654,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:28:17.766Z",
     "llmScore": 60,
-    "llmReason": "A niche cult classic, known within literary circles but not widely recognized outside them."
+    "llmReason": "A niche cult classic, known within literary circles but not widely recognized outside them.",
+    "image": null
   },
   "don-rickles-other": {
     "title": "Don Rickles",
@@ -605,7 +663,8 @@
     "wikiTitle": "Don Rickles",
     "wikiUrl": "https://en.wikipedia.org/wiki/Don_Rickles",
     "annualViews": 972958,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "door-film": {
     "title": "Door",
@@ -663,7 +722,8 @@
     "wikiTitle": "Eddie Murphy",
     "wikiUrl": "https://en.wikipedia.org/wiki/Eddie_Murphy",
     "annualViews": 3206922,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "ek-ladhi-paav-podcast": {
     "title": "Ek Ladhi Paav",
@@ -673,7 +733,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:28:28.764Z",
     "llmScore": 85,
-    "llmReason": "Highly niche Indian podcast, known primarily to fans of its specific hosts and guests."
+    "llmReason": "Highly niche Indian podcast, known primarily to fans of its specific hosts and guests.",
+    "image": null
   },
   "elia-kazan-quote-other": {
     "title": "Elia Kazan quote",
@@ -683,7 +744,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:29:06.930Z",
     "llmScore": 75,
-    "llmReason": "Elia Kazan is known to film enthusiasts, but his quotes aren't widely recognized by the general public."
+    "llmReason": "Elia Kazan is known to film enthusiasts, but his quotes aren't widely recognized by the general public.",
+    "image": null
   },
   "embrace-the-pause-a-story-of-comedy-book": {
     "title": "Embrace the Pause: A Story of Comedy",
@@ -693,7 +755,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:29:13.979Z",
     "llmScore": 75,
-    "llmReason": "A book discussed briefly on a podcast, likely unknown to general audiences."
+    "llmReason": "A book discussed briefly on a podcast, likely unknown to general audiences.",
+    "image": null
   },
   "fahrenheit-451-book": {
     "title": "Fahrenheit 451",
@@ -701,7 +764,13 @@
     "wikiTitle": "Fahrenheit 451",
     "wikiUrl": "https://en.wikipedia.org/wiki/Fahrenheit_451",
     "annualViews": 1053068,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/db/Fahrenheit_451_1st_ed_cover.jpg",
+      "w": 260,
+      "h": 390
+    }
   },
   "farmley-other": {
     "title": "Farmley",
@@ -711,7 +780,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:29:22.216Z",
     "llmScore": 75,
-    "llmReason": "A niche online retailer for food hampers, unlikely to be known outside specific circles."
+    "llmReason": "A niche online retailer for food hampers, unlikely to be known outside specific circles.",
+    "image": null
   },
   "farmley-date-bites-other": {
     "title": "Farmley Date Bites",
@@ -721,7 +791,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:29:27.541Z",
     "llmScore": 75,
-    "llmReason": "Likely known only to podcast listeners and snack enthusiasts who have heard of it."
+    "llmReason": "Likely known only to podcast listeners and snack enthusiasts who have heard of it.",
+    "image": null
   },
   "fight-club-film": {
     "title": "Fight Club",
@@ -737,7 +808,8 @@
     "wikiTitle": "Film Heritage Foundation",
     "wikiUrl": "https://en.wikipedia.org/wiki/Film_Heritage_Foundation",
     "annualViews": 6858,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "fincher-film": {
     "title": "Fincher",
@@ -755,7 +827,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T05:07:57.565Z",
     "llmScore": 70,
-    "llmReason": "Niche book for working comedians, mentioned on a podcast. Obscure to general audience."
+    "llmReason": "Niche book for working comedians, mentioned on a podcast. Obscure to general audience.",
+    "image": null
   },
   "fire-film": {
     "title": "Fire",
@@ -773,7 +846,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:24.310Z",
     "llmScore": 95,
-    "llmReason": "Completely unknown term discussed in a podcast; 'Fizwizz' has no public recognition."
+    "llmReason": "Completely unknown term discussed in a podcast; 'Fizwizz' has no public recognition.",
+    "image": null
   },
   "food-inc-film": {
     "title": "Food, Inc.",
@@ -807,7 +881,8 @@
     "wikiTitle": "Gajraj Rao",
     "wikiUrl": "https://en.wikipedia.org/wiki/Gajraj_Rao",
     "annualViews": 156373,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "game-of-thrones-tv": {
     "title": "Game of Thrones",
@@ -841,7 +916,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:33.506Z",
     "llmScore": 10,
-    "llmReason": "Widely known event, though the specific podcast context makes it slightly less universal."
+    "llmReason": "Widely known event, though the specific podcast context makes it slightly less universal.",
+    "image": null
   },
   "ghachar-ghochar-book": {
     "title": "Ghachar Ghochar",
@@ -849,7 +925,13 @@
     "wikiTitle": "Ghachar Ghochar",
     "wikiUrl": "https://en.wikipedia.org/wiki/Ghachar_Ghochar",
     "annualViews": 24904,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/0/04/Ghachar_Ghochar.jpg",
+      "w": 257,
+      "h": 386
+    }
   },
   "goli-maar-bheje-music": {
     "title": "Goli Maar Bheje",
@@ -859,7 +941,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:37.207Z",
     "llmScore": 75,
-    "llmReason": "An obscure song mentioned in a podcast, likely unknown outside specific enthusiast circles."
+    "llmReason": "An obscure song mentioned in a podcast, likely unknown outside specific enthusiast circles.",
+    "image": null
   },
   "groucho-marx-other": {
     "title": "Groucho Marx",
@@ -867,7 +950,8 @@
     "wikiTitle": "Groucho Marx",
     "wikiUrl": "https://en.wikipedia.org/wiki/Groucho_Marx",
     "annualViews": 701837,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "gulaal-film": {
     "title": "Gulaal",
@@ -899,7 +983,8 @@
     "wikiTitle": "Half-Life 2",
     "wikiUrl": "https://en.wikipedia.org/wiki/Half-Life_2",
     "annualViews": 444910,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "half-life-alyx-other": {
     "title": "Half-Life: Alyx",
@@ -907,7 +992,8 @@
     "wikiTitle": "Half-Life: Alyx",
     "wikiUrl": "https://en.wikipedia.org/wiki/Half-Life%3A_Alyx",
     "annualViews": 283567,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "hansal-mehta-other": {
     "title": "Hansal Mehta",
@@ -915,7 +1001,8 @@
     "wikiTitle": "Hansal Mehta",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hansal_Mehta",
     "annualViews": 116499,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "happy-patel-film": {
     "title": "Happy Patel",
@@ -931,7 +1018,13 @@
     "wikiTitle": "Harry Potter",
     "wikiUrl": "https://en.wikipedia.org/wiki/Harry_Potter",
     "annualViews": 3327706,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Harry_Potter_logo.svg/330px-Harry_Potter_logo.svg.png",
+      "w": 330,
+      "h": 119
+    }
   },
   "harry-potter-and-the-goblet-of-fire-film": {
     "title": "Harry Potter and the Goblet of Fire",
@@ -947,7 +1040,13 @@
     "wikiTitle": "Harry Potter and the Half-Blood Prince",
     "wikiUrl": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince",
     "annualViews": 289474,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b5/Harry_Potter_and_the_Half-Blood_Prince_cover.png",
+      "w": 258,
+      "h": 387
+    }
   },
   "harry-potter-and-the-order-of-the-phoenix-book": {
     "title": "Harry Potter and the Order of the Phoenix",
@@ -955,7 +1054,13 @@
     "wikiTitle": "Harry Potter and the Order of the Phoenix",
     "wikiUrl": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Order_of_the_Phoenix",
     "annualViews": 291723,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/7/70/Harry_Potter_and_the_Order_of_the_Phoenix.jpg",
+      "w": 253,
+      "h": 392
+    }
   },
   "health-anxiety-other": {
     "title": "Health Anxiety",
@@ -965,7 +1070,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:41.850Z",
     "llmScore": 75,
-    "llmReason": "Niche topic, likely only recognized by those interested in mental health or specific podcasts."
+    "llmReason": "Niche topic, likely only recognized by those interested in mental health or specific podcasts.",
+    "image": null
   },
   "heidi-book": {
     "title": "Heidi",
@@ -973,7 +1079,13 @@
     "wikiTitle": "Heidi",
     "wikiUrl": "https://en.wikipedia.org/wiki/Heidi",
     "annualViews": 326924,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Spyri_Heidi_Cover_1887.jpg/330px-Spyri_Heidi_Cover_1887.jpg",
+      "w": 330,
+      "h": 513
+    }
   },
   "hera-pheri-film": {
     "title": "Herā Pherī",
@@ -999,7 +1111,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:49.057Z",
     "llmScore": 70,
-    "llmReason": "A niche book for film enthusiasts, specifically those interested in Hitchcock and filmmaking."
+    "llmReason": "A niche book for film enthusiasts, specifically those interested in Hitchcock and filmmaking.",
+    "image": null
   },
   "hogi-pyar-ki-jeet-film": {
     "title": "Hogi Pyar Ki Jeet",
@@ -1017,7 +1130,8 @@
     "wikiTitle": "Hollywood Smothers",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hollywood_Smothers",
     "annualViews": 24225,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "home-made-goan-fish-curry-rice-other": {
     "title": "Home-made Goan Fish Curry Rice",
@@ -1027,7 +1141,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:55.885Z",
     "llmScore": 75,
-    "llmReason": "A specific dish at a small, unadvertised restaurant mentioned on a podcast. Obscure."
+    "llmReason": "A specific dish at a small, unadvertised restaurant mentioned on a podcast. Obscure.",
+    "image": null
   },
   "hot-ones-podcast": {
     "title": "Hot Ones",
@@ -1035,7 +1150,8 @@
     "wikiTitle": "Hot Ones",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hot_Ones",
     "annualViews": 336422,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "how-to-kill-in-comedy-book": {
     "title": "How to Kill in Comedy",
@@ -1045,7 +1161,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:59.702Z",
     "llmScore": 75,
-    "llmReason": "A niche instructional book on comedy writing, unlikely to be known outside the field."
+    "llmReason": "A niche instructional book on comedy writing, unlikely to be known outside the field.",
+    "image": null
   },
   "hulchul-film": {
     "title": "Hulchul",
@@ -1097,7 +1214,13 @@
     "wikiTitle": "I'm Dying Up Here",
     "wikiUrl": "https://en.wikipedia.org/wiki/I'm_Dying_Up_Here",
     "annualViews": 61990,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e3/ImDyingUpHereTitleCard.png/330px-ImDyingUpHereTitleCard.png",
+      "w": 330,
+      "h": 185
+    }
   },
   "ike-other": {
     "title": "Ike",
@@ -1105,7 +1228,8 @@
     "wikiTitle": "In Other Waters",
     "wikiUrl": "https://en.wikipedia.org/wiki/In_Other_Waters",
     "annualViews": 10061,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "indias-got-talent-tv": {
     "title": "India's Got Talent",
@@ -1129,7 +1253,8 @@
     "wikiTitle": "Inside the NBA",
     "wikiUrl": "https://en.wikipedia.org/wiki/Inside_the_NBA",
     "annualViews": 245275,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "interstellar-film": {
     "title": "Interstellar",
@@ -1145,7 +1270,8 @@
     "wikiTitle": "Jack Benny",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jack_Benny",
     "annualViews": 360367,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "jailbirds-tv": {
     "title": "Jailbirds",
@@ -1161,7 +1287,8 @@
     "wikiTitle": "James Acaster",
     "wikiUrl": "https://en.wikipedia.org/wiki/James_Acaster",
     "annualViews": 706467,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "jane-eyre-book": {
     "title": "Jane Eyre",
@@ -1169,7 +1296,13 @@
     "wikiTitle": "Jane Eyre",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jane_Eyre",
     "annualViews": 1089609,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Jane_Eyre_title_page.jpg/330px-Jane_Eyre_title_page.jpg",
+      "w": 330,
+      "h": 566
+    }
   },
   "jawan-film": {
     "title": "Jawan",
@@ -1185,7 +1318,8 @@
     "wikiTitle": "Jimmy Carr",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jimmy_Carr",
     "annualViews": 1679861,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "john-oliver-other": {
     "title": "John Oliver",
@@ -1193,7 +1327,8 @@
     "wikiTitle": "John Oliver",
     "wikiUrl": "https://en.wikipedia.org/wiki/John_Oliver",
     "annualViews": 843841,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "josephs-bakery-other": {
     "title": "Joseph's Bakery",
@@ -1203,7 +1338,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:09:45.854Z",
     "llmScore": 90,
-    "llmReason": "Likely unknown outside a very specific region of India, mentioned briefly on a podcast."
+    "llmReason": "Likely unknown outside a very specific region of India, mentioned briefly on a podcast.",
+    "image": null
   },
   "jugnuma-film": {
     "title": "Jugnuma",
@@ -1261,7 +1397,8 @@
     "wikiTitle": "Kiku Sharda",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kiku_Sharda",
     "annualViews": 158374,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "koffee-with-karan-tv": {
     "title": "Koffee with Karan",
@@ -1301,7 +1438,8 @@
     "wikiTitle": "Krushna Abhishek",
     "wikiUrl": "https://en.wikipedia.org/wiki/Krushna_Abhishek",
     "annualViews": 430740,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "kurosawas-autobiography-book": {
     "title": "Kurosawa's autobiography",
@@ -1311,7 +1449,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:09:56.151Z",
     "llmScore": 55,
-    "llmReason": "Akira Kurosawa is famous, but his autobiography is likely unknown to most."
+    "llmReason": "Akira Kurosawa is famous, but his autobiography is likely unknown to most.",
+    "image": null
   },
   "la-vecchia-roma-other": {
     "title": "La Vecchia Roma",
@@ -1321,7 +1460,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:00.559Z",
     "llmScore": 75,
-    "llmReason": "A restaurant mentioned in a podcast, not widely known outside of a specific context."
+    "llmReason": "A restaurant mentioned in a podcast, not widely known outside of a specific context.",
+    "image": null
   },
   "lakshya-film": {
     "title": "Lakshya",
@@ -1339,7 +1479,13 @@
     "wikiTitle": "Leaves of Grass",
     "wikiUrl": "https://en.wikipedia.org/wiki/Leaves_of_Grass",
     "annualViews": 192866,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Walt_Whitman%2C_steel_engraving%2C_July_1854.jpg/330px-Walt_Whitman%2C_steel_engraving%2C_July_1854.jpg",
+      "w": 330,
+      "h": 432
+    }
   },
   "lokah-film": {
     "title": "Lokah",
@@ -1349,7 +1495,7 @@
     "annualViews": 4000,
     "llmScore": null,
     "llmReason": null,
-    "fetchedAt": "2026-05-01T08:26:54.934Z"
+    "fetchedAt": "2026-05-31T10:49:14.401Z"
   },
   "lost-in-translation-film": {
     "title": "Lost in Translation",
@@ -1377,7 +1523,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:11.288Z",
     "llmScore": 50,
-    "llmReason": "Louie CK's specials are well-known in comedy circles but less so generally."
+    "llmReason": "Louie CK's specials are well-known in comedy circles but less so generally.",
+    "image": null
   },
   "louis-ck-other": {
     "title": "Louis C.K.",
@@ -1385,7 +1532,8 @@
     "wikiTitle": "Louis C.K.",
     "wikiUrl": "https://en.wikipedia.org/wiki/Louis_C.K.",
     "annualViews": 1174334,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "made-in-heaven-tv": {
     "title": "Made In Heaven",
@@ -1403,7 +1551,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:15.933Z",
     "llmScore": 85,
-    "llmReason": "Mentioned by name on a podcast, likely only known to comedy fans."
+    "llmReason": "Mentioned by name on a podcast, likely only known to comedy fans.",
+    "image": null
   },
   "mallory-towers-book": {
     "title": "Mallory Towers",
@@ -1411,7 +1560,13 @@
     "wikiTitle": "Malory Towers",
     "wikiUrl": "https://en.wikipedia.org/wiki/Malory_Towers",
     "annualViews": 100625,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/6/62/FirstTermAtMaloryTowers.jpg",
+      "w": 245,
+      "h": 393
+    }
   },
   "manchester-by-the-sea-film": {
     "title": "Manchester by the Sea",
@@ -1453,7 +1608,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:19.853Z",
     "llmScore": 75,
-    "llmReason": "Likely only known by a specific diaspora or those familiar with South Asian comedy scenes."
+    "llmReason": "Likely only known by a specific diaspora or those familiar with South Asian comedy scenes.",
+    "image": null
   },
   "master-of-none-tv": {
     "title": "Master of None",
@@ -1495,7 +1651,8 @@
     "wikiTitle": "Mel Brooks",
     "wikiUrl": "https://en.wikipedia.org/wiki/Mel_Brooks",
     "annualViews": 3209676,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "memories-of-murder-film": {
     "title": "Memories of Murder",
@@ -1523,7 +1680,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 60,
-    "llmReason": "Working It Out is a well-known comedy podcast among standup fans, but not mainstream beyond that audience."
+    "llmReason": "Working It Out is a well-known comedy podcast among standup fans, but not mainstream beyond that audience.",
+    "image": null
   },
   "mike-nichols-a-life-book": {
     "title": "Mike Nichols: A Life",
@@ -1533,7 +1691,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 75,
-    "llmReason": "Mark Harris' 2021 biography — critically acclaimed but niche to film-and-theater readers."
+    "llmReason": "Mark Harris' 2021 biography — critically acclaimed but niche to film-and-theater readers.",
+    "image": null
   },
   "minnal-murali-film": {
     "title": "Minnal Murali",
@@ -1565,7 +1724,13 @@
     "wikiTitle": "Moby-Dick",
     "wikiUrl": "https://en.wikipedia.org/wiki/Moby-Dick",
     "annualViews": 1170031,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Moby-Dick_FE_title_page.jpg/330px-Moby-Dick_FE_title_page.jpg",
+      "w": 330,
+      "h": 542
+    }
   },
   "modern-love-tv": {
     "title": "Modern Love",
@@ -1583,7 +1748,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 60,
-    "llmReason": "Ali autobiography ('The Greatest: My Own Story') — culturally significant figure, but the book itself is mid-tier in awareness."
+    "llmReason": "Ali autobiography ('The Greatest: My Own Story') — culturally significant figure, but the book itself is mid-tier in awareness.",
+    "image": null
   },
   "money-heist-tv": {
     "title": "Money Heist",
@@ -1641,7 +1807,8 @@
     "wikiTitle": "New Zealand",
     "wikiUrl": "https://en.wikipedia.org/wiki/New_Zealand",
     "annualViews": 4687250,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "nishanchi-film": {
     "title": "Nishanchi",
@@ -1673,7 +1840,8 @@
     "wikiTitle": "Normal Gossip",
     "wikiUrl": "https://en.wikipedia.org/wiki/Normal_Gossip",
     "annualViews": 13458,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "normal-people-book": {
     "title": "Normal People",
@@ -1681,7 +1849,13 @@
     "wikiTitle": "Normal People",
     "wikiUrl": "https://en.wikipedia.org/wiki/Normal_People",
     "annualViews": 315345,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/a/a0/Normal_People_%28Rooney_novel%29.png",
+      "w": 249,
+      "h": 401
+    }
   },
   "notes-from-underground-book": {
     "title": "Notes from Underground",
@@ -1689,7 +1863,13 @@
     "wikiTitle": "Notes from Underground",
     "wikiUrl": "https://en.wikipedia.org/wiki/Notes_from_Underground",
     "annualViews": 390483,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%B8%D0%B7_%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D1%8F._%D0%9F%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D1%8C_%D0%A4.%D0%9C._%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%281866%29_%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0.jpg/330px-%D0%97%D0%B0%D0%BF%D0%B8%D1%81%D0%BA%D0%B8_%D0%B8%D0%B7_%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D1%8F._%D0%9F%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D1%8C_%D0%A4.%D0%9C._%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%281866%29_%D0%BE%D0%B1%D0%BB%D0%BE%D0%B6%D0%BA%D0%B0.jpg",
+      "w": 330,
+      "h": 563
+    }
   },
   "over-coffee-other": {
     "title": "O'ver Coffee",
@@ -1699,7 +1879,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 92,
-    "llmReason": "Local cafe reference — very obscure, barely findable."
+    "llmReason": "Local cafe reference — very obscure, barely findable.",
+    "image": null
   },
   "old-friends-tv": {
     "title": "Old Friends",
@@ -1725,7 +1906,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 60,
-    "llmReason": "OneFineStay luxury vacation rental marketplace — niche brand awareness, far smaller than Airbnb."
+    "llmReason": "OneFineStay luxury vacation rental marketplace — niche brand awareness, far smaller than Airbnb.",
+    "image": null
   },
   "oscar-wars-book": {
     "title": "Oscar Wars",
@@ -1735,7 +1917,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 75,
-    "llmReason": "Michael Schulman's 2023 history of the Oscars — a niche film-industry read."
+    "llmReason": "Michael Schulman's 2023 history of the Oscars — a niche film-industry read.",
+    "image": null
   },
   "oscar-wilde-other": {
     "title": "Oscar Wilde",
@@ -1743,7 +1926,8 @@
     "wikiTitle": "Oscar Wilde",
     "wikiUrl": "https://en.wikipedia.org/wiki/Oscar_Wilde",
     "annualViews": 1990828,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "oye-lucky-lucky-oye-film": {
     "title": "Oye Lucky! Lucky Oye!",
@@ -1849,7 +2033,8 @@
     "wikiTitle": "Pavan Malhotra",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pavan_Malhotra",
     "annualViews": 118514,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "perks-of-being-a-wallflower-film": {
     "title": "Perks of Being a Wallflower",
@@ -1875,7 +2060,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 95,
-    "llmReason": "Local Goa restaurant — very obscure to anyone outside the Goa dining scene."
+    "llmReason": "Local Goa restaurant — very obscure to anyone outside the Goa dining scene.",
+    "image": null
   },
   "phir-kabhi-film": {
     "title": "Phir Kabhi",
@@ -1901,7 +2087,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 50,
-    "llmReason": "Pilot V10 pen — recognizable consumer stationery brand among writers, but not a household name."
+    "llmReason": "Pilot V10 pen — recognizable consumer stationery brand among writers, but not a household name.",
+    "image": null
   },
   "pithamagan-film": {
     "title": "Pithamagan",
@@ -1925,7 +2112,8 @@
     "wikiTitle": "Preity Zinta",
     "wikiUrl": "https://en.wikipedia.org/wiki/Preity_Zinta",
     "annualViews": 1998101,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "quentin-tarantino-other": {
     "title": "Quentin Tarantino",
@@ -1933,7 +2121,8 @@
     "wikiTitle": "Quentin Tarantino",
     "wikiUrl": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
     "annualViews": 3675424,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "raone-film": {
     "title": "Ra.One",
@@ -1957,7 +2146,8 @@
     "wikiTitle": "Raju Srivastav",
     "wikiUrl": "https://en.wikipedia.org/wiki/Raju_Srivastav",
     "annualViews": 198562,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "raman-raghav-20-film": {
     "title": "Raman Raghav 2.0",
@@ -1981,7 +2171,8 @@
     "wikiTitle": "Rani Mukerji",
     "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Mukerji",
     "annualViews": 1362937,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "razzies-film": {
     "title": "Razzies",
@@ -2007,7 +2198,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:17:07.053Z",
     "llmScore": 45,
-    "llmReason": "A trending wellness therapy, recognized within health and beauty communities, but not a general household term."
+    "llmReason": "A trending wellness therapy, recognized within health and beauty communities, but not a general household term.",
+    "image": null
   },
   "revolutionary-road-film": {
     "title": "Revolutionary Road",
@@ -2023,7 +2215,8 @@
     "wikiTitle": "Richard Pryor",
     "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Pryor",
     "annualViews": 1705473,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "robinson-crusoe-book": {
     "title": "Robinson Crusoe",
@@ -2031,7 +2224,13 @@
     "wikiTitle": "Robinson Crusoe",
     "wikiUrl": "https://en.wikipedia.org/wiki/Robinson_Crusoe",
     "annualViews": 582928,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Robinson_Crusoe_1719_1st_edition.jpg/330px-Robinson_Crusoe_1719_1st_edition.jpg",
+      "w": 330,
+      "h": 285
+    }
   },
   "rome-other": {
     "title": "Rome",
@@ -2039,7 +2238,8 @@
     "wikiTitle": "Rome",
     "wikiUrl": "https://en.wikipedia.org/wiki/Rome",
     "annualViews": 2164254,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sb-strong-other": {
     "title": "S.B. Strong",
@@ -2049,7 +2249,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:17:11.367Z",
     "llmScore": 88,
-    "llmReason": "An Audible title, likely niche, not widely known beyond dedicated audio drama fans."
+    "llmReason": "An Audible title, likely niche, not widely known beyond dedicated audio drama fans.",
+    "image": null
   },
   "sabar-bonda-film": {
     "title": "Sabar Bonda",
@@ -2081,7 +2282,8 @@
     "wikiTitle": "Salman Khan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Salman_Khan",
     "annualViews": 3097840,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sandheep-reddy-vanga-post-other": {
     "title": "Sandheep Reddy Vanga post",
@@ -2091,7 +2293,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:17:16.211Z",
     "llmScore": 100,
-    "llmReason": "A specific post by an Indian director, mentioned in a niche podcast, has almost no public recognition."
+    "llmReason": "A specific post by an Indian director, mentioned in a niche podcast, has almost no public recognition.",
+    "image": null
   },
   "satya-film": {
     "title": "Satya",
@@ -2123,7 +2326,13 @@
     "wikiTitle": "The Secret Seven",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Secret_Seven",
     "annualViews": 73654,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/8/89/TheSecretSeven.jpg",
+      "w": 205,
+      "h": 290
+    }
   },
   "sethu-film": {
     "title": "Sethu",
@@ -2139,7 +2348,8 @@
     "wikiTitle": "Shah Rukh Khan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
     "annualViews": 3900354,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "shaktimaan-tv": {
     "title": "Shaktimaan",
@@ -2163,7 +2373,13 @@
     "wikiTitle": "Shantaram (novel)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Shantaram_(novel)",
     "annualViews": 213079,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/b9/GDR_Shantaram.jpg",
+      "w": 245,
+      "h": 365
+    }
   },
   "she-tv": {
     "title": "She",
@@ -2179,7 +2395,13 @@
     "wikiTitle": "Sherlock Holmes and the Christmas Demon",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sherlock_Holmes_and_the_Christmas_Demon",
     "annualViews": 2171,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/f/f6/Sherlock_Holmes_and_the_Christmas_Demon.jpg",
+      "w": 257,
+      "h": 402
+    }
   },
   "shillong-other": {
     "title": "Shillong",
@@ -2187,7 +2409,8 @@
     "wikiTitle": "Shillong",
     "wikiUrl": "https://en.wikipedia.org/wiki/Shillong",
     "annualViews": 259192,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sinners-film": {
     "title": "Sinners",
@@ -2255,7 +2478,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:17:36.699Z",
     "llmScore": 35,
-    "llmReason": "A popular Enid Blyton boarding school series, widely read in Commonwealth countries, not globally universal."
+    "llmReason": "A popular Enid Blyton boarding school series, widely read in Commonwealth countries, not globally universal.",
+    "image": null
   },
   "steve-martin-other": {
     "title": "Steve Martin",
@@ -2263,7 +2487,8 @@
     "wikiTitle": "Steve Martin",
     "wikiUrl": "https://en.wikipedia.org/wiki/Steve_Martin",
     "annualViews": 2391197,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "stewart-lee-other": {
     "title": "Stewart Lee",
@@ -2271,7 +2496,8 @@
     "wikiTitle": "Stewart Lee",
     "wikiUrl": "https://en.wikipedia.org/wiki/Stewart_Lee",
     "annualViews": 311918,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "stoker-film": {
     "title": "Stoker",
@@ -2329,7 +2555,8 @@
     "wikiTitle": "Sudesh Lehri",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sudesh_Lehri",
     "annualViews": 125289,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sulemani-keeda-film": {
     "title": "Sulemani Keeda",
@@ -2345,7 +2572,8 @@
     "wikiTitle": "Sunil Grover",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sunil_Grover",
     "annualViews": 398256,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sunset-boulevard-film": {
     "title": "Sunset Boulevard",
@@ -2397,7 +2625,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 95,
-    "llmReason": "Local Goa restaurant — very obscure."
+    "llmReason": "Local Goa restaurant — very obscure.",
+    "image": null
   },
   "tenet-film": {
     "title": "Tenet",
@@ -2461,7 +2690,13 @@
     "wikiTitle": "The Catcher in the Rye",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Catcher_in_the_Rye",
     "annualViews": 1022321,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/The_Catcher_in_the_Rye_%281951%2C_first_edition_cover%29.jpg/330px-The_Catcher_in_the_Rye_%281951%2C_first_edition_cover%29.jpg",
+      "w": 330,
+      "h": 384
+    }
   },
   "the-comedians-comedian-podcast": {
     "title": "The Comedian's Comedian",
@@ -2469,7 +2704,8 @@
     "wikiTitle": "The Comedian's Comedian with Stuart Goldsmith",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Comedian's_Comedian_with_Stuart_Goldsmith",
     "annualViews": 4183,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "the-crown-tv": {
     "title": "The Crown",
@@ -2501,7 +2737,13 @@
     "wikiTitle": "The Famous Five",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Famous_Five",
     "annualViews": 240317,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/e/ed/FiveOnATreasureIsland.jpg",
+      "w": 248,
+      "h": 378
+    }
   },
   "the-godfather-film": {
     "title": "The Godfather",
@@ -2527,7 +2769,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 78,
-    "llmReason": "Coppola's production notebook for The Godfather — niche but cherished among film-history readers."
+    "llmReason": "Coppola's production notebook for The Godfather — niche but cherished among film-history readers.",
+    "image": null
   },
   "the-godfather-part-ii-film": {
     "title": "The Godfather Part II",
@@ -2567,7 +2810,13 @@
     "wikiTitle": "The Hitchhiker's Guide to the Galaxy (novel)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(novel)",
     "annualViews": 206916,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/b/bd/H2G2_UK_front_cover.jpg",
+      "w": 200,
+      "h": 350
+    }
   },
   "the-hound-of-the-baskervilles-book": {
     "title": "The Hound of the Baskervilles",
@@ -2575,7 +2824,13 @@
     "wikiTitle": "The Hound of the Baskervilles",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
     "annualViews": 345919,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Cover_%28Hound_of_Baskervilles%2C_1902%29.jpg/330px-Cover_%28Hound_of_Baskervilles%2C_1902%29.jpg",
+      "w": 330,
+      "h": 520
+    }
   },
   "the-illustrated-classics-book": {
     "title": "The Illustrated Classics",
@@ -2585,7 +2840,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 78,
-    "llmReason": "Classics Illustrated comics — recognizable to readers of a certain generation, niche today."
+    "llmReason": "Classics Illustrated comics — recognizable to readers of a certain generation, niche today.",
+    "image": null
   },
   "the-impeccable-theory-of-the-privileged-book": {
     "title": "The Impeccable Theory of the Privileged",
@@ -2595,7 +2851,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 92,
-    "llmReason": "Obscure musical project (mis-tagged as a book) — very hard to find awareness for."
+    "llmReason": "Obscure musical project (mis-tagged as a book) — very hard to find awareness for.",
+    "image": null
   },
   "the-interminable-suicide-of-gregory-church-other": {
     "title": "The Interminable Suicide of Gregory Church",
@@ -2605,7 +2862,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 88,
-    "llmReason": "Daniel Kitson stage show — beloved cult piece in alt-comedy circles, but very niche to the broader public."
+    "llmReason": "Daniel Kitson stage show — beloved cult piece in alt-comedy circles, but very niche to the broader public.",
+    "image": null
   },
   "the-interview-tv": {
     "title": "The Interview",
@@ -2623,7 +2881,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 95,
-    "llmReason": "Bangalore-based school — sponsor mention, almost no public awareness as a recommendation."
+    "llmReason": "Bangalore-based school — sponsor mention, almost no public awareness as a recommendation.",
+    "image": null
   },
   "the-lost-weekend-film": {
     "title": "The Lost Weekend",
@@ -2665,7 +2924,13 @@
     "wikiTitle": "The Outsiders (novel)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Outsiders_(novel)",
     "annualViews": 536604,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Outsiders_%281967%29_1st_edition_front_cover.jpg/330px-The_Outsiders_%281967%29_1st_edition_front_cover.jpg",
+      "w": 330,
+      "h": 479
+    }
   },
   "the-pianist-film": {
     "title": "The Pianist",
@@ -2681,7 +2946,13 @@
     "wikiTitle": "The Rise and Fall of the Third Reich",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_the_Third_Reich",
     "annualViews": 152096,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/William_L._Shirer_-_The_Rise_and_Fall_of_the_Third_Reich.jpg",
+      "w": 186,
+      "h": 275
+    }
   },
   "the-roses-film": {
     "title": "The Roses",
@@ -2697,7 +2968,13 @@
     "wikiTitle": "The Rosie Project",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Rosie_Project",
     "annualViews": 65937,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/5/53/The_Rosie_Project.jpg",
+      "w": 255,
+      "h": 392
+    }
   },
   "the-shadow-and-the-dark-book": {
     "title": "The Shadow and the Dark",
@@ -2707,7 +2984,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 95,
-    "llmReason": "Niche debut novel — barely any general awareness."
+    "llmReason": "Niche debut novel — barely any general awareness.",
+    "image": null
   },
   "the-simpsons-tv": {
     "title": "The Simpsons",
@@ -2725,7 +3003,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 60,
-    "llmReason": "George Stephanopoulos 2024 nonfiction — moderate awareness, mainstream news-readers."
+    "llmReason": "George Stephanopoulos 2024 nonfiction — moderate awareness, mainstream news-readers.",
+    "image": null
   },
   "the-social-network-film": {
     "title": "The Social Network",
@@ -2751,7 +3030,13 @@
     "wikiTitle": "The Three Musketeers",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
     "annualViews": 911138,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Dartagnan-musketeers.jpg/330px-Dartagnan-musketeers.jpg",
+      "w": 330,
+      "h": 345
+    }
   },
   "the-village-tv": {
     "title": "The Village",
@@ -2767,7 +3052,8 @@
     "wikiTitle": "Theo Von",
     "wikiUrl": "https://en.wikipedia.org/wiki/Theo_Von",
     "annualViews": 2510317,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "three-billboards-film": {
     "title": "Three Billboards",
@@ -2785,7 +3071,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 95,
-    "llmReason": "Local restaurant reference — obscure."
+    "llmReason": "Local restaurant reference — obscure.",
+    "image": null
   },
   "tim-dillon-other": {
     "title": "Tim Dillon",
@@ -2795,7 +3082,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 30,
-    "llmReason": "Tim Dillon — quite popular standup comedian and podcast host in the comedy mainstream."
+    "llmReason": "Tim Dillon — quite popular standup comedian and podcast host in the comedy mainstream.",
+    "image": null
   },
   "trailer-park-boys-tv": {
     "title": "Trailer Park Boys",
@@ -2837,7 +3125,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 70,
-    "llmReason": "Comedy insider podcast (Joe List & Mark Normand) — well known among comedy fans, niche otherwise."
+    "llmReason": "Comedy insider podcast (Joe List & Mark Normand) — well known among comedy fans, niche otherwise.",
+    "image": null
   },
   "twenty-thousand-leagues-under-the-sea-book": {
     "title": "Twenty Thousand Leagues Under the Sea",
@@ -2845,7 +3134,13 @@
     "wikiTitle": "Twenty Thousand Leagues Under the Seas",
     "wikiUrl": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
     "annualViews": 460806,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Houghton_FC8_V5946_869ve_-_Verne%2C_frontispiece.jpg/330px-Houghton_FC8_V5946_869ve_-_Verne%2C_frontispiece.jpg",
+      "w": 330,
+      "h": 507
+    }
   },
   "udta-punjab-film": {
     "title": "Udta Punjab",
@@ -2887,7 +3182,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 45,
-    "llmReason": "Varun Grover — popular Indian comedian and lyricist, recognizable in Indian comedy."
+    "llmReason": "Varun Grover — popular Indian comedian and lyricist, recognizable in Indian comedy.",
+    "image": null
   },
   "vinod-kumar-shukla-documentary-film": {
     "title": "Vinod Kumar Shukla documentary",
@@ -2963,7 +3259,8 @@
     "wikiTitle": "Woody Allen",
     "wikiUrl": "https://en.wikipedia.org/wiki/Woody_Allen",
     "annualViews": 3620812,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "woody-allen-movies-film": {
     "title": "Woody Allen movies",
@@ -2979,7 +3276,8 @@
     "wikiTitle": "Working It Out",
     "wikiUrl": "https://en.wikipedia.org/wiki/Working_It_Out",
     "annualViews": 5391,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "young-frankenstein-film": {
     "title": "Young Frankenstein",
@@ -3005,7 +3303,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 25,
-    "llmReason": "Zakir Khan — one of the most popular Indian standup comedians, very mainstream in India."
+    "llmReason": "Zakir Khan — one of the most popular Indian standup comedians, very mainstream in India.",
+    "image": null
   },
   "zen-in-the-art-of-standup-comedy-book": {
     "title": "Zen in the Art of Standup Comedy",
@@ -3015,7 +3314,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 85,
-    "llmReason": "Niche standup-comedy book — known mainly to working comedians."
+    "llmReason": "Niche standup-comedy book — known mainly to working comedians.",
+    "image": null
   },
   "10-ka-dum-tv": {
     "title": "10 Ka Dum",
@@ -3035,7 +3335,8 @@
     "annualViews": 64930,
     "llmScore": null,
     "llmReason": null,
-    "fetchedAt": "2026-05-01T07:08:12.560Z"
+    "fetchedAt": "2026-05-01T07:08:12.560Z",
+    "image": null
   },
   "piers-morgan-podcast-podcast": {
     "title": "Piers Morgan Podcast",
@@ -3045,7 +3346,8 @@
     "annualViews": null,
     "llmScore": 40,
     "llmReason": "Piers Morgan's podcast — recognizable name, moderate audience reach.",
-    "fetchedAt": "2026-05-01T07:52:34.154Z"
+    "fetchedAt": "2026-05-01T07:52:34.154Z",
+    "image": null
   },
   "tarang-hardikar-other": {
     "title": "Tarang Hardikar",
@@ -3055,7 +3357,8 @@
     "annualViews": null,
     "llmScore": 82,
     "llmReason": "Indian standup comedian — niche even within Indian comedy fandom.",
-    "fetchedAt": "2026-05-01T07:52:34.154Z"
+    "fetchedAt": "2026-05-01T07:52:34.154Z",
+    "image": null
   },
   "the-godfather-a-film-we-cant-refuse-podcast": {
     "title": "The Godfather: A Film We Can't Refuse",
@@ -3065,6 +3368,7 @@
     "annualViews": null,
     "llmScore": 85,
     "llmReason": "Niche film-history podcast about the making of The Godfather.",
-    "fetchedAt": "2026-05-01T07:52:34.154Z"
+    "fetchedAt": "2026-05-01T07:52:34.154Z",
+    "image": null
   }
 }
