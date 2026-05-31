@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { getGuests } from "../lib/firestore";
+import { getGuests } from "../lib/data";
 import { User } from "lucide-react";
 
 function GuestSkeleton() {

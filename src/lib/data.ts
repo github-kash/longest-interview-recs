@@ -25,7 +25,17 @@ export interface Mention {
   }>;
 }
 
-interface Work { id: string; title: string; mediaType: string; creator: string; }
+// Poster/cover art resolved by enrich-works.ts (see public/data/works.json):
+// TMDB posters for film/tv, TMDB headshots for people in "other", Wikipedia
+// thumbnail for books (and for people TMDB doesn't know), null → monogram.
+export type WorkImage =
+  | { source: "tmdb"; tmdbId: number; tmdbType: "movie" | "tv"; posterPath: string }
+  | { source: "tmdb-person"; tmdbId: number; profilePath: string }
+  | { source: "wikipedia"; url: string; w: number; h: number }
+  | { source: "itunes"; url: string; w: number; h: number }
+  | null;
+
+interface Work { id: string; title: string; mediaType: string; creator: string; image?: WorkImage; }
 interface Guest { id: string; name: string; bio: string; imageUrl: string; source?: string; }
 interface Episode { id: string; youtubeId: string; title: string; publishedAt: string; }
 
@@ -46,6 +56,7 @@ interface WorkEnrichment {
   // when the work was scored from Wikipedia views or hasn't been rated yet.
   llmScore?: number | null;
   llmReason?: string | null;
+  image?: WorkImage;
   fetchedAt: string;
 }
 
@@ -177,9 +188,13 @@ async function loadData(): Promise<NormalizedData> {
 }
 
 function hydrate(m: Mention, data: NormalizedData): Mention {
+  const work = data.works.get(m.workId);
+  // Fold the work's poster/cover (from works.json) onto the work the cards see.
+  // Without this, enrichment never reaches the UI — only id/title/mediaType do.
+  const enriched = work ? { ...work, image: data.workEnrichment.get(m.workId)?.image ?? null } : work;
   return {
     ...m,
-    work: data.works.get(m.workId),
+    work: enriched,
     guest: data.guests.get(m.guestId),
     episode: data.episodes.get(m.episodeId),
   };
@@ -255,14 +270,6 @@ export async function getGuestWithMentions(guestId: string) {
   episodes.sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""));
 
   return { ...guest, mentions: guestMentions, episodes };
-}
-
-export async function updateMentionStatus(_id: string, _isReviewed: boolean) {
-  console.warn("updateMentionStatus is a no-op on the static deploy. Edit public/data/recommendations.json instead.");
-}
-
-export async function deleteMention(_id: string) {
-  console.warn("deleteMention is a no-op on the static deploy. Edit public/data/recommendations.json instead.");
 }
 
 // ── Obscurity Index ──────────────────────────────────────────────────────────

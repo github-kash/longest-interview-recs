@@ -1,7 +1,73 @@
 {
-  "_doc": "Manual overrides for cases where enrich-works.ts picks the wrong Wikipedia page. Key = workId (slug of title-mediaType, exactly as it appears in works.json). Value = either the Wikipedia article title (string), or { wikiTitle?, annualViews?, note? } for advanced cases (e.g. setting a manual annual-views number when the work isn't on Wikipedia at all). The script re-fetches whenever an entry here changes.",
+  "_doc": "Manual overrides keyed by workId (slug of title-mediaType, exactly as in works.json). Value is either the Wikipedia article title (string) or an object: { wikiTitle?, annualViews?, note? } for obscurity tweaks, and/or { image } to fix card art. image forms: { tmdbId } forces a film/tv poster, { tmdbPersonId } forces a person headshot (use for people miscategorized as film, or 'other' people the auto-detector missed), and null forces the monogram. The script re-fetches whenever an entry here changes.",
 
   "kbc-tv": "Kaun Banega Crorepati",
+
+  "the-office-tv": {
+    "wikiTitle": "The Office",
+    "image": { "tmdbId": 2316 },
+    "note": "Two things pinned here. (1) Image: the TMDB search endpoint kept returning a JSONP-wrapped cached response via the local network proxy, so the popularity match failed to write — forcing the US Office (TMDB 2316, the default top match; Indian adaptation is 90762). (2) wikiTitle: pinned to the plain 'The Office' page (~175k views/yr) to preserve the pre-existing obscurity score — without this pin, the Indian-context disambiguation re-resolves to 'The Office (Indian TV series)' (~56k). NOTE: the literal US show page is 'The Office (American TV series)' (~2.3M views/yr), which is more accurate if you want it scored as the mainstream hit it is."
+  },
+
+  "akele-hum-akele-tum-film": {
+    "image": { "tmdbId": 16894 },
+    "note": "Popularity match grabbed the unrelated 'Hum Bhi Akele Tum Bhi Akele' (2020). Forced the 1995 Aamir Khan film. (wikiTitle deliberately NOT pinned: enrich-works.ts skips a cached entry whose override wikiTitle equals the cached one, ignoring the image field — so pinning would silently drop this image override. The plain title resolves unambiguously to the same Wikipedia page, so the obscurity score is unchanged.)"
+  },
+
+  "black-friday-film": {
+    "image": { "tmdbId": 28740 },
+    "note": "Popularity match grabbed an unrelated English 'Black Friday' (2021). Forced Anurag Kashyap's Hindi 'Black Friday' (2004, TMDB 28740) about the 1993 Bombay blasts."
+  },
+
+  "dug-dug-film": {
+    "image": { "tmdbId": 855297 },
+    "note": "Popularity match grabbed 'Dug Up' (2013). Forced Ritwik Pareek's 'Dug Dug' (डुग डुग; the motorcycle-accident-becomes-a-religion satire — TMDB mislabels the release year). No Wikipedia page, so the LLM obscurity score (65) is preserved across re-fetch."
+  },
+
+  "hogi-pyar-ki-jeet-film": {
+    "image": { "tmdbId": 227832 },
+    "note": "Popularity match grabbed 'Jayam' (2002). Forced 'Hogi Pyaar Ki Jeet' (1999). No Wikipedia page, so the LLM obscurity score (75) is preserved."
+  },
+
+  "anurag-kashyap-film": {
+    "image": { "tmdbPersonId": 85670 },
+    "note": "Person-shaped pick (the filmmaker), not a film — popularity match grabbed 'AK vs AK'. Forced his TMDB person headshot (85670: Gangs of Wasseypur, Sacred Games, Dev.D). (wikiTitle NOT pinned — 'Anurag Kashyap' resolves to the same person page, score unchanged.)"
+  },
+
+  "varun-grover-other": {
+    "image": { "tmdbPersonId": 1505913 },
+    "note": "Comedian/writer Varun Grover. Auto-detection missed him (bare name not a clean Q5 page). Forced his TMDB headshot (1505913: Gangs of Wasseypur, Sacred Games lyrics)."
+  },
+
+  "pawan-malhotra-other": {
+    "image": { "tmdbPersonId": 53379 },
+    "note": "Actor Pawan Malhotra. Auto-detection's name-match guard rejected the Wikipedia page 'Pavan Malhotra' (transliteration v/w). Forced his TMDB headshot (53379)."
+  },
+
+  "tim-dillon-other": {
+    "image": { "tmdbPersonId": 2419859 },
+    "note": "Comedian Tim Dillon. Auto-detection missed him (bare name → disambiguation/no clean Q5 page). Forced his TMDB headshot (2419859)."
+  },
+
+  "zakir-khan-other": {
+    "image": { "tmdbPersonId": 1835237 },
+    "note": "The comedian Zakir Khan. Auto-detection missed him because the bare 'Zakir Khan' Wikipedia title is a disambiguation page (not Wikidata Q5); the comedian lives at 'Zakir Khan (comedian)'. Forced his TMDB headshot."
+  },
+
+  "billy-wilder-film": {
+    "image": { "tmdbPersonId": 3146 },
+    "note": "Person-shaped pick (director Billy Wilder), tagged 'film' so it grabbed a movie poster. Forced his TMDB headshot (3146)."
+  },
+
+  "fincher-film": {
+    "image": { "tmdbPersonId": 7467 },
+    "note": "Person-shaped pick (director David Fincher), tagged 'film' so it grabbed a movie poster. Forced his TMDB headshot (7467: Fight Club, Se7en, Gone Girl)."
+  },
+
+  "sofia-coppola-film": {
+    "image": { "tmdbPersonId": 1769 },
+    "note": "Person-shaped pick (director Sofia Coppola), tagged 'film' so it grabbed a movie poster. Forced her TMDB headshot (1769: Lost in Translation, The Virgin Suicides)."
+  },
 
   "lokah-film": {
     "wikiTitle": "Lokah Chapter 1: Chandra",
