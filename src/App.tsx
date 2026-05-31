@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React from "react";
 import { BrowserRouter as Router, Routes, Route, Link, NavLink } from "react-router-dom";
 import ExplorePage from "./components/ExplorePage";
 import GuestsPage from "./components/GuestsPage";
@@ -7,17 +7,12 @@ import InsightsPage from "./components/InsightsPage";
 import { Search, Users, BarChart3 } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { initFirebase } from "./firebase";
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
 export default function App() {
-  useEffect(() => {
-    initFirebase();
-  }, []);
-
   return (
     <Router>
       <div className="min-h-screen bg-paper text-ink font-sans">
@@ -101,6 +96,18 @@ export default function App() {
                 </svg>
                 <span>@kxshmkxsh</span>
               </a>
+            </p>
+            <p className="text-[10px] text-ink-faint/80 mt-3 max-w-xl mx-auto leading-relaxed">
+              Film &amp; TV artwork from{" "}
+              <a
+                href="https://www.themoviedb.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline-offset-2 hover:text-ink hover:underline transition-colors"
+              >
+                TMDB
+              </a>
+              . This product uses the TMDB API but is not endorsed or certified by TMDB.
             </p>
           </div>
         </footer>

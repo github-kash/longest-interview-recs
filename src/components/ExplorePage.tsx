@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { getMentionsNormalized } from "../lib/firestore";
+import { getMentionsNormalized } from "../lib/data";
+import { RecThumb } from "./RecThumb";
 import { Film, Book, Tv, Mic, Search, ExternalLink, Heart, Youtube, LayoutGrid, List } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -40,77 +41,10 @@ const formatDate = (iso?: string) => {
   }
 };
 
-const MEDIA_TINTS: Record<string, string> = {
-  film: "from-slate-200 via-slate-100 to-stone-50",
-  book: "from-amber-100 via-amber-50 to-stone-50",
-  tv: "from-emerald-100 via-emerald-50 to-stone-50",
-  podcast: "from-violet-100 via-violet-50 to-stone-50",
-  music: "from-rose-100 via-rose-50 to-stone-50",
-  other: "from-stone-200 via-stone-100 to-stone-50",
-};
-
-const MONO_SKIP = new Set(["the", "a", "an", "of", "and", "or", "to", "in", "on", "for", "&", "with"]);
-
-function monogram(title: string): string {
-  const words = (title || "").trim().split(/\s+/).filter((w) => w && !MONO_SKIP.has(w.toLowerCase()));
-  const clean = (s: string) => s.replace(/[^A-Za-z0-9]/g, "");
-  if (words.length === 0) {
-    const c = clean(title || "");
-    return (c.slice(0, 2) || "·").toUpperCase();
-  }
-  if (words.length === 1) {
-    const c = clean(words[0]);
-    return ((c.length >= 2 ? c.slice(0, 2) : c) || "·").toUpperCase();
-  }
-  const a = clean(words[0])[0] || "";
-  const b = clean(words[1])[0] || "";
-  return (a + b).toUpperCase() || "·";
-}
-
-function RecThumb({ title, mediaType, googleUrl }: { title: string; mediaType?: string; googleUrl?: string }) {
-  const tint = MEDIA_TINTS[mediaType || "other"] || MEDIA_TINTS.other;
-  const mark = monogram(title);
-
-  const inner = (
-    <div className={cn("absolute inset-0 bg-gradient-to-br", tint)}>
-      <div className="absolute inset-0 flex items-center justify-center">
-        <span className="font-serif italic text-7xl sm:text-8xl text-ink/85 leading-none tracking-tight transition-transform duration-500 group-hover/thumb:scale-[1.04]">
-          {mark}
-        </span>
-      </div>
-      {mediaType && (
-        <span className="absolute bottom-3 left-4 inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.22em] text-ink/55">
-          <MediaTypeIcon type={mediaType} className="w-3 h-3" />
-          {mediaType}
-        </span>
-      )}
-      <span className="absolute bottom-3 right-4 inline-flex items-center gap-1 text-[10px] uppercase tracking-[0.2em] text-ink/0 group-hover/thumb:text-ink/70 transition-colors">
-        Search
-        <ExternalLink className="w-3 h-3" />
-      </span>
-    </div>
-  );
-
-  if (googleUrl) {
-    return (
-      <a
-        href={googleUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="block aspect-video relative overflow-hidden group/thumb"
-        aria-label={`Search Google for ${title}`}
-      >
-        {inner}
-      </a>
-    );
-  }
-  return <div className="aspect-video relative overflow-hidden group/thumb">{inner}</div>;
-}
-
 function CardSkeleton() {
   return (
     <div className="bg-paper-soft border border-rule rounded-lg overflow-hidden animate-pulse">
-      <div className="aspect-video bg-rule-soft" />
+      <div className="aspect-[2/3] bg-rule-soft" />
       <div className="p-6 sm:p-7 space-y-3">
         <div className="h-3 bg-rule-soft rounded w-16" />
         <div className="h-7 bg-rule-soft rounded w-3/4" />
@@ -387,7 +321,7 @@ function RecommendationCard({ mention: m, index = 0, showThumb = true }: any) {
     >
       {/* Monogram thumbnail (per rec, clickable → Google search) */}
       {showThumb && (
-        <RecThumb title={m.work?.title || ""} mediaType={m.work?.mediaType} googleUrl={googleUrl} />
+        <RecThumb title={m.work?.title || ""} mediaType={m.work?.mediaType} image={m.work?.image} googleUrl={googleUrl} />
       )}
 
       {/* Body */}

@@ -100,7 +100,7 @@ The override path runs in the image phase and skips the TMDB/Wikipedia lookup, e
 
 ### Env
 
-New `TMDB_API_KEY` (v3 API key) in `.env.local`. **Action item for the owner:** free signup at themoviedb.org → Settings → API → v3 key. If the key is absent, the image phase logs a warning and skips (like the LLM phase without `GEMINI_API_KEY`), so the build still works — cards just fall back to monogram/Wikipedia.
+New `TMDB_API_KEY` (v3 API key) in `.env`. **Action item for the owner:** free signup at themoviedb.org → Settings → API → v3 key. If the key is absent, the image phase logs a warning and skips (like the LLM phase without `GEMINI_API_KEY`), so the build still works — cards just fall back to monogram/Wikipedia.
 
 ## Rendering layer — `ExplorePage.tsx`
 
@@ -138,7 +138,7 @@ TMDB terms require crediting the source and not implying endorsement. Add a smal
 
 ## Action items
 
-1. **Owner:** obtain a free TMDB v3 API key, add `TMDB_API_KEY` to `.env.local`.
+1. **Owner:** obtain a free TMDB v3 API key, add `TMDB_API_KEY` to `.env`.
 2. Implement the TMDB image phase in `enrich-works.ts` (+ `--refresh-images`).
 3. Thread `image` through `src/lib/firestore.ts`.
 4. Rewrite `RecThumb` / `CardSkeleton` in `ExplorePage.tsx`; remove overlay label.

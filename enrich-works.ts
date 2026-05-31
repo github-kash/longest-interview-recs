@@ -25,7 +25,17 @@ const OUT_PATH       = path.join(__dirname, "public", "data", "works.json");
 const OVERRIDES_PATH = path.join(__dirname, "public", "data", "works-overrides.json");
 
 const REFRESH = process.argv.includes("--refresh");
+const REFRESH_IMAGES = process.argv.includes("--refresh-images");
 const UA = "longest-interview-recs/1.0 (https://longest-interview-recs.vercel.app)";
+
+// Poster/cover art for rec cards. TMDB for film/tv (high-res; UI builds a
+// srcset from posterPath); Wikipedia thumbnail for books (rendered native-size);
+// null → monogram fallback. The KEY being ABSENT means "not yet processed";
+// `null` means "processed, no image found" (so re-runs skip it).
+type WorkImage =
+  | { source: "tmdb"; tmdbId: number; tmdbType: "movie" | "tv"; posterPath: string }
+  | { source: "wikipedia"; url: string; w: number; h: number }
+  | null;
 
 interface Enriched {
   title: string;
@@ -38,6 +48,7 @@ interface Enriched {
   // re-call the API.
   llmScore: number | null;
   llmReason: string | null;
+  image?: WorkImage;
   fetchedAt: string;
 }
 
@@ -46,7 +57,7 @@ interface Enriched {
 // instead of "KBC (TV channel)". Two forms:
 //   "kbc-tv": "Kaun Banega Crorepati"
 //   "tarang-harkay-other": { "annualViews": 1000, "note": "estimated" }
-type OverrideValue = string | { wikiTitle?: string; annualViews?: number; note?: string };
+type OverrideValue = string | { wikiTitle?: string; annualViews?: number; note?: string; image?: { tmdbId?: number } | null };
 async function readOverrides(): Promise<Record<string, OverrideValue>> {
   try {
     return JSON.parse(await fs.readFile(OVERRIDES_PATH, "utf-8"));
@@ -77,6 +88,7 @@ interface WikiSummary {
   type?: string;
   title?: string;
   content_urls?: { desktop?: { page?: string } };
+  thumbnail?: { source: string; width: number; height: number };
 }
 
 async function getSummary(title: string): Promise<WikiSummary | null> {
@@ -179,6 +191,44 @@ async function getAnnualViews(wikiTitle: string): Promise<number | null> {
   } catch {
     return null;
   }
+}
+
+// ── TMDB image lookup ──────────────────────────────────────────────────────
+const TMDB_BASE = "https://api.themoviedb.org/3";
+
+// Search TMDB by title and take the top (most popular) result that has a poster.
+// No release year is available in the source data, so this is popularity-matched
+// — wrong matches get corrected via works-overrides.json (`image.tmdbId`).
+// NOTE: these THROW on network/HTTP failure (vs returning null for "no poster
+// found"). The caller distinguishes the two: a genuine miss → image:null, a
+// network error → leave the work unprocessed so a re-run retries it.
+async function searchTmdb(title: string, mediaType: string, key: string): Promise<WorkImage> {
+  const type = mediaType === "tv" ? "tv" : "movie";
+  const res = await fetch(
+    `${TMDB_BASE}/search/${type}?api_key=${key}&query=${encodeURIComponent(title)}&include_adult=false`,
+    { headers: { Accept: "application/json" } }
+  );
+  if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
+  const data: any = await res.json();
+  const hit = (data.results || []).find((r: any) => r.poster_path);
+  return hit ? { source: "tmdb", tmdbId: hit.id, tmdbType: type, posterPath: hit.poster_path } : null;
+}
+
+// Override path: fetch a specific TMDB id's poster (when the popularity match was wrong).
+async function tmdbPosterById(id: number, mediaType: string, key: string): Promise<WorkImage> {
+  const type = mediaType === "tv" ? "tv" : "movie";
+  const res = await fetch(`${TMDB_BASE}/${type}/${id}?api_key=${key}`, { headers: { Accept: "application/json" } });
+  if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
+  const data: any = await res.json();
+  return data.poster_path ? { source: "tmdb", tmdbId: id, tmdbType: type, posterPath: data.poster_path } : null;
+}
+
+// Book covers reuse the Wikipedia summary thumbnail we already resolve for views.
+async function bookImageFromWiki(wikiTitle: string | null): Promise<WorkImage> {
+  if (!wikiTitle) return null;
+  const s = await getSummary(wikiTitle);
+  const th = s?.thumbnail;
+  return th?.source ? { source: "wikipedia", url: th.source, w: th.width, h: th.height } : null;
 }
 
 async function rateWithLLM(
@@ -435,6 +485,76 @@ async function main() {
       await new Promise(r => setTimeout(r, DELAY_MS));
     }
   }
+  // ── Image phase: poster/cover art for rec cards ───────────────────────────
+  // TMDB for film/tv, Wikipedia thumbnail for books, null (→ monogram) for the
+  // rest. Independent of the views/LLM phases above. Idempotent: only fills
+  // works missing the `image` key (or every work with --refresh-images).
+  const NO_IMAGES = process.argv.includes("--no-images");
+  const tmdbKey = process.env.TMDB_API_KEY;
+  const imgTargets = Object.values(out).filter((e) => REFRESH_IMAGES || !("image" in e));
+  let imgTmdb = 0, imgWiki = 0, imgNone = 0, imgPending = 0;
+
+  // Probe TMDB once. If the key is missing/invalid or api.themoviedb.org is
+  // unreachable (e.g. a corporate proxy blocks it), we skip film/tv lookups and
+  // leave those works UNPROCESSED (no `image` key) rather than timing out on all
+  // ~190 and poisoning the cache with nulls. A re-run on a good network fills them.
+  let tmdbOk = false;
+  const needTmdb = imgTargets.some((e) => e.mediaType === "film" || e.mediaType === "tv");
+  if (!NO_IMAGES && tmdbKey && needTmdb) {
+    try {
+      const probe = await fetch(`${TMDB_BASE}/configuration?api_key=${tmdbKey}`, { headers: { Accept: "application/json" } });
+      tmdbOk = probe.ok;
+      if (!probe.ok) console.log(`⚠  TMDB key check failed (HTTP ${probe.status}) — film/TV posters left pending.`);
+    } catch (err: any) {
+      console.log(`⚠  TMDB unreachable (${err?.cause?.code || err?.code || "network error"}) — film/TV posters left pending.\n   Re-run \`npm run enrich:works\` from a network that can reach api.themoviedb.org.`);
+    }
+  }
+
+  if (!NO_IMAGES && imgTargets.length > 0) {
+    console.log(`\nResolving images for ${imgTargets.length} work${imgTargets.length === 1 ? "" : "s"}…\n`);
+    for (const e of imgTargets) {
+      const id = slug(`${e.title}-${e.mediaType}`);
+      const ov = getOverride(overrides, id);
+      process.stdout.write(`  [${e.mediaType.padEnd(7)}] ${e.title.slice(0, 38).padEnd(38)} `);
+
+      // Explicit image override: force a TMDB id, or force the monogram with null.
+      if (ov && typeof ov === "object" && "image" in ov) {
+        if (ov.image && ov.image.tmdbId != null) {
+          if (!tmdbOk) { imgPending++; console.log("· TMDB unavailable — override pending"); continue; }
+          try {
+            e.image = await tmdbPosterById(ov.image.tmdbId, e.mediaType, tmdbKey!);
+            if (e.image) { imgTmdb++; console.log(`✎ override tmdb #${ov.image.tmdbId}`); }
+            else { imgNone++; console.log(`✎ override tmdb #${ov.image.tmdbId} (no poster)`); }
+          } catch { imgPending++; console.log("✗ TMDB error — pending"); continue; }
+          await new Promise((r) => setTimeout(r, 250));
+        } else {
+          e.image = null; imgNone++; console.log("✎ override: monogram");
+        }
+        await fs.writeFile(OUT_PATH, JSON.stringify(out, null, 2));
+        continue;
+      }
+
+      if (e.mediaType === "film" || e.mediaType === "tv") {
+        if (!tmdbOk) { imgPending++; console.log(tmdbKey ? "· TMDB unavailable — pending" : "· TMDB key missing — pending"); continue; }
+        try {
+          e.image = await searchTmdb(e.title, e.mediaType, tmdbKey!);
+          if (e.image && e.image.source === "tmdb") { imgTmdb++; console.log(`✓ tmdb ${e.image.posterPath}`); }
+          else { imgNone++; console.log("— no TMDB poster"); }
+        } catch { imgPending++; console.log("✗ TMDB error — pending"); continue; }
+        await new Promise((r) => setTimeout(r, 250));
+      } else if (e.mediaType === "book") {
+        e.image = await bookImageFromWiki(e.wikiTitle);
+        if (e.image && e.image.source === "wikipedia") { imgWiki++; console.log(`✓ wiki cover ${e.image.w}×${e.image.h}`); }
+        else { imgNone++; console.log("— no Wikipedia cover"); }
+        await new Promise((r) => setTimeout(r, 200));
+      } else {
+        e.image = null; imgNone++; console.log("· monogram (no image source)");
+      }
+      await fs.writeFile(OUT_PATH, JSON.stringify(out, null, 2));
+    }
+    await fs.writeFile(OUT_PATH, JSON.stringify(out, null, 2));
+  }
+
   console.log(`\nWrote ${Object.keys(out).length} works to public/data/works.json`);
   console.log(`  Wikipedia added:    ${added}`);
   console.log(`  Wikipedia overridden: ${overridden}`);
@@ -443,6 +563,14 @@ async function main() {
   if (llmAdded || llmFailed) {
     console.log(`  LLM-rated added:    ${llmAdded}`);
     if (llmFailed) console.log(`  LLM-rated failed:   ${llmFailed}`);
+  }
+  if (imgTmdb || imgWiki || imgNone || imgPending) {
+    console.log(`  Images — TMDB:      ${imgTmdb}`);
+    console.log(`  Images — Wikipedia: ${imgWiki}`);
+    console.log(`  Images — none/mono: ${imgNone}`);
+    if (imgPending) console.log(`  Images — pending:   ${imgPending} (TMDB key missing/unreachable; re-run when connected)`);
+  } else if (!NO_IMAGES && !tmdbKey) {
+    console.log(`  Images: skipped — set TMDB_API_KEY to fetch film/TV posters.`);
   }
 }
 

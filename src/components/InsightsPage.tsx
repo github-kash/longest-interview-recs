@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { getInsights, type Insights, type InsightsGuestStrip, type InsightsRec } from "../lib/firestore";
+import { getInsights, type Insights, type InsightsGuestStrip, type InsightsRec } from "../lib/data";
 import { motion } from "motion/react";
 import { ExternalLink } from "lucide-react";
 
