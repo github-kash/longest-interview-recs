@@ -39,7 +39,13 @@
     "wikiTitle": "Alexander Rodnyansky",
     "wikiUrl": "https://en.wikipedia.org/wiki/Alexander_Rodnyansky",
     "annualViews": 21225,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 890138,
+      "tmdbType": "movie",
+      "posterPath": "/OClpEeRlHK3DrFO7QtWXtpDIOK.jpg"
+    }
   },
   "aaliyahs-podcast-podcast": {
     "title": "Aaliyah's podcast",
@@ -60,7 +66,13 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:16:21.026Z",
     "llmScore": 50,
-    "llmReason": "Mainstream in India, but largely unknown internationally beyond specific audiences."
+    "llmReason": "Mainstream in India, but largely unknown internationally beyond specific audiences.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1084812,
+      "tmdbType": "movie",
+      "posterPath": "/k5RWPaNjgRcNvGoawYaQHQwyctI.jpg"
+    }
   },
   "adolescence-film": {
     "title": "Adolescence",
@@ -68,7 +80,13 @@
     "wikiTitle": "Adolescence (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Adolescence_(film)",
     "annualViews": 4723,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 434398,
+      "tmdbType": "movie",
+      "posterPath": "/k6FClwc5rxbFf1PXsH8ZJxMQYvj.jpg"
+    }
   },
   "airbnb-other": {
     "title": "Airbnb",
@@ -77,15 +95,28 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Airbnb",
     "annualViews": 889385,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/888_Brannan%2C_San_Francisco%2C_2016.jpg/330px-888_Brannan%2C_San_Francisco%2C_2016.jpg",
+      "w": 330,
+      "h": 121
+    }
   },
   "akele-hum-akele-tum-film": {
     "title": "Akele Hum Akele Tum",
     "mediaType": "film",
     "wikiTitle": "Akele Hum Akele Tum",
     "wikiUrl": "https://en.wikipedia.org/wiki/Akele_Hum_Akele_Tum",
-    "annualViews": 153488,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 155658,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 16894,
+      "tmdbType": "movie",
+      "posterPath": "/6V6M8Gz9RriExwtAuQzd4eo3e1w.jpg"
+    }
   },
   "all-about-me-book": {
     "title": "All About Me",
@@ -114,7 +145,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Amanullah_Khan",
     "annualViews": 164392,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/King_Amanullah_Khan.jpg/330px-King_Amanullah_Khan.jpg",
+      "w": 330,
+      "h": 446
+    }
   },
   "amit-tandon-other": {
     "title": "Amit Tandon",
@@ -123,7 +159,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Amit_Tandon",
     "annualViews": 62493,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Amit-Tandon-Launch-of-Nisha-Rawals-single-Aye-Dil-Hai-Mushkil-21.jpg/330px-Amit-Tandon-Launch-of-Nisha-Rawals-single-Aye-Dil-Hai-Mushkil-21.jpg",
+      "w": 330,
+      "h": 529
+    }
   },
   "amitabh-bachchan-other": {
     "title": "Amitabh Bachchan",
@@ -132,7 +173,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Amitabh_Bachchan",
     "annualViews": 2473716,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 35780,
+      "profilePath": "/u69PvpWqGkywSm0YjFiw77j9eqS.jpg"
+    }
   },
   "andaz-apna-apna-film": {
     "title": "Andaz Apna Apna",
@@ -140,7 +185,13 @@
     "wikiTitle": "Andaz Apna Apna",
     "wikiUrl": "https://en.wikipedia.org/wiki/Andaz_Apna_Apna",
     "annualViews": 230806,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 58128,
+      "tmdbType": "movie",
+      "posterPath": "/a0GV2V3yif2DbsMCSBrivvSHUWQ.jpg"
+    }
   },
   "andhadhun-film": {
     "title": "Andhadhun",
@@ -148,7 +199,13 @@
     "wikiTitle": "Andhadhun",
     "wikiUrl": "https://en.wikipedia.org/wiki/Andhadhun",
     "annualViews": 448857,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 534780,
+      "tmdbType": "movie",
+      "posterPath": "/dy3K6hNvwE05siGgiLJcEiwgpdO.jpg"
+    }
   },
   "andrew-schulz-other": {
     "title": "Andrew Schulz",
@@ -157,15 +214,26 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Andrew_Schulz",
     "annualViews": 1062445,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1880755,
+      "profilePath": "/fdeYq1EraYvlYM3VmGXjIaSGoTz.jpg"
+    }
   },
   "anurag-kashyap-film": {
     "title": "Anurag Kashyap",
     "mediaType": "film",
     "wikiTitle": "Anurag Kashyap",
     "wikiUrl": "https://en.wikipedia.org/wiki/Anurag_Kashyap",
-    "annualViews": 1023601,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 988380,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 85670,
+      "profilePath": "/wS1aF7dFDnKC44ZbFkbDcIpmFq5.jpg"
+    }
   },
   "arjan-bajwa-other": {
     "title": "Arjan Bajwa",
@@ -174,7 +242,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Arjan_Bajwa",
     "annualViews": 119740,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 85472,
+      "profilePath": "/xs3nHpwwc4z46EthrTLJjub5nPs.jpg"
+    }
   },
   "arjun-kapoor-other": {
     "title": "Arjun Kapoor",
@@ -183,7 +255,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Arjun_Kapoor",
     "annualViews": 831554,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1034470,
+      "profilePath": "/24NE9QaKp66sM6C3eCsGUuleXXf.jpg"
+    }
   },
   "around-the-world-in-80-days-book": {
     "title": "Around the World in 80 Days",
@@ -227,7 +303,13 @@
     "wikiTitle": "Avatar",
     "wikiUrl": "https://en.wikipedia.org/wiki/Avatar",
     "annualViews": 411107,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 19995,
+      "tmdbType": "movie",
+      "posterPath": "/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg"
+    }
   },
   "avengers-endgame-film": {
     "title": "Avengers: Endgame",
@@ -235,7 +317,13 @@
     "wikiTitle": "Avengers: Endgame",
     "wikiUrl": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
     "annualViews": 2426189,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 299534,
+      "tmdbType": "movie",
+      "posterPath": "/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg"
+    }
   },
   "baby-driver-film": {
     "title": "Baby Driver",
@@ -243,7 +331,13 @@
     "wikiTitle": "Baby Driver",
     "wikiUrl": "https://en.wikipedia.org/wiki/Baby_Driver",
     "annualViews": 841756,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 339403,
+      "tmdbType": "movie",
+      "posterPath": "/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg"
+    }
   },
   "bala-film": {
     "title": "Bala",
@@ -251,7 +345,13 @@
     "wikiTitle": "Bala (2002 film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bala_(2002_film)",
     "annualViews": 28099,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 500852,
+      "tmdbType": "movie",
+      "posterPath": "/ae9yrSAS7nLZPbbkOm61pSuIqeo.jpg"
+    }
   },
   "bandar-film": {
     "title": "Bandar",
@@ -259,7 +359,13 @@
     "wikiTitle": "Bandar (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bandar_(film)",
     "annualViews": 321993,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 728877,
+      "tmdbType": "movie",
+      "posterPath": "/11o96eHuVhqzKdfRaQmBVSfOjf0.jpg"
+    }
   },
   "bandish-bandits-tv": {
     "title": "Bandish Bandits",
@@ -267,7 +373,13 @@
     "wikiTitle": "Bandish Bandits",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bandish_Bandits",
     "annualViews": 259220,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 106872,
+      "tmdbType": "tv",
+      "posterPath": "/ub1zXHPxqcKlFeUJMxdUq2LTDp7.jpg"
+    }
   },
   "bard-of-blood-tv": {
     "title": "Bard of Blood",
@@ -275,7 +387,13 @@
     "wikiTitle": "Bard of Blood",
     "wikiUrl": "https://en.wikipedia.org/wiki/Bard_of_Blood",
     "annualViews": 121698,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 91016,
+      "tmdbType": "tv",
+      "posterPath": "/5t1haWOmaWqwCm48D5zzDEKjSJZ.jpg"
+    }
   },
   "barn-burning-book": {
     "title": "Barn Burning",
@@ -292,7 +410,13 @@
     "wikiTitle": "Barry (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Barry_(TV_series)",
     "annualViews": 785969,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 73107,
+      "tmdbType": "tv",
+      "posterPath": "/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg"
+    }
   },
   "bergmans-book": {
     "title": "Bergman's",
@@ -312,7 +436,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Bharti_Singh",
     "annualViews": 653395,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1656028,
+      "profilePath": "/plZJAk6xToOUiELg6pU3hOYt1te.jpg"
+    }
   },
   "bill-hader-other": {
     "title": "Bill Hader",
@@ -321,15 +449,26 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Bill_Hader",
     "annualViews": 1608811,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 19278,
+      "profilePath": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+    }
   },
   "billy-wilder-film": {
     "title": "Billy Wilder",
     "mediaType": "film",
     "wikiTitle": "Billy Wilder",
     "wikiUrl": "https://en.wikipedia.org/wiki/Billy_Wilder",
-    "annualViews": 589470,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 590541,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 3146,
+      "profilePath": "/nWV9BDDCbRegP7etiPjl3vYnJEq.jpg"
+    }
   },
   "black-bag-film": {
     "title": "Black Bag",
@@ -337,7 +476,13 @@
     "wikiTitle": "Black Bag",
     "wikiUrl": "https://en.wikipedia.org/wiki/Black_Bag",
     "annualViews": 1582860,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1233575,
+      "tmdbType": "movie",
+      "posterPath": "/hHPovtU4b96LHcoeEwRkGHI5btw.jpg"
+    }
   },
   "black-friday-film": {
     "title": "Black Friday",
@@ -345,9 +490,15 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-04-30T19:27:35.409Z",
     "llmScore": 50,
-    "llmReason": "Popular in India, likely unknown elsewhere, cult following."
+    "llmReason": "Popular in India, likely unknown elsewhere, cult following.",
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 28740,
+      "tmdbType": "movie",
+      "posterPath": "/a5s6liMFTQd7EHvCSSjavu4piPr.jpg"
+    }
   },
   "blue-valentine-film": {
     "title": "Blue Valentine",
@@ -355,7 +506,13 @@
     "wikiTitle": "Blue Valentine (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Blue_Valentine_(film)",
     "annualViews": 696407,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 46705,
+      "tmdbType": "movie",
+      "posterPath": "/dc8BdKnDY5Iy28KzUGtHIXuqqFK.jpg"
+    }
   },
   "bobby-lee-other": {
     "title": "Bobby Lee",
@@ -364,7 +521,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Bobby_Lee",
     "annualViews": 974006,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 198149,
+      "profilePath": "/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
+    }
   },
   "bourne-series-film": {
     "title": "Bourne series",
@@ -374,7 +535,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:27:40.686Z",
     "llmScore": 30,
-    "llmReason": "Widely known action franchise, but not a household name like Inception or Harry Potter."
+    "llmReason": "Widely known action franchise, but not a household name like Inception or Harry Potter.",
+    "image": null
   },
   "burning-film": {
     "title": "Burning",
@@ -382,7 +544,13 @@
     "wikiTitle": "Combustion",
     "wikiUrl": "https://en.wikipedia.org/wiki/Combustion",
     "annualViews": 215392,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 491584,
+      "tmdbType": "movie",
+      "posterPath": "/kXiF80o74fE9gf3Utf9moAI7ar0.jpg"
+    }
   },
   "captain-america-civil-war-film": {
     "title": "Captain America: Civil War",
@@ -390,7 +558,13 @@
     "wikiTitle": "Captain America: Civil War",
     "wikiUrl": "https://en.wikipedia.org/wiki/Captain_America%3A_Civil_War",
     "annualViews": 867328,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 271110,
+      "tmdbType": "movie",
+      "posterPath": "/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg"
+    }
   },
   "captain-phillips-film": {
     "title": "Captain Phillips",
@@ -398,7 +572,13 @@
     "wikiTitle": "Captain Phillips (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Captain_Phillips_(film)",
     "annualViews": 695977,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 109424,
+      "tmdbType": "movie",
+      "posterPath": "/8Td0kkocW6sD3uRpzwfMfkqMWhx.jpg"
+    }
   },
   "chaar-phool-hain-aur-duniya-hai-film": {
     "title": "Chaar Phool Hain Aur Duniya Hai",
@@ -408,7 +588,13 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:27:46.029Z",
     "llmScore": 70,
-    "llmReason": "Unknown outside of niche film circles, mentioned briefly on a podcast."
+    "llmReason": "Unknown outside of niche film circles, mentioned briefly on a podcast.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1379874,
+      "tmdbType": "movie",
+      "posterPath": "/7G7w8N92E7MuWWWfxjYifI4Pbu8.jpg"
+    }
   },
   "chak-de-india-film": {
     "title": "Chak De! India",
@@ -416,7 +602,13 @@
     "wikiTitle": "Chak De! India",
     "wikiUrl": "https://en.wikipedia.org/wiki/Chak_De!_India",
     "annualViews": 306312,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 14163,
+      "tmdbType": "movie",
+      "posterPath": "/mmFMgEsTRCAGAtwffGpuo3mJsxN.jpg"
+    }
   },
   "challengers-film": {
     "title": "Challengers",
@@ -424,7 +616,13 @@
     "wikiTitle": "Challengers (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Challengers_(film)",
     "annualViews": 1225715,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 937287,
+      "tmdbType": "movie",
+      "posterPath": "/H6vke7zGiuLsz4v4RPeReb9rsv.jpg"
+    }
   },
   "chennai-express-film": {
     "title": "Chennai Express",
@@ -432,7 +630,13 @@
     "wikiTitle": "Chennai Express",
     "wikiUrl": "https://en.wikipedia.org/wiki/Chennai_Express",
     "annualViews": 497400,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 205022,
+      "tmdbType": "movie",
+      "posterPath": "/9j7XfhBJKNfidMCa8JsNbqU1waV.jpg"
+    }
   },
   "cherrapunji-other": {
     "title": "Cherrapunji",
@@ -441,7 +645,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Cherrapunji",
     "annualViews": 154641,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Cherrapunji.jpg/330px-Cherrapunji.jpg",
+      "w": 330,
+      "h": 443
+    }
   },
   "cinema-speculation-book": {
     "title": "Cinema Speculation",
@@ -477,7 +686,13 @@
     "wikiTitle": "Comedy Circus",
     "wikiUrl": "https://en.wikipedia.org/wiki/Comedy_Circus",
     "annualViews": 124922,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 6691,
+      "tmdbType": "tv",
+      "posterPath": "/b8QYyO7Hovn7VXqFwlxDb3pYGxt.jpg"
+    }
   },
   "conan-obrien-other": {
     "title": "Conan O'Brien",
@@ -486,7 +701,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Conan_O'Brien",
     "annualViews": 2164322,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 81200,
+      "profilePath": "/deRbViPut0t80miscBpP2DhBJU5.jpg"
+    }
   },
   "craig-ferguson-other": {
     "title": "Craig Ferguson",
@@ -495,7 +714,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Craig_Ferguson",
     "annualViews": 812316,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 24264,
+      "profilePath": "/mBxNrOxdQeM7bVBveE47Syj9ES6.jpg"
+    }
   },
   "crashing-tv": {
     "title": "Crashing",
@@ -505,7 +728,13 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:27:51.177Z",
     "llmScore": 65,
-    "llmReason": "A well-regarded show within comedy circles, but not widely known outside of them."
+    "llmReason": "A well-regarded show within comedy circles, but not widely known outside of them.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 65251,
+      "tmdbType": "tv",
+      "posterPath": "/kXgTnJXZ5KtJhEEuwiTRTRUejCt.jpg"
+    }
   },
   "crime-and-punishment-book": {
     "title": "Crime and Punishment",
@@ -528,7 +757,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Cryotherapy",
     "annualViews": 156404,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/KYK_ice_pack_760g.jpg/330px-KYK_ice_pack_760g.jpg",
+      "w": 330,
+      "h": 330
+    }
   },
   "dangal-film": {
     "title": "Dangal",
@@ -538,7 +772,13 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:27:56.362Z",
     "llmScore": 55,
-    "llmReason": "Popular in India, less known internationally outside of South Asia."
+    "llmReason": "Popular in India, less known internationally outside of South Asia.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 360814,
+      "tmdbType": "movie",
+      "posterPath": "/jLiA1WW3kL1K9lYfYmVj57RD74N.jpg"
+    }
   },
   "daniel-kitson-other": {
     "title": "Daniel Kitson",
@@ -547,7 +787,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Daniel_Kitson",
     "annualViews": 65653,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1271491,
+      "profilePath": "/gjUl5d2o2oa6DxwecJBqV2rJQ2z.jpg"
+    }
   },
   "dave-chappelle-other": {
     "title": "Dave Chappelle",
@@ -556,7 +800,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Dave_Chappelle",
     "annualViews": 1618853,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 4169,
+      "profilePath": "/hDVe67wjmjtbOTzDrFaJfcobcE.jpg"
+    }
   },
   "dave-chappelle-specials-other": {
     "title": "Dave Chappelle specials",
@@ -575,7 +823,13 @@
     "wikiTitle": "Decision to Leave",
     "wikiUrl": "https://en.wikipedia.org/wiki/Decision_to_Leave",
     "annualViews": 483150,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 705996,
+      "tmdbType": "movie",
+      "posterPath": "/zI8KZ4EdLUymWKX1YEkpZ0gtPUa.jpg"
+    }
   },
   "deewar-film": {
     "title": "Deewar",
@@ -583,7 +837,13 @@
     "wikiTitle": "Deewaar",
     "wikiUrl": "https://en.wikipedia.org/wiki/Deewaar",
     "annualViews": 248508,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1541004,
+      "tmdbType": "movie",
+      "posterPath": "/rwMEtHeWAxKjA3TPDwF29aIwDnJ.jpg"
+    }
   },
   "delhi-belly-film": {
     "title": "Delhi Belly",
@@ -591,7 +851,13 @@
     "wikiTitle": "Delhi Belly (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Delhi_Belly_(film)",
     "annualViews": 231816,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 67109,
+      "tmdbType": "movie",
+      "posterPath": "/hGmjlOFPaqwxAxR3XDvalExTlXd.jpg"
+    }
   },
   "delhi-boys-tv": {
     "title": "Delhi Boys",
@@ -599,7 +865,8 @@
     "wikiTitle": "Deli Boys",
     "wikiUrl": "https://en.wikipedia.org/wiki/Deli_Boys",
     "annualViews": 262512,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "delhi-darlings-tv": {
     "title": "Delhi Darlings",
@@ -609,7 +876,8 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:28:06.601Z",
     "llmScore": 65,
-    "llmReason": "A reality show about Delhi housewives, likely only known within India or by reality TV enthusiasts."
+    "llmReason": "A reality show about Delhi housewives, likely only known within India or by reality TV enthusiasts.",
+    "image": null
   },
   "dev-d-film": {
     "title": "Dev D",
@@ -617,7 +885,13 @@
     "wikiTitle": "Dev.D",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dev.D",
     "annualViews": 247072,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 15977,
+      "tmdbType": "movie",
+      "posterPath": "/A2SILF5dOBrAJU52DlmMyR5xzDx.jpg"
+    }
   },
   "dil-chahta-hai-film": {
     "title": "Dil Chahta Hai",
@@ -625,7 +899,13 @@
     "wikiTitle": "Dil Chahta Hai",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dil_Chahta_Hai",
     "annualViews": 435608,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 14752,
+      "tmdbType": "movie",
+      "posterPath": "/c6Cicaf2FFmfcInfsbPTxMLk5CS.jpg"
+    }
   },
   "dil-se-film": {
     "title": "Dil Se..",
@@ -633,7 +913,13 @@
     "wikiTitle": "Dil Se..",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dil_Se..",
     "annualViews": 580637,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21210,
+      "tmdbType": "movie",
+      "posterPath": "/rCoGw9cp0EY2Rd504iqqjSDtepF.jpg"
+    }
   },
   "directing-actors-book": {
     "title": "Directing Actors",
@@ -664,7 +950,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Don_Rickles",
     "annualViews": 972958,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 7167,
+      "profilePath": "/iGMOVxIQoTPepRvqSCtRulfpx7u.jpg"
+    }
   },
   "door-film": {
     "title": "Door",
@@ -672,7 +962,13 @@
     "wikiTitle": "Door (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Door_(film)",
     "annualViews": 3225,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 405746,
+      "tmdbType": "movie",
+      "posterPath": "/uNTZ9vp32AYd6kcAcm63jVg6u44.jpg"
+    }
   },
   "double-indemnity-film": {
     "title": "Double Indemnity",
@@ -680,7 +976,13 @@
     "wikiTitle": "Double Indemnity",
     "wikiUrl": "https://en.wikipedia.org/wiki/Double_Indemnity",
     "annualViews": 336100,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 996,
+      "tmdbType": "movie",
+      "posterPath": "/rVNYZZgfhwqVMMWlBmxOfWqnwCj.jpg"
+    }
   },
   "dubai-bling-tv": {
     "title": "Dubai Bling",
@@ -688,7 +990,13 @@
     "wikiTitle": "Dubai Bling",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dubai_Bling",
     "annualViews": 86362,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 213272,
+      "tmdbType": "tv",
+      "posterPath": "/oDpsCJRa7P6EwsrHH0ZeUzIMPIa.jpg"
+    }
   },
   "dug-dug-film": {
     "title": "Dug Dug",
@@ -696,9 +1004,15 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-04-30T19:28:23.631Z",
     "llmScore": 65,
-    "llmReason": "This film is only known to a very small group of film enthusiasts or those associated with its director."
+    "llmReason": "This film is only known to a very small group of film enthusiasts or those associated with its director.",
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 855297,
+      "tmdbType": "movie",
+      "posterPath": "/iMCg4KJXsfrOl5zUya5z3xYc4Qj.jpg"
+    }
   },
   "dumb-and-dumber-film": {
     "title": "Dumb and Dumber",
@@ -706,7 +1020,13 @@
     "wikiTitle": "Dumb and Dumber",
     "wikiUrl": "https://en.wikipedia.org/wiki/Dumb_and_Dumber",
     "annualViews": 672854,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 8467,
+      "tmdbType": "movie",
+      "posterPath": "/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg"
+    }
   },
   "earth-film": {
     "title": "Earth",
@@ -714,7 +1034,13 @@
     "wikiTitle": "Earth",
     "wikiUrl": "https://en.wikipedia.org/wiki/Earth",
     "annualViews": 7620648,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 82700,
+      "tmdbType": "movie",
+      "posterPath": "/iXMvYIlzzJBs352CfeiQcBvovZt.jpg"
+    }
   },
   "eddie-murphy-other": {
     "title": "Eddie Murphy",
@@ -723,7 +1049,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Eddie_Murphy",
     "annualViews": 3206922,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 776,
+      "profilePath": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
+    }
   },
   "ek-ladhi-paav-podcast": {
     "title": "Ek Ladhi Paav",
@@ -800,7 +1130,13 @@
     "wikiTitle": "Fight Club",
     "wikiUrl": "https://en.wikipedia.org/wiki/Fight_Club",
     "annualViews": 1677447,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 550,
+      "tmdbType": "movie",
+      "posterPath": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg"
+    }
   },
   "film-heritage-foundation-other": {
     "title": "Film Heritage Foundation",
@@ -809,15 +1145,27 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Film_Heritage_Foundation",
     "annualViews": 6858,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/thumb/7/72/Film_Heritage_Foundation.png/330px-Film_Heritage_Foundation.png",
+      "w": 330,
+      "h": 176
+    }
   },
   "fincher-film": {
     "title": "Fincher",
     "mediaType": "film",
     "wikiTitle": "David Fincher",
     "wikiUrl": "https://en.wikipedia.org/wiki/David_Fincher",
-    "annualViews": 1732409,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 1735798,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 7467,
+      "profilePath": "/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
+    }
   },
   "finding-your-comedy-genius-book": {
     "title": "Finding Your Comedy Genius",
@@ -836,7 +1184,13 @@
     "wikiTitle": "Fire",
     "wikiUrl": "https://en.wikipedia.org/wiki/Fire",
     "annualViews": 833508,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 83533,
+      "tmdbType": "movie",
+      "posterPath": "/aabwWZWx6z1aYP4PX2ADvbDKktd.jpg"
+    }
   },
   "fizwizz-other": {
     "title": "Fizwizz",
@@ -855,7 +1209,13 @@
     "wikiTitle": "Food, Inc.",
     "wikiUrl": "https://en.wikipedia.org/wiki/Food%2C_Inc.",
     "annualViews": 77302,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 18570,
+      "tmdbType": "movie",
+      "posterPath": "/zdwN4o7OGAZGJw9T64lRAGTEP8b.jpg"
+    }
   },
   "fools-volume-film": {
     "title": "Fool's Volume",
@@ -865,7 +1225,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:08:27.867Z",
     "llmScore": 50,
-    "llmReason": "Mentioned on a podcast, likely known within specific comedy fan communities."
+    "llmReason": "Mentioned on a podcast, likely known within specific comedy fan communities.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1495110,
+      "tmdbType": "movie",
+      "posterPath": "/druY5vhbnJSbFeq3V0AfDHYfXfe.jpg"
+    }
   },
   "friends-tv": {
     "title": "Friends",
@@ -873,7 +1239,13 @@
     "wikiTitle": "Friends",
     "wikiUrl": "https://en.wikipedia.org/wiki/Friends",
     "annualViews": 2449996,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1668,
+      "tmdbType": "tv",
+      "posterPath": "/2koX1xLkpTQM4IZebYvKysFW1Nh.jpg"
+    }
   },
   "gajraj-rao-other": {
     "title": "Gajraj Rao",
@@ -882,7 +1254,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Gajraj_Rao",
     "annualViews": 156373,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 101827,
+      "profilePath": "/pomm4rYhIDqoEHtzKucbEOoJp7n.jpg"
+    }
   },
   "game-of-thrones-tv": {
     "title": "Game of Thrones",
@@ -890,7 +1266,13 @@
     "wikiTitle": "Game of Thrones",
     "wikiUrl": "https://en.wikipedia.org/wiki/Game_of_Thrones",
     "annualViews": 4799620,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1399,
+      "tmdbType": "tv",
+      "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg"
+    }
   },
   "gangs-of-wasseypur-film": {
     "title": "Gangs of Wasseypur",
@@ -898,7 +1280,13 @@
     "wikiTitle": "Gangs of Wasseypur",
     "wikiUrl": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur",
     "annualViews": 476865,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 117691,
+      "tmdbType": "movie",
+      "posterPath": "/xAy208Znkingmfnb5ZbULwLyIwW.jpg"
+    }
   },
   "gangs-of-wasseypur-2-film": {
     "title": "Gangs of Wasseypur 2",
@@ -906,7 +1294,13 @@
     "wikiTitle": "Gangs of Wasseypur 2",
     "wikiUrl": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur_2",
     "annualViews": 114904,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 126400,
+      "tmdbType": "movie",
+      "posterPath": "/4CVPyT10Cvw9BCgWNKXiRcXntuc.jpg"
+    }
   },
   "george-floyd-incident-other": {
     "title": "George Floyd incident",
@@ -951,7 +1345,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Groucho_Marx",
     "annualViews": 701837,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 10798,
+      "profilePath": "/pJEDzCd8XbvZkOvpn8SKLol5PEE.jpg"
+    }
   },
   "gulaal-film": {
     "title": "Gulaal",
@@ -959,7 +1357,13 @@
     "wikiTitle": "Gulaal (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Gulaal_(film)",
     "annualViews": 177182,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21625,
+      "tmdbType": "movie",
+      "posterPath": "/2FT2A8qh3nbqqCLgpkXhPBCVW42.jpg"
+    }
   },
   "guru-film": {
     "title": "Guru",
@@ -967,7 +1371,13 @@
     "wikiTitle": "Guru",
     "wikiUrl": "https://en.wikipedia.org/wiki/Guru",
     "annualViews": 252335,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1259983,
+      "tmdbType": "movie",
+      "posterPath": "/oy9SBxmzL6pG5Lckh9o2Wa1IWBr.jpg"
+    }
   },
   "hacks-tv": {
     "title": "Hacks",
@@ -975,7 +1385,13 @@
     "wikiTitle": "Hacks",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hacks",
     "annualViews": 199867,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 124101,
+      "tmdbType": "tv",
+      "posterPath": "/ca5XiEFgyGsI38QT3wEKa1QVGX.jpg"
+    }
   },
   "half-life-2-other": {
     "title": "Half-Life 2",
@@ -984,7 +1400,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Half-Life_2",
     "annualViews": 444910,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/2/25/Half-Life_2_cover.jpg",
+      "w": 269,
+      "h": 370
+    }
   },
   "half-life-alyx-other": {
     "title": "Half-Life: Alyx",
@@ -993,7 +1414,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Half-Life%3A_Alyx",
     "annualViews": 283567,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/en/4/49/Half-Life_Alyx_Cover_Art.jpg",
+      "w": 264,
+      "h": 377
+    }
   },
   "hansal-mehta-other": {
     "title": "Hansal Mehta",
@@ -1002,7 +1428,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Hansal_Mehta",
     "annualViews": 116499,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 990865,
+      "profilePath": "/nOol2pFJsjQBKz1WUpc0bEMcNqb.jpg"
+    }
   },
   "happy-patel-film": {
     "title": "Happy Patel",
@@ -1010,7 +1440,13 @@
     "wikiTitle": "Happy Patel: Khatarnak Jasoos",
     "wikiUrl": "https://en.wikipedia.org/wiki/Happy_Patel%3A_Khatarnak_Jasoos",
     "annualViews": 308545,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1282440,
+      "tmdbType": "movie",
+      "posterPath": "/tZJBXGNyDanSne6a2TLRU45Uhwu.jpg"
+    }
   },
   "harry-potter-book": {
     "title": "Harry Potter",
@@ -1032,7 +1468,13 @@
     "wikiTitle": "Harry Potter and the Goblet of Fire (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire_(film)",
     "annualViews": 886249,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 674,
+      "tmdbType": "movie",
+      "posterPath": "/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg"
+    }
   },
   "harry-potter-and-the-half-blood-prince-book": {
     "title": "Harry Potter and the Half-Blood Prince",
@@ -1071,7 +1513,12 @@
     "fetchedAt": "2026-05-01T07:08:41.850Z",
     "llmScore": 75,
     "llmReason": "Niche topic, likely only recognized by those interested in mental health or specific podcasts.",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Le_Malade_imaginaire.jpg/330px-Le_Malade_imaginaire.jpg",
+      "w": 330,
+      "h": 253
+    }
   },
   "heidi-book": {
     "title": "Heidi",
@@ -1093,7 +1540,13 @@
     "wikiTitle": "Hera Pheri (film series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hera_Pheri_(film_series)",
     "annualViews": 220681,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21614,
+      "tmdbType": "movie",
+      "posterPath": "/23MKGUPT5laTStim4TaGhfgSltu.jpg"
+    }
   },
   "hitchcock-film": {
     "title": "Hitchcock",
@@ -1101,7 +1554,13 @@
     "wikiTitle": "Hitchcock (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hitchcock_(film)",
     "annualViews": 260959,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 112336,
+      "tmdbType": "movie",
+      "posterPath": "/zlG4QzB00VM6QHUmRkKaboCOgat.jpg"
+    }
   },
   "hitchcock-by-truffaut-book": {
     "title": "Hitchcock by Truffaut",
@@ -1120,9 +1579,15 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-05-01T07:08:52.466Z",
     "llmScore": 75,
-    "llmReason": "A well-regarded Bollywood film from its time, but largely unknown outside of South Asian cinema enthusiasts."
+    "llmReason": "A well-regarded Bollywood film from its time, but largely unknown outside of South Asian cinema enthusiasts.",
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 227832,
+      "tmdbType": "movie",
+      "posterPath": "/wgi3V0V3RsIr8S0IbQXPUpsYPLf.jpg"
+    }
   },
   "hollywood-other": {
     "title": "Hollywood",
@@ -1172,7 +1637,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:09:03.378Z",
     "llmScore": 50,
-    "llmReason": "Popular within a specific region (Bollywood), but not widely known globally."
+    "llmReason": "Popular within a specific region (Bollywood), but not widely known globally.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 20364,
+      "tmdbType": "movie",
+      "posterPath": "/ve6YjkjNAbY2r2djFxrw6v9IXfy.jpg"
+    }
   },
   "hum-hain-rahi-pyar-ke-film": {
     "title": "Hum Hain Rahi Pyar Ke",
@@ -1180,7 +1651,13 @@
     "wikiTitle": "Hum Hain Rahi Pyar Ke",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hum_Hain_Rahi_Pyar_Ke",
     "annualViews": 117968,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 54814,
+      "tmdbType": "movie",
+      "posterPath": "/ocEQInlignEoa8ztW7CSVSnsty3.jpg"
+    }
   },
   "humans-in-the-loop-film": {
     "title": "Humans in the Loop",
@@ -1188,7 +1665,13 @@
     "wikiTitle": "Humans in the Loop (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Humans_in_the_Loop_(film)",
     "annualViews": 87025,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1376870,
+      "tmdbType": "movie",
+      "posterPath": "/1RzvbwKwkNy5yzA48MGEbh21007.jpg"
+    }
   },
   "hungama-film": {
     "title": "Hungama",
@@ -1198,7 +1681,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:09:41.166Z",
     "llmScore": 50,
-    "llmReason": "Popular in India, but largely unknown outside of South Asian communities."
+    "llmReason": "Popular in India, but largely unknown outside of South Asian communities.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21184,
+      "tmdbType": "movie",
+      "posterPath": "/oLmPYAufnpoqlkfzyeWWcsVcc0F.jpg"
+    }
   },
   "hunger-film": {
     "title": "Hunger",
@@ -1206,7 +1695,13 @@
     "wikiTitle": "Hunger",
     "wikiUrl": "https://en.wikipedia.org/wiki/Hunger",
     "annualViews": 105690,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 70160,
+      "tmdbType": "movie",
+      "posterPath": "/yXCbOiVDCxO71zI7cuwBRXdftq8.jpg"
+    }
   },
   "im-dying-up-here-book": {
     "title": "I'm Dying Up Here",
@@ -1237,7 +1732,13 @@
     "wikiTitle": "India's Got Talent",
     "wikiUrl": "https://en.wikipedia.org/wiki/India's_Got_Talent",
     "annualViews": 125986,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 19457,
+      "tmdbType": "tv",
+      "posterPath": "/1RTJJ4WfVf3pjTV2LVDAQcelPhE.jpg"
+    }
   },
   "inglourious-basterds-film": {
     "title": "Inglourious Basterds",
@@ -1245,7 +1746,13 @@
     "wikiTitle": "Inglourious Basterds",
     "wikiUrl": "https://en.wikipedia.org/wiki/Inglourious_Basterds",
     "annualViews": 2631294,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 16869,
+      "tmdbType": "movie",
+      "posterPath": "/7sfbEnaARXDDhKm0CZ7D7uc2sbo.jpg"
+    }
   },
   "inside-other": {
     "title": "Inside",
@@ -1262,7 +1769,13 @@
     "wikiTitle": "Interstellar (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Interstellar_(film)",
     "annualViews": 3899698,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 157336,
+      "tmdbType": "movie",
+      "posterPath": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg"
+    }
   },
   "jack-benny-other": {
     "title": "Jack Benny",
@@ -1271,7 +1784,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Jack_Benny",
     "annualViews": 360367,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 2492,
+      "profilePath": "/nHhy8tF4WjGWvAfv0tM2pyl4D6R.jpg"
+    }
   },
   "jailbirds-tv": {
     "title": "Jailbirds",
@@ -1279,7 +1796,13 @@
     "wikiTitle": "Jailbirds (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jailbirds_(TV_series)",
     "annualViews": 30456,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 89295,
+      "tmdbType": "tv",
+      "posterPath": "/cymY9UQs6PoAhHQ5sLYIV9JzSz0.jpg"
+    }
   },
   "james-acaster-other": {
     "title": "James Acaster",
@@ -1288,7 +1811,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/James_Acaster",
     "annualViews": 706467,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1684762,
+      "profilePath": "/jNqSgekau7kRFozf63LN0FNlFkM.jpg"
+    }
   },
   "jane-eyre-book": {
     "title": "Jane Eyre",
@@ -1310,7 +1837,13 @@
     "wikiTitle": "Jawan (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jawan_(film)",
     "annualViews": 1451317,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 872906,
+      "tmdbType": "movie",
+      "posterPath": "/mGiw8zAmHQwKBXDG1n7mQpT5kK1.jpg"
+    }
   },
   "jimmy-carr-other": {
     "title": "Jimmy Carr",
@@ -1319,7 +1852,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Jimmy_Carr",
     "annualViews": 1679861,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 59077,
+      "profilePath": "/277pzNVQUNGanqlNBVtOqVmvwv7.jpg"
+    }
   },
   "john-oliver-other": {
     "title": "John Oliver",
@@ -1328,7 +1865,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/John_Oliver",
     "annualViews": 843841,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 84292,
+      "profilePath": "/wI7LRInWUT3RgCByYx69wRMqgsy.jpg"
+    }
   },
   "josephs-bakery-other": {
     "title": "Joseph's Bakery",
@@ -1347,7 +1888,13 @@
     "wikiTitle": "Jugnuma: The Fable",
     "wikiUrl": "https://en.wikipedia.org/wiki/Jugnuma%3A_The_Fable",
     "annualViews": 199296,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1234603,
+      "tmdbType": "movie",
+      "posterPath": "/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg"
+    }
   },
   "kaminey-film": {
     "title": "Kaminey",
@@ -1355,7 +1902,13 @@
     "wikiTitle": "Kaminey",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kaminey",
     "annualViews": 146763,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 20688,
+      "tmdbType": "movie",
+      "posterPath": "/4bdPi4rjb4m3Ks806FBsEQYQTo6.jpg"
+    }
   },
   "kbc-tv": {
     "title": "KBC",
@@ -1363,7 +1916,13 @@
     "wikiTitle": "Kaun Banega Crorepati",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kaun_Banega_Crorepati",
     "annualViews": 401554,
-    "fetchedAt": "2026-04-30T19:05:18.566Z"
+    "fetchedAt": "2026-04-30T19:05:18.566Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 911,
+      "tmdbType": "tv",
+      "posterPath": "/zbz5FG4t8qGTpChloGrDgViR2VP.jpg"
+    }
   },
   "kennedy-film": {
     "title": "Kennedy",
@@ -1371,7 +1930,13 @@
     "wikiTitle": "Kennedy (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kennedy_(film)",
     "annualViews": 329370,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1112552,
+      "tmdbType": "movie",
+      "posterPath": "/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg"
+    }
   },
   "khosla-ka-ghosla-film": {
     "title": "Khòslā Kā Ghoṣlā",
@@ -1381,7 +1946,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:09:52.572Z",
     "llmScore": 45,
-    "llmReason": "Popular within a specific region (India) and film enthusiast circles, but not widely known globally."
+    "llmReason": "Popular within a specific region (India) and film enthusiast circles, but not widely known globally.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 15412,
+      "tmdbType": "movie",
+      "posterPath": "/nYcqtbv8Be6qpTcl6Y7qp0hvVdh.jpg"
+    }
   },
   "kikas-film": {
     "title": "Kikás",
@@ -1389,7 +1960,8 @@
     "wikiTitle": "Kick-Ass (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kick-Ass_(film)",
     "annualViews": 568525,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "kiku-sharda-other": {
     "title": "Kiku Sharda",
@@ -1398,7 +1970,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Kiku_Sharda",
     "annualViews": 158374,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1632609,
+      "profilePath": "/j1yxHbF12tDRoTqqLVqdJzCo9ro.jpg"
+    }
   },
   "koffee-with-karan-tv": {
     "title": "Koffee with Karan",
@@ -1406,7 +1982,13 @@
     "wikiTitle": "Koffee with Karan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Koffee_with_Karan",
     "annualViews": 52683,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 14544,
+      "tmdbType": "tv",
+      "posterPath": "/xyaDqO917xzA0iQwtdMPHC5oJVV.jpg"
+    }
   },
   "kota-factory-tv": {
     "title": "Kota Factory",
@@ -1414,7 +1996,13 @@
     "wikiTitle": "Kota Factory",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kota_Factory",
     "annualViews": 211222,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 89113,
+      "tmdbType": "tv",
+      "posterPath": "/fMBookmwL6HjIgIVTjQ6EMr3pCH.jpg"
+    }
   },
   "kramer-vs-kramer-film": {
     "title": "Kramer vs Kramer",
@@ -1422,7 +2010,13 @@
     "wikiTitle": "Kramer vs. Kramer",
     "wikiUrl": "https://en.wikipedia.org/wiki/Kramer_vs._Kramer",
     "annualViews": 653909,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 12102,
+      "tmdbType": "movie",
+      "posterPath": "/3CUP5V5SWfHSK4qvkZF7lMNyugY.jpg"
+    }
   },
   "krrish-film": {
     "title": "Krrish",
@@ -1430,7 +2024,13 @@
     "wikiTitle": "Krrish",
     "wikiUrl": "https://en.wikipedia.org/wiki/Krrish",
     "annualViews": 455357,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 32740,
+      "tmdbType": "movie",
+      "posterPath": "/Apd4UKesyTmpDutEjNVHP45kvBi.jpg"
+    }
   },
   "krushna-abhishek-other": {
     "title": "Krushna Abhishek",
@@ -1439,7 +2039,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Krushna_Abhishek",
     "annualViews": 430740,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Krushna_Abhishek_2024.jpg/330px-Krushna_Abhishek_2024.jpg",
+      "w": 330,
+      "h": 424
+    }
   },
   "kurosawas-autobiography-book": {
     "title": "Kurosawa's autobiography",
@@ -1471,7 +2076,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:03.990Z",
     "llmScore": 50,
-    "llmReason": "Popular in India, but not widely known internationally or among general audiences."
+    "llmReason": "Popular in India, but not widely known internationally or among general audiences.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21175,
+      "tmdbType": "movie",
+      "posterPath": "/ctB8RWoK2LHn5skqN4eUWVSvpyM.jpg"
+    }
   },
   "leaves-of-grass-book": {
     "title": "Leaves of Grass",
@@ -1495,7 +2106,13 @@
     "annualViews": 4000,
     "llmScore": null,
     "llmReason": null,
-    "fetchedAt": "2026-05-31T10:49:14.401Z"
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1290190,
+      "tmdbType": "movie",
+      "posterPath": "/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg"
+    }
   },
   "lost-in-translation-film": {
     "title": "Lost in Translation",
@@ -1503,7 +2120,13 @@
     "wikiTitle": "Lost in Translation (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Lost_in_Translation_(film)",
     "annualViews": 871694,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 153,
+      "tmdbType": "movie",
+      "posterPath": "/3jCLmYDIIiSMPujbwygNpqdpM8N.jpg"
+    }
   },
   "louie-tv": {
     "title": "Louie",
@@ -1513,7 +2136,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:10:07.342Z",
     "llmScore": 65,
-    "llmReason": "Cult status among comedy fans, but not widely known beyond that niche audience."
+    "llmReason": "Cult status among comedy fans, but not widely known beyond that niche audience.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 32962,
+      "tmdbType": "tv",
+      "posterPath": "/ubWj0BLRV1UDP8ELnTr2is2Wl0Y.jpg"
+    }
   },
   "louie-ck-specials-other": {
     "title": "Louie C.K. specials",
@@ -1533,7 +2162,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Louis_C.K.",
     "annualViews": 1174334,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 52849,
+      "profilePath": "/faKr66V0EzJVMXwr0kIlSr9vfp7.jpg"
+    }
   },
   "made-in-heaven-tv": {
     "title": "Made In Heaven",
@@ -1541,7 +2174,13 @@
     "wikiTitle": "Made in Heaven",
     "wikiUrl": "https://en.wikipedia.org/wiki/Made_in_Heaven",
     "annualViews": 243266,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 87407,
+      "tmdbType": "tv",
+      "posterPath": "/leBOnbO2aLyfhMEdgO9tMlwcCY.jpg"
+    }
   },
   "mahip-singh-other": {
     "title": "Mahip Singh",
@@ -1574,7 +2213,13 @@
     "wikiTitle": "Manchester by the Sea (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Manchester_by_the_Sea_(film)",
     "annualViews": 1469645,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 334541,
+      "tmdbType": "movie",
+      "posterPath": "/o9VXYOuaJxCEKOxbA86xqtwmqYn.jpg"
+    }
   },
   "manjummel-boys-film": {
     "title": "Manjummel Boys",
@@ -1582,7 +2227,13 @@
     "wikiTitle": "Manjummel Boys",
     "wikiUrl": "https://en.wikipedia.org/wiki/Manjummel_Boys",
     "annualViews": 663853,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1069945,
+      "tmdbType": "movie",
+      "posterPath": "/bswrtewwthpsh6nABiqKevU4UBI.jpg"
+    }
   },
   "marriage-story-film": {
     "title": "Marriage Story",
@@ -1590,7 +2241,13 @@
     "wikiTitle": "Marriage Story",
     "wikiUrl": "https://en.wikipedia.org/wiki/Marriage_Story",
     "annualViews": 531163,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 492188,
+      "tmdbType": "movie",
+      "posterPath": "/2JRyCKaRKyJAVpsIHeLvPw5nHmw.jpg"
+    }
   },
   "masaba-masaba-tv": {
     "title": "Masaba Masaba",
@@ -1598,7 +2255,13 @@
     "wikiTitle": "Masaba Masaba",
     "wikiUrl": "https://en.wikipedia.org/wiki/Masaba_Masaba",
     "annualViews": 84695,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 107451,
+      "tmdbType": "tv",
+      "posterPath": "/ffu1aIhHffNLnanapqSnFuU9TuI.jpg"
+    }
   },
   "mashhoor-gulati-other": {
     "title": "Mashhoor Gulati",
@@ -1617,7 +2280,13 @@
     "wikiTitle": "Master of None",
     "wikiUrl": "https://en.wikipedia.org/wiki/Master_of_None",
     "annualViews": 246618,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 64254,
+      "tmdbType": "tv",
+      "posterPath": "/AcJM86PhgHAfbrF4dMKBaqO3cHV.jpg"
+    }
   },
   "megapropolis-film": {
     "title": "Megapropolis",
@@ -1625,7 +2294,8 @@
     "wikiTitle": "Megalopolis (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Megalopolis_(film)",
     "annualViews": 1350335,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "mehta-boys-film": {
     "title": "Mehta Boys",
@@ -1635,7 +2305,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 78,
-    "llmReason": "The Mehta Boys (2024) — Boman Irani directorial debut, niche Hindi indie known mostly to Indian film festival circles."
+    "llmReason": "The Mehta Boys (2024) — Boman Irani directorial debut, niche Hindi indie known mostly to Indian film festival circles.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1262530,
+      "tmdbType": "movie",
+      "posterPath": "/4fDGHQLhauxRAzProug4AspfYwQ.jpg"
+    }
   },
   "meiyazhagan-film": {
     "title": "Meiyazhagan",
@@ -1643,7 +2319,13 @@
     "wikiTitle": "Meiyazhagan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Meiyazhagan",
     "annualViews": 818080,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1136423,
+      "tmdbType": "movie",
+      "posterPath": "/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg"
+    }
   },
   "mel-brooks-other": {
     "title": "Mel Brooks",
@@ -1652,7 +2334,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Mel_Brooks",
     "annualViews": 3209676,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 14639,
+      "profilePath": "/c21qNcMJlHnRolfhQhZOVacjtwI.jpg"
+    }
   },
   "memories-of-murder-film": {
     "title": "Memories of Murder",
@@ -1660,7 +2346,13 @@
     "wikiTitle": "Memories of Murder",
     "wikiUrl": "https://en.wikipedia.org/wiki/Memories_of_Murder",
     "annualViews": 1249924,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 11423,
+      "tmdbType": "movie",
+      "posterPath": "/jcgUjx1QcupGzjntTVlnQ15lHqy.jpg"
+    }
   },
   "meri-bhains-ko-anda-kyun-mara-tv": {
     "title": "Meri Bhains Ko Anda Kyun Mara",
@@ -1670,7 +2362,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 88,
-    "llmReason": "Old Doordarshan-era Hindi TV show, fairly forgotten outside nostalgic Indian audiences."
+    "llmReason": "Old Doordarshan-era Hindi TV show, fairly forgotten outside nostalgic Indian audiences.",
+    "image": null
   },
   "mike-birbiglias-working-it-out-podcast": {
     "title": "Mike Birbiglia's Working It Out",
@@ -1681,7 +2374,12 @@
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 60,
     "llmReason": "Working It Out is a well-known comedy podcast among standup fans, but not mainstream beyond that audience.",
-    "image": null
+    "image": {
+      "source": "itunes",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ef/af/30/efaf301d-6e45-ca17-192e-ef7e66afdcfd/mza_16176505125015117955.jpg/600x600bb.jpg",
+      "w": 600,
+      "h": 600
+    }
   },
   "mike-nichols-a-life-book": {
     "title": "Mike Nichols: A Life",
@@ -1700,7 +2398,13 @@
     "wikiTitle": "Minnal Murali",
     "wikiUrl": "https://en.wikipedia.org/wiki/Minnal_Murali",
     "annualViews": 326460,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 657644,
+      "tmdbType": "movie",
+      "posterPath": "/efetKFDyptrRpoHBb103Tg3Auw5.jpg"
+    }
   },
   "mirzapur-tv": {
     "title": "Mirzapur",
@@ -1708,7 +2412,13 @@
     "wikiTitle": "Mirzapur (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)",
     "annualViews": 700002,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 84105,
+      "tmdbType": "tv",
+      "posterPath": "/1rxLUFVrtTo82OxhbDXJDiJVkwL.jpg"
+    }
   },
   "mission-impossible-film": {
     "title": "Mission Impossible",
@@ -1716,7 +2426,13 @@
     "wikiTitle": "Mission: Impossible (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(film)",
     "annualViews": 1486716,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 954,
+      "tmdbType": "movie",
+      "posterPath": "/l5uxY5m5OInWpcExIpKG6AR3rgL.jpg"
+    }
   },
   "moby-dick-book": {
     "title": "Moby Dick",
@@ -1738,7 +2454,13 @@
     "wikiTitle": "Modern Love (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Modern_Love_(TV_series)",
     "annualViews": 498878,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 91602,
+      "tmdbType": "tv",
+      "posterPath": "/cP9CJ9nvPT3cnnBSlGFgwq7odIR.jpg"
+    }
   },
   "mohammad-ali-autobiography-book": {
     "title": "Mohammad Ali Autobiography",
@@ -1757,7 +2479,13 @@
     "wikiTitle": "Money Heist",
     "wikiUrl": "https://en.wikipedia.org/wiki/Money_Heist",
     "annualViews": 1190937,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 71446,
+      "tmdbType": "tv",
+      "posterPath": "/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg"
+    }
   },
   "moneyball-film": {
     "title": "Moneyball",
@@ -1765,7 +2493,13 @@
     "wikiTitle": "Moneyball (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Moneyball_(film)",
     "annualViews": 1029514,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 60308,
+      "tmdbType": "movie",
+      "posterPath": "/4yIQq1e6iOcaZ5rLDG3lZBP3j7a.jpg"
+    }
   },
   "mr-mrs-khiladi-film": {
     "title": "Mr. & Mrs. Khiladi",
@@ -1775,7 +2509,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 78,
-    "llmReason": "1997 Akshay Kumar Hindi comedy — recognizable in India, largely unknown elsewhere."
+    "llmReason": "1997 Akshay Kumar Hindi comedy — recognizable in India, largely unknown elsewhere.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 170838,
+      "tmdbType": "movie",
+      "posterPath": "/hyD1LX15vx5hGSNIgzt2Swz9Pau.jpg"
+    }
   },
   "naan-kadavul-film": {
     "title": "Naan Kadavul",
@@ -1783,7 +2523,13 @@
     "wikiTitle": "Naan Kadavul",
     "wikiUrl": "https://en.wikipedia.org/wiki/Naan_Kadavul",
     "annualViews": 99440,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 69499,
+      "tmdbType": "movie",
+      "posterPath": "/he18aYmVT6gLGgbV6QDhcy55Lc2.jpg"
+    }
   },
   "nandha-film": {
     "title": "Nandha",
@@ -1791,7 +2537,13 @@
     "wikiTitle": "Nandhaa",
     "wikiUrl": "https://en.wikipedia.org/wiki/Nandhaa",
     "annualViews": 90773,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 111614,
+      "tmdbType": "movie",
+      "posterPath": "/fl7I3LPqyMU1HjeHxxTt0bCDUHk.jpg"
+    }
   },
   "new-york-i-love-you-film": {
     "title": "New York, I Love You",
@@ -1799,7 +2551,13 @@
     "wikiTitle": "New York, I Love You",
     "wikiUrl": "https://en.wikipedia.org/wiki/New_York%2C_I_Love_You",
     "annualViews": 597043,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 12572,
+      "tmdbType": "movie",
+      "posterPath": "/nnuoA0R0kUCu88xZGiv2mK02Hoz.jpg"
+    }
   },
   "new-zealand-other": {
     "title": "New Zealand",
@@ -1808,7 +2566,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/New_Zealand",
     "annualViews": 4687250,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/330px-Flag_of_New_Zealand.svg.png",
+      "w": 330,
+      "h": 165
+    }
   },
   "nishanchi-film": {
     "title": "Nishanchi",
@@ -1816,7 +2579,8 @@
     "wikiTitle": "Nishaanchi",
     "wikiUrl": "https://en.wikipedia.org/wiki/Nishaanchi",
     "annualViews": 515659,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "no-entry-film": {
     "title": "No Entry",
@@ -1824,7 +2588,13 @@
     "wikiTitle": "No Entry",
     "wikiUrl": "https://en.wikipedia.org/wiki/No_Entry",
     "annualViews": 184786,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 20390,
+      "tmdbType": "movie",
+      "posterPath": "/h1ErmexOhpRsVYPil9PQOJVRu2j.jpg"
+    }
   },
   "no-other-choice-film": {
     "title": "No Other Choice",
@@ -1832,7 +2602,13 @@
     "wikiTitle": "No Other Choice",
     "wikiUrl": "https://en.wikipedia.org/wiki/No_Other_Choice",
     "annualViews": 2362782,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 639988,
+      "tmdbType": "movie",
+      "posterPath": "/sBpxTGLzKnvPSVtL5yQYpSxvKEb.jpg"
+    }
   },
   "normal-gossip-podcast": {
     "title": "Normal Gossip",
@@ -1841,7 +2617,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Normal_Gossip",
     "annualViews": 13458,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "itunes",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b4/09/a1/b409a16a-1b98-9882-70b3-e3d4dda99bdd/mza_11832987991012673698.jpg/600x600bb.jpg",
+      "w": 600,
+      "h": 600
+    }
   },
   "normal-people-book": {
     "title": "Normal People",
@@ -1888,7 +2669,13 @@
     "wikiTitle": "Old Friends ... New Friends",
     "wikiUrl": "https://en.wikipedia.org/wiki/Old_Friends_..._New_Friends",
     "annualViews": 8091,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 194804,
+      "tmdbType": "tv",
+      "posterPath": "/tLrKnhBnNso94A3SscACwvzIeMz.jpg"
+    }
   },
   "oldboy-film": {
     "title": "Oldboy",
@@ -1896,7 +2683,13 @@
     "wikiTitle": "Oldboy (2003 film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Oldboy_(2003_film)",
     "annualViews": 1462774,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 670,
+      "tmdbType": "movie",
+      "posterPath": "/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg"
+    }
   },
   "one-fine-stay-other": {
     "title": "One Fine Stay",
@@ -1927,7 +2720,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Oscar_Wilde",
     "annualViews": 1990828,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 56712,
+      "profilePath": "/6LKvhREWJt0iGwjQS8iVsi5BZlp.jpg"
+    }
   },
   "oye-lucky-lucky-oye-film": {
     "title": "Oye Lucky! Lucky Oye!",
@@ -1935,7 +2732,13 @@
     "wikiTitle": "Oye Lucky! Lucky Oye!",
     "wikiUrl": "https://en.wikipedia.org/wiki/Oye_Lucky!_Lucky_Oye!",
     "annualViews": 175552,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 15975,
+      "tmdbType": "movie",
+      "posterPath": "/b51jXYaPbRAZegOkShdc7jWBsfZ.jpg"
+    }
   },
   "pk-film": {
     "title": "P.K.",
@@ -1943,7 +2746,13 @@
     "wikiTitle": "PK (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/PK_(film)",
     "annualViews": 618684,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 368255,
+      "tmdbType": "movie",
+      "posterPath": "/f5VoCuL2D6nKzP574deVIIp7HEv.jpg"
+    }
   },
   "ps-i-love-you-film": {
     "title": "P.S. I Love You",
@@ -1951,7 +2760,13 @@
     "wikiTitle": "P.S. I Love You (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/P.S._I_Love_You_(film)",
     "annualViews": 350156,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 6023,
+      "tmdbType": "movie",
+      "posterPath": "/x6M9nlTpgpI4AOw0tMkOAVbhL5z.jpg"
+    }
   },
   "paanch-film": {
     "title": "Paanch",
@@ -1959,7 +2774,13 @@
     "wikiTitle": "Paanch",
     "wikiUrl": "https://en.wikipedia.org/wiki/Paanch",
     "annualViews": 115228,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 285753,
+      "tmdbType": "movie",
+      "posterPath": "/vkCzZZGeC4YkZ6YFjaeZaBYeC4a.jpg"
+    }
   },
   "paatal-lok-tv": {
     "title": "Paatal Lok",
@@ -1967,7 +2788,13 @@
     "wikiTitle": "Paatal Lok",
     "wikiUrl": "https://en.wikipedia.org/wiki/Paatal_Lok",
     "annualViews": 451791,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 103051,
+      "tmdbType": "tv",
+      "posterPath": "/qL8f1E0W42CFHG8NtpyJFMPeKnw.jpg"
+    }
   },
   "padosan-film": {
     "title": "Padosan",
@@ -1975,7 +2802,13 @@
     "wikiTitle": "Padosan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Padosan",
     "annualViews": 106522,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 20622,
+      "tmdbType": "movie",
+      "posterPath": "/b3saYvaYdzuXCEfIfNJiKaO58qO.jpg"
+    }
   },
   "panchayat-tv": {
     "title": "Panchayat",
@@ -1983,7 +2816,13 @@
     "wikiTitle": "Panchayat (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Panchayat_(TV_series)",
     "annualViews": 1298785,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 101352,
+      "tmdbType": "tv",
+      "posterPath": "/xrfvAhrMdT6Uwg5fyTyQAZBYyiu.jpg"
+    }
   },
   "parasite-film": {
     "title": "Parasite",
@@ -1991,7 +2830,13 @@
     "wikiTitle": "Parasitism",
     "wikiUrl": "https://en.wikipedia.org/wiki/Parasitism",
     "annualViews": 392111,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 496243,
+      "tmdbType": "movie",
+      "posterPath": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    }
   },
   "pardesi-film": {
     "title": "Pardesi",
@@ -2001,7 +2846,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 85,
-    "llmReason": "2013 Tamil film by Bala — niche outside Tamil cinema enthusiasts."
+    "llmReason": "2013 Tamil film by Bala — niche outside Tamil cinema enthusiasts.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1447919,
+      "tmdbType": "movie",
+      "posterPath": "/q8Vt2aFkxXsb1YR39zd0rsjZ0qV.jpg"
+    }
   },
   "parks-and-recreation-tv": {
     "title": "Parks and Recreation",
@@ -2009,7 +2860,13 @@
     "wikiTitle": "Parks and Recreation",
     "wikiUrl": "https://en.wikipedia.org/wiki/Parks_and_Recreation",
     "annualViews": 1187141,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 8592,
+      "tmdbType": "tv",
+      "posterPath": "/5IOj62y2Eb2ngyYmEn1IJ7bFhzH.jpg"
+    }
   },
   "paruthiveeran-film": {
     "title": "Paruthiveeran",
@@ -2017,7 +2874,13 @@
     "wikiTitle": "Paruthiveeran",
     "wikiUrl": "https://en.wikipedia.org/wiki/Paruthiveeran",
     "annualViews": 224316,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 69598,
+      "tmdbType": "movie",
+      "posterPath": "/otDs2Cfi2MPZ5DmsH7QaN8clEpR.jpg"
+    }
   },
   "pathaan-film": {
     "title": "Pathaan",
@@ -2025,16 +2888,28 @@
     "wikiTitle": "Pathaan (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pathaan_(film)",
     "annualViews": 1199069,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 864692,
+      "tmdbType": "movie",
+      "posterPath": "/arf00BkwvXo0CFKbaD9OpqdE4Nu.jpg"
+    }
   },
   "pawan-malhotra-other": {
     "title": "Pawan Malhotra",
     "mediaType": "other",
     "wikiTitle": "Pavan Malhotra",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pavan_Malhotra",
-    "annualViews": 118514,
-    "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "annualViews": 118724,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 53379,
+      "profilePath": "/aqTzRvGsujDgxoLbVEvVEZVTyNr.jpg"
+    }
   },
   "perks-of-being-a-wallflower-film": {
     "title": "Perks of Being a Wallflower",
@@ -2042,7 +2917,13 @@
     "wikiTitle": "The Perks of Being a Wallflower",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Perks_of_Being_a_Wallflower",
     "annualViews": 333422,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 84892,
+      "tmdbType": "movie",
+      "posterPath": "/aKCvdFFF5n80P2VdS7d8YBwbCjh.jpg"
+    }
   },
   "pete-holmes-tv": {
     "title": "Pete Holmes",
@@ -2050,7 +2931,13 @@
     "wikiTitle": "Pete Holmes",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pete_Holmes",
     "annualViews": 374763,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 57506,
+      "tmdbType": "tv",
+      "posterPath": "/hWEkPojl7n0EdGhZ0mRP1bqy8R3.jpg"
+    }
   },
   "petisco-other": {
     "title": "Petisco",
@@ -2069,7 +2956,13 @@
     "wikiTitle": "Phir Kabhi",
     "wikiUrl": "https://en.wikipedia.org/wiki/Phir_Kabhi",
     "annualViews": 147430,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 197490,
+      "tmdbType": "movie",
+      "posterPath": "/buZSaOOlVZW6jpvv68ox5IEgswi.jpg"
+    }
   },
   "pieces-of-a-woman-film": {
     "title": "Pieces of a Woman",
@@ -2077,7 +2970,13 @@
     "wikiTitle": "Pieces of a Woman",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pieces_of_a_Woman",
     "annualViews": 294817,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 641662,
+      "tmdbType": "movie",
+      "posterPath": "/OgUfLlhfBFx5BPK6LzBWFvBW1w.jpg"
+    }
   },
   "pilot-v10-other": {
     "title": "Pilot V10",
@@ -2096,7 +2995,13 @@
     "wikiTitle": "Pithamagan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Pithamagan",
     "annualViews": 126118,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 69638,
+      "tmdbType": "movie",
+      "posterPath": "/z6J6EbrDo62pN3qHhiHd45MFFnY.jpg"
+    }
   },
   "ponman-film": {
     "title": "Ponman",
@@ -2104,7 +3009,13 @@
     "wikiTitle": "Ponman",
     "wikiUrl": "https://en.wikipedia.org/wiki/Ponman",
     "annualViews": 329230,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1244068,
+      "tmdbType": "movie",
+      "posterPath": "/cdXS0DcshLFUpuKQAU5dW7Qk1A2.jpg"
+    }
   },
   "preity-zinta-other": {
     "title": "Preity Zinta",
@@ -2113,7 +3024,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Preity_Zinta",
     "annualViews": 1998101,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 35745,
+      "profilePath": "/uaY2M3goYsp0QpNenharmIqnMvy.jpg"
+    }
   },
   "quentin-tarantino-other": {
     "title": "Quentin Tarantino",
@@ -2122,7 +3037,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
     "annualViews": 3675424,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 138,
+      "profilePath": "/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
+    }
   },
   "raone-film": {
     "title": "Ra.One",
@@ -2130,7 +3049,13 @@
     "wikiTitle": "Ra.One",
     "wikiUrl": "https://en.wikipedia.org/wiki/Ra.One",
     "annualViews": 403492,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 41517,
+      "tmdbType": "movie",
+      "posterPath": "/qwC3rbgCI0frJpRxVm74Ak3ktpU.jpg"
+    }
   },
   "raja-hindustani-film": {
     "title": "Raja Hindustani",
@@ -2138,7 +3063,13 @@
     "wikiTitle": "Raja Hindustani",
     "wikiUrl": "https://en.wikipedia.org/wiki/Raja_Hindustani",
     "annualViews": 266651,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21566,
+      "tmdbType": "movie",
+      "posterPath": "/m4Uy3dHYmnYgvZ0U2xK5alazBFR.jpg"
+    }
   },
   "raju-srivastav-other": {
     "title": "Raju Srivastav",
@@ -2147,7 +3078,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Raju_Srivastav",
     "annualViews": 198562,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Raju-Srivastav.jpg",
+      "w": 266,
+      "h": 288
+    }
   },
   "raman-raghav-20-film": {
     "title": "Raman Raghav 2.0",
@@ -2155,7 +3091,13 @@
     "wikiTitle": "Raman Raghav 2.0",
     "wikiUrl": "https://en.wikipedia.org/wiki/Raman_Raghav_2.0",
     "annualViews": 180835,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 393562,
+      "tmdbType": "movie",
+      "posterPath": "/kcc5J5tv3a7y5TjUUmpvcVF6Faj.jpg"
+    }
   },
   "rang-de-basanti-film": {
     "title": "Rang De Basanti",
@@ -2163,7 +3105,13 @@
     "wikiTitle": "Rang De Basanti",
     "wikiUrl": "https://en.wikipedia.org/wiki/Rang_De_Basanti",
     "annualViews": 338991,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 7913,
+      "tmdbType": "movie",
+      "posterPath": "/f1bF8CHzEu621bPSIg6XiUNAabh.jpg"
+    }
   },
   "rani-mukerji-other": {
     "title": "Rani Mukerji",
@@ -2172,7 +3120,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Rani_Mukerji",
     "annualViews": 1362937,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 35776,
+      "profilePath": "/6bm1lhrEgGFpOLBjvcOi3aoQmtg.jpg"
+    }
   },
   "razzies-film": {
     "title": "Razzies",
@@ -2180,7 +3132,8 @@
     "wikiTitle": "Golden Raspberry Awards",
     "wikiUrl": "https://en.wikipedia.org/wiki/Golden_Raspberry_Awards",
     "annualViews": 652781,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "real-housewives-of-beverly-hills-tv": {
     "title": "Real Housewives of Beverly Hills",
@@ -2188,7 +3141,13 @@
     "wikiTitle": "The Real Housewives of Beverly Hills",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Real_Housewives_of_Beverly_Hills",
     "annualViews": 1044563,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 32390,
+      "tmdbType": "tv",
+      "posterPath": "/8ktaCSlCgGDMFzgdYc1LYF6CiWq.jpg"
+    }
   },
   "red-light-therapy-other": {
     "title": "Red Light Therapy",
@@ -2199,7 +3158,12 @@
     "fetchedAt": "2026-04-30T19:17:07.053Z",
     "llmScore": 45,
     "llmReason": "A trending wellness therapy, recognized within health and beauty communities, but not a general household term.",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Laserbehandling.jpg/330px-Laserbehandling.jpg",
+      "w": 330,
+      "h": 463
+    }
   },
   "revolutionary-road-film": {
     "title": "Revolutionary Road",
@@ -2207,7 +3171,13 @@
     "wikiTitle": "Revolutionary Road (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Revolutionary_Road_(film)",
     "annualViews": 958835,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 4148,
+      "tmdbType": "movie",
+      "posterPath": "/cvkD3yiVXLg3as8EAG3LaTycONQ.jpg"
+    }
   },
   "richard-pryor-other": {
     "title": "Richard Pryor",
@@ -2216,7 +3186,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Richard_Pryor",
     "annualViews": 1705473,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 9309,
+      "profilePath": "/5hLh0btIkqYPbDmJ0i4WZo9OAt2.jpg"
+    }
   },
   "robinson-crusoe-book": {
     "title": "Robinson Crusoe",
@@ -2239,7 +3213,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Rome",
     "annualViews": 2164254,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg/330px-Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg",
+      "w": 330,
+      "h": 219
+    }
   },
   "sb-strong-other": {
     "title": "S.B. Strong",
@@ -2258,7 +3237,13 @@
     "wikiTitle": "Sabar Bonda",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sabar_Bonda",
     "annualViews": 49217,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1288748,
+      "tmdbType": "movie",
+      "posterPath": "/qCucYfx1K2bDpRXlPczbKCGb5FX.jpg"
+    }
   },
   "sacred-games-tv": {
     "title": "Sacred Games",
@@ -2266,7 +3251,13 @@
     "wikiTitle": "Sacred Games (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sacred_Games_(TV_series)",
     "annualViews": 349519,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 79352,
+      "tmdbType": "tv",
+      "posterPath": "/uEbNtFbK4At9WBDGap23lt1qO9n.jpg"
+    }
   },
   "saiyaara-film": {
     "title": "Saiyaara",
@@ -2274,7 +3265,13 @@
     "wikiTitle": "Saiyaara (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Saiyaara_(film)",
     "annualViews": 3038819,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1241634,
+      "tmdbType": "movie",
+      "posterPath": "/hQBIsi3ZfBYEayMc3GhcEmJVkss.jpg"
+    }
   },
   "salman-khan-other": {
     "title": "Salman Khan",
@@ -2283,7 +3280,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Salman_Khan",
     "annualViews": 3097840,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 42802,
+      "profilePath": "/n7pKtccmf2jVOz8Qn90q2ThqLge.jpg"
+    }
   },
   "sandheep-reddy-vanga-post-other": {
     "title": "Sandheep Reddy Vanga post",
@@ -2302,7 +3303,13 @@
     "wikiTitle": "Satya",
     "wikiUrl": "https://en.wikipedia.org/wiki/Satya",
     "annualViews": 85118,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 21502,
+      "tmdbType": "movie",
+      "posterPath": "/wwgpEEGU5RVu5hM7AZa6oiivcln.jpg"
+    }
   },
   "satyamev-jayate-tv": {
     "title": "Satyamev Jayate",
@@ -2310,7 +3317,13 @@
     "wikiTitle": "Satyamev Jayate (talk show)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Satyamev_Jayate_(talk_show)",
     "annualViews": 41840,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 43261,
+      "tmdbType": "tv",
+      "posterPath": "/eJGst5nJO9tGzWZeq8D1xAaI5Bl.jpg"
+    }
   },
   "se7en-film": {
     "title": "Se7en",
@@ -2318,7 +3331,13 @@
     "wikiTitle": "Seven (1995 film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Seven_(1995_film)",
     "annualViews": 1807408,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 807,
+      "tmdbType": "movie",
+      "posterPath": "/191nKfP0ehp3uIvWqgPbFmI4lv9.jpg"
+    }
   },
   "secret-seven-book": {
     "title": "Secret Seven",
@@ -2340,7 +3359,13 @@
     "wikiTitle": "Sethu (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sethu_(film)",
     "annualViews": 215723,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 69669,
+      "tmdbType": "movie",
+      "posterPath": "/ak7L2zzWojsnmwk7Bb3izV6ZkFr.jpg"
+    }
   },
   "shah-rukh-khan-other": {
     "title": "Shah Rukh Khan",
@@ -2349,7 +3374,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Shah_Rukh_Khan",
     "annualViews": 3900354,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 35742,
+      "profilePath": "/gc3Ul6EtVYKgjBuYAaD8U2qIcSl.jpg"
+    }
   },
   "shaktimaan-tv": {
     "title": "Shaktimaan",
@@ -2357,7 +3386,13 @@
     "wikiTitle": "Shaktimaan",
     "wikiUrl": "https://en.wikipedia.org/wiki/Shaktimaan",
     "annualViews": 262683,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 42135,
+      "tmdbType": "tv",
+      "posterPath": "/2CYogEKt2MGLqJ1Fn8D9OOu2uQa.jpg"
+    }
   },
   "shame-film": {
     "title": "Shame",
@@ -2365,7 +3400,13 @@
     "wikiTitle": "Shame",
     "wikiUrl": "https://en.wikipedia.org/wiki/Shame",
     "annualViews": 139976,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 76025,
+      "tmdbType": "movie",
+      "posterPath": "/cAWLz9kFv4xc6IsEXTj2DrcqD55.jpg"
+    }
   },
   "shantaram-book": {
     "title": "Shantaram",
@@ -2387,7 +3428,13 @@
     "wikiTitle": "She (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/She_(TV_series)",
     "annualViews": 282293,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 484,
+      "tmdbType": "tv",
+      "posterPath": "/3UxBFG4fiuZ0P9n2sCrjXh64Avy.jpg"
+    }
   },
   "sherlock-holmes-and-the-christmas-demon-book": {
     "title": "Sherlock Holmes and the Christmas Demon",
@@ -2410,7 +3457,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Shillong",
     "annualViews": 259192,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "wikipedia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Elephant_Falls_II%2C_Shillong.jpg/330px-Elephant_Falls_II%2C_Shillong.jpg",
+      "w": 330,
+      "h": 211
+    }
   },
   "sinners-film": {
     "title": "Sinners",
@@ -2420,7 +3472,13 @@
     "annualViews": null,
     "fetchedAt": "2026-04-30T19:17:24.279Z",
     "llmScore": 80,
-    "llmReason": "A 1970 Indian film, recognized mainly by niche enthusiasts of classic Bollywood cinema."
+    "llmReason": "A 1970 Indian film, recognized mainly by niche enthusiasts of classic Bollywood cinema.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1233413,
+      "tmdbType": "movie",
+      "posterPath": "/q6ghYZEHqItvzsxhlp9GykM7fOH.jpg"
+    }
   },
   "slumdog-millionaire-film": {
     "title": "Slumdog Millionaire",
@@ -2428,7 +3486,13 @@
     "wikiTitle": "Slumdog Millionaire",
     "wikiUrl": "https://en.wikipedia.org/wiki/Slumdog_Millionaire",
     "annualViews": 990588,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 12405,
+      "tmdbType": "movie",
+      "posterPath": "/5leCCi7ZF0CawAfM5Qo2ECKPprc.jpg"
+    }
   },
   "small-axe-tv": {
     "title": "Small Axe",
@@ -2436,7 +3500,13 @@
     "wikiTitle": "Small Axe (anthology)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Small_Axe_(anthology)",
     "annualViews": 107998,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 90705,
+      "tmdbType": "tv",
+      "posterPath": "/qAafv0Ao1y8C2dLux9BBg6nVuc1.jpg"
+    }
   },
   "snatch-film": {
     "title": "Snatch",
@@ -2444,15 +3514,28 @@
     "wikiTitle": "Snatch (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Snatch_(film)",
     "annualViews": 784590,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 107,
+      "tmdbType": "movie",
+      "posterPath": "/kJZoAHq1SLDdWjeNGtlHAnGpmFV.jpg"
+    }
   },
   "sofia-coppola-film": {
     "title": "Sofia Coppola",
     "mediaType": "film",
     "wikiTitle": "Sofia Coppola",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sofia_Coppola",
-    "annualViews": 1827130,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 1830554,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1769,
+      "profilePath": "/dzHC2LxmarkBxWLhjp2DRa5oCev.jpg"
+    }
   },
   "somewhere-film": {
     "title": "Somewhere",
@@ -2460,7 +3543,13 @@
     "wikiTitle": "Somewhere (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Somewhere_(film)",
     "annualViews": 131257,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 39210,
+      "tmdbType": "movie",
+      "posterPath": "/zOf1sdfF4eH3CVRCpmRO5ugVGdo.jpg"
+    }
   },
   "soodhu-kavvum-film": {
     "title": "Soodhu Kavvum",
@@ -2468,7 +3557,13 @@
     "wikiTitle": "Soodhu Kavvum",
     "wikiUrl": "https://en.wikipedia.org/wiki/Soodhu_Kavvum",
     "annualViews": 111863,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 189227,
+      "tmdbType": "movie",
+      "posterPath": "/xItyli68pnToohrriXVhWlKe15B.jpg"
+    }
   },
   "st-clares-book": {
     "title": "St. Clare's",
@@ -2488,7 +3583,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Steve_Martin",
     "annualViews": 2391197,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 67773,
+      "profilePath": "/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg"
+    }
   },
   "stewart-lee-other": {
     "title": "Stewart Lee",
@@ -2497,7 +3596,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Stewart_Lee",
     "annualViews": 311918,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 94751,
+      "profilePath": "/6MKi736NjqDNMmJ2E9m9NZukEiN.jpg"
+    }
   },
   "stoker-film": {
     "title": "Stoker",
@@ -2505,7 +3608,13 @@
     "wikiTitle": "Stoker (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Stoker_(film)",
     "annualViews": 385979,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 86825,
+      "tmdbType": "movie",
+      "posterPath": "/o0giW5oasaef5m9sgBuq0C7IkIa.jpg"
+    }
   },
   "stolen-film": {
     "title": "Stolen",
@@ -2515,7 +3624,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 80,
-    "llmReason": "Stolen (2025) — recent indie Hindi thriller, niche festival circuit."
+    "llmReason": "Stolen (2025) — recent indie Hindi thriller, niche festival circuit.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1280450,
+      "tmdbType": "movie",
+      "posterPath": "/njU663VbT88zZjsJYizfWcam6sS.jpg"
+    }
   },
   "stranger-things-tv": {
     "title": "Stranger Things",
@@ -2523,7 +3638,13 @@
     "wikiTitle": "Stranger Things",
     "wikiUrl": "https://en.wikipedia.org/wiki/Stranger_Things",
     "annualViews": 14143719,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 66732,
+      "tmdbType": "tv",
+      "posterPath": "/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg"
+    }
   },
   "subramaniapuram-film": {
     "title": "Subramaniapuram",
@@ -2531,7 +3652,13 @@
     "wikiTitle": "Subramaniapuram",
     "wikiUrl": "https://en.wikipedia.org/wiki/Subramaniapuram",
     "annualViews": 202789,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 76850,
+      "tmdbType": "movie",
+      "posterPath": "/n6fX9TDrzNPEYBK6ia1FMz84g2j.jpg"
+    }
   },
   "succession-tv": {
     "title": "Succession",
@@ -2539,7 +3666,13 @@
     "wikiTitle": "Succession (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Succession_(TV_series)",
     "annualViews": 2079638,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 76331,
+      "tmdbType": "tv",
+      "posterPath": "/z0XiwdrCQ9yVIr4O0pxzaAYRxdW.jpg"
+    }
   },
   "succession-season-2-tv": {
     "title": "Succession Season 2",
@@ -2547,7 +3680,8 @@
     "wikiTitle": "Succession season 2",
     "wikiUrl": "https://en.wikipedia.org/wiki/Succession_season_2",
     "annualViews": 141202,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "sudesh-lehri-other": {
     "title": "Sudesh Lehri",
@@ -2556,7 +3690,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Sudesh_Lehri",
     "annualViews": 125289,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 140667,
+      "profilePath": "/viLx3j3IcmCvIcHMc6oLmtHoKpg.jpg"
+    }
   },
   "sulemani-keeda-film": {
     "title": "Sulemani Keeda",
@@ -2564,7 +3702,13 @@
     "wikiTitle": "Sulemani Keeda",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sulemani_Keeda",
     "annualViews": 24503,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 264206,
+      "tmdbType": "movie",
+      "posterPath": "/ihQRKI6vhPJ8km95GgE92dyX8BK.jpg"
+    }
   },
   "sunil-grover-other": {
     "title": "Sunil Grover",
@@ -2573,7 +3717,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Sunil_Grover",
     "annualViews": 398256,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1485723,
+      "profilePath": "/ing2HJHnpvl7uzEQpv5M7NP4XK8.jpg"
+    }
   },
   "sunset-boulevard-film": {
     "title": "Sunset Boulevard",
@@ -2581,7 +3729,13 @@
     "wikiTitle": "Sunset Boulevard (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)",
     "annualViews": 688493,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 599,
+      "tmdbType": "movie",
+      "posterPath": "/zt8aQ6ksqK6p1AopC5zVTDS9pKT.jpg"
+    }
   },
   "super-boys-of-malegaon-film": {
     "title": "Super Boys of Malegaon",
@@ -2591,7 +3745,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 70,
-    "llmReason": "Super Boys of Malegaon (2024) — Reema Kagti film with festival traction in India, niche elsewhere."
+    "llmReason": "Super Boys of Malegaon (2024) — Reema Kagti film with festival traction in India, niche elsewhere.",
+    "image": null
   },
   "superbad-film": {
     "title": "Superbad",
@@ -2599,7 +3754,13 @@
     "wikiTitle": "Superbad",
     "wikiUrl": "https://en.wikipedia.org/wiki/Superbad",
     "annualViews": 730216,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 8363,
+      "tmdbType": "movie",
+      "posterPath": "/ek8e8txUyUwd2BNqj6lFEerJfbq.jpg"
+    }
   },
   "taare-zameen-par-film": {
     "title": "Taare Zameen Par",
@@ -2607,7 +3768,13 @@
     "wikiTitle": "Taare Zameen Par",
     "wikiUrl": "https://en.wikipedia.org/wiki/Taare_Zameen_Par",
     "annualViews": 1019057,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 7508,
+      "tmdbType": "movie",
+      "posterPath": "/puHRt6Raovm5ujGCdwLWvRv4NHU.jpg"
+    }
   },
   "tarkovsky-film": {
     "title": "Tarkovsky",
@@ -2615,7 +3782,13 @@
     "wikiTitle": "Andrei Tarkovsky",
     "wikiUrl": "https://en.wikipedia.org/wiki/Andrei_Tarkovsky",
     "annualViews": 583200,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 454864,
+      "tmdbType": "movie",
+      "posterPath": "/nQWpCNfAdcKIxKJ8OHxIdsA5TJA.jpg"
+    }
   },
   "tattaki-sarva-other": {
     "title": "Tattaki Sarva",
@@ -2634,7 +3807,13 @@
     "wikiTitle": "Tenet",
     "wikiUrl": "https://en.wikipedia.org/wiki/Tenet",
     "annualViews": 440393,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 577922,
+      "tmdbType": "movie",
+      "posterPath": "/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg"
+    }
   },
   "the-banshees-of-inisherin-film": {
     "title": "The Banshees of Inisherin",
@@ -2642,7 +3821,13 @@
     "wikiTitle": "The Banshees of Inisherin",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Banshees_of_Inisherin",
     "annualViews": 1020459,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 674324,
+      "tmdbType": "movie",
+      "posterPath": "/4yFG6cSPaCaPhyJ1vtGOtMD1lgh.jpg"
+    }
   },
   "the-battles-of-algiers-film": {
     "title": "The Battles of Algiers",
@@ -2650,7 +3835,8 @@
     "wikiTitle": "The Battle of Algiers",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Battle_of_Algiers",
     "annualViews": 372517,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "the-big-bang-theory-tv": {
     "title": "The Big Bang Theory",
@@ -2658,7 +3844,13 @@
     "wikiTitle": "The Big Bang Theory",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Big_Bang_Theory",
     "annualViews": 2502954,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1418,
+      "tmdbType": "tv",
+      "posterPath": "/an3uTx1P0XgHPylgfPV6W7yxKAo.jpg"
+    }
   },
   "the-big-short-film": {
     "title": "The Big Short",
@@ -2666,7 +3858,13 @@
     "wikiTitle": "The Big Short (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Big_Short_(film)",
     "annualViews": 1531062,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 318846,
+      "tmdbType": "movie",
+      "posterPath": "/scVEaJEwP8zUix8vgmMoJJ9Nq0w.jpg"
+    }
   },
   "the-bourne-ultimatum-film": {
     "title": "The Bourne Ultimatum",
@@ -2674,7 +3872,13 @@
     "wikiTitle": "The Bourne Ultimatum (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Bourne_Ultimatum_(film)",
     "annualViews": 470665,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 2503,
+      "tmdbType": "movie",
+      "posterPath": "/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg"
+    }
   },
   "the-boys-tv": {
     "title": "The Boys",
@@ -2682,7 +3886,13 @@
     "wikiTitle": "The Boys (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
     "annualViews": 4252949,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 76479,
+      "tmdbType": "tv",
+      "posterPath": "/in1R2dDc421JxsoRWaIIAqVI2KE.jpg"
+    }
   },
   "the-catcher-in-the-rye-book": {
     "title": "The Catcher in the Rye",
@@ -2713,7 +3923,13 @@
     "wikiTitle": "The Crown (TV series)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Crown_(TV_series)",
     "annualViews": 1559927,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 65494,
+      "tmdbType": "tv",
+      "posterPath": "/1DDE0Z2Y805rqfkEjPbZsMLyPwa.jpg"
+    }
   },
   "the-dictator-film": {
     "title": "The Dictator",
@@ -2721,7 +3937,13 @@
     "wikiTitle": "The Dictator",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Dictator",
     "annualViews": 409617,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 76493,
+      "tmdbType": "movie",
+      "posterPath": "/n0W7kajF4GFMRk2c0wWwMQqTaDM.jpg"
+    }
   },
   "the-family-man-tv": {
     "title": "The Family Man",
@@ -2729,7 +3951,13 @@
     "wikiTitle": "The Family Man",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Family_Man",
     "annualViews": 428882,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 15643,
+      "tmdbType": "tv",
+      "posterPath": "/vCtEwgPHBjwMgehFyGnIlaUXJx6.jpg"
+    }
   },
   "the-famous-five-book": {
     "title": "The Famous Five",
@@ -2751,7 +3979,13 @@
     "wikiTitle": "The Godfather",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Godfather",
     "annualViews": 3410796,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 238,
+      "tmdbType": "movie",
+      "posterPath": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    }
   },
   "the-godfather-coda-the-death-of-michael-corleone-film": {
     "title": "The Godfather Coda: The Death of Michael Corleone",
@@ -2759,7 +3993,13 @@
     "wikiTitle": "The Godfather Part III",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Godfather_Part_III",
     "annualViews": 1342243,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1674276,
+      "tmdbType": "movie",
+      "posterPath": "/198EQ9spIYqAumKxLyV69nAiJh5.jpg"
+    }
   },
   "the-godfather-notebook-book": {
     "title": "The Godfather Notebook",
@@ -2778,7 +4018,13 @@
     "wikiTitle": "The Godfather Part II",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Godfather_Part_II",
     "annualViews": 1727167,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 240,
+      "tmdbType": "movie",
+      "posterPath": "/hek3koDUyRQk7FIhPXsa6mT2Zc3.jpg"
+    }
   },
   "the-good-place-tv": {
     "title": "The Good Place",
@@ -2786,7 +4032,13 @@
     "wikiTitle": "The Good Place",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Good_Place",
     "annualViews": 1033395,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 66573,
+      "tmdbType": "tv",
+      "posterPath": "/qIhsuhoIYR5yTnDta0IL4senbeN.jpg"
+    }
   },
   "the-great-indian-kapil-show-tv": {
     "title": "The Great Indian Kapil Show",
@@ -2794,7 +4046,13 @@
     "wikiTitle": "The Great Indian Kapil Show",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Great_Indian_Kapil_Show",
     "annualViews": 860381,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 247769,
+      "tmdbType": "tv",
+      "posterPath": "/3KMCmGDlYLlJ8zGOhCs6f3FZcnj.jpg"
+    }
   },
   "the-handmaiden-film": {
     "title": "The Handmaiden",
@@ -2802,7 +4060,13 @@
     "wikiTitle": "The Handmaiden",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Handmaiden",
     "annualViews": 821860,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 290098,
+      "tmdbType": "movie",
+      "posterPath": "/dLlH4aNHdnmf62umnInL8xPlPzw.jpg"
+    }
   },
   "the-hitchhikers-guide-to-the-galaxy-book": {
     "title": "The Hitchhiker's Guide to the Galaxy",
@@ -2871,7 +4135,13 @@
     "wikiTitle": "The Interview",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Interview",
     "annualViews": 434091,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 128098,
+      "tmdbType": "tv",
+      "posterPath": "/Afv4pPhqVMg2wOmhuDLiGUw4r4O.jpg"
+    }
   },
   "the-lit-school-other": {
     "title": "The Lit School",
@@ -2890,7 +4160,13 @@
     "wikiTitle": "The Lost Weekend",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Lost_Weekend",
     "annualViews": 111927,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 28580,
+      "tmdbType": "movie",
+      "posterPath": "/yL6EJxPeYIcB9TChm56lHqXKzHC.jpg"
+    }
   },
   "the-man-on-the-inside-tv": {
     "title": "The Man on the Inside",
@@ -2900,7 +4176,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 55,
-    "llmReason": "Netflix Michael Schur show (2024) — moderate awareness due to Schur's pedigree, but not yet a household title."
+    "llmReason": "Netflix Michael Schur show (2024) — moderate awareness due to Schur's pedigree, but not yet a household title.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 245312,
+      "tmdbType": "tv",
+      "posterPath": "/c09XdTLpLku2tqHt158NZBgC4hi.jpg"
+    }
   },
   "the-marvels-film": {
     "title": "The Marvels",
@@ -2908,15 +4190,29 @@
     "wikiTitle": "The Marvels",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Marvels",
     "annualViews": 1224165,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 609681,
+      "tmdbType": "movie",
+      "posterPath": "/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg"
+    }
   },
   "the-office-tv": {
     "title": "The Office",
     "mediaType": "tv",
     "wikiTitle": "The Office",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Office",
-    "annualViews": 193376,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "annualViews": 193684,
+    "llmScore": null,
+    "llmReason": null,
+    "fetchedAt": "2026-05-31T14:09:16.315Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 2316,
+      "tmdbType": "tv",
+      "posterPath": "/7DJKHzAi83BmQrWLrYYOqcoKfhR.jpg"
+    }
   },
   "the-outsider-book": {
     "title": "The Outsider",
@@ -2938,7 +4234,13 @@
     "wikiTitle": "The Pianist (2002 film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
     "annualViews": 774878,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 423,
+      "tmdbType": "movie",
+      "posterPath": "/2hFvxCCWrTmCYwfy7yum0GKRi3Y.jpg"
+    }
   },
   "the-rise-and-fall-of-the-third-reich-book": {
     "title": "The Rise and Fall of the Third Reich",
@@ -2960,7 +4262,13 @@
     "wikiTitle": "The Roses (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Roses_(film)",
     "annualViews": 2094795,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1267905,
+      "tmdbType": "movie",
+      "posterPath": "/99O8HLHklXGzvF2TqiRqr7WddzT.jpg"
+    }
   },
   "the-rosie-project-book": {
     "title": "The Rosie Project",
@@ -2993,7 +4301,13 @@
     "wikiTitle": "The Simpsons",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Simpsons",
     "annualViews": 2822008,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 456,
+      "tmdbType": "tv",
+      "posterPath": "/uWpG7GqfKGQqX4YMAo3nv5OrglV.jpg"
+    }
   },
   "the-situation-room-book": {
     "title": "The Situation Room",
@@ -3012,7 +4326,13 @@
     "wikiTitle": "The Social Network",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Social_Network",
     "annualViews": 1147193,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 37799,
+      "tmdbType": "movie",
+      "posterPath": "/n0ybibhJtQ5icDqTp8eRytcIHJx.jpg"
+    }
   },
   "the-studio-film": {
     "title": "The Studio",
@@ -3022,7 +4342,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 55,
-    "llmReason": "Apple TV+ comedy series with Seth Rogen (2024) — moderate awareness in TV/film circles."
+    "llmReason": "Apple TV+ comedy series with Seth Rogen (2024) — moderate awareness in TV/film circles.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 792929,
+      "tmdbType": "movie",
+      "posterPath": "/e2YeVQxujsRzN3TlThnb8PqzXj3.jpg"
+    }
   },
   "the-three-musketeers-book": {
     "title": "The Three Musketeers",
@@ -3044,7 +4370,13 @@
     "wikiTitle": "The Village (2004 film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Village_(2004_film)",
     "annualViews": 765409,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 46878,
+      "tmdbType": "tv",
+      "posterPath": "/ojTX0B5o5yI2mKkLyyTxaKoPvWL.jpg"
+    }
   },
   "theo-von-other": {
     "title": "Theo Von",
@@ -3053,7 +4385,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Theo_Von",
     "annualViews": 2510317,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1226529,
+      "profilePath": "/mpHwqrgqlCGSdgCHzA6oKh6slZG.jpg"
+    }
   },
   "three-billboards-film": {
     "title": "Three Billboards",
@@ -3061,7 +4397,13 @@
     "wikiTitle": "Three Billboards Outside Ebbing, Missouri",
     "wikiUrl": "https://en.wikipedia.org/wiki/Three_Billboards_Outside_Ebbing%2C_Missouri",
     "annualViews": 1253818,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 359940,
+      "tmdbType": "movie",
+      "posterPath": "/bRYLt8fV82tdVoDppSFTZIcJiLN.jpg"
+    }
   },
   "tiffin-room-other": {
     "title": "Tiffin Room",
@@ -3080,10 +4422,14 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 30,
     "llmReason": "Tim Dillon — quite popular standup comedian and podcast host in the comedy mainstream.",
-    "image": null
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 2419859,
+      "profilePath": "/qEAS7a0ZjJhiUysuinZ0aBQABvX.jpg"
+    }
   },
   "trailer-park-boys-tv": {
     "title": "Trailer Park Boys",
@@ -3091,7 +4437,13 @@
     "wikiTitle": "Trailer Park Boys",
     "wikiUrl": "https://en.wikipedia.org/wiki/Trailer_Park_Boys",
     "annualViews": 735542,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 3796,
+      "tmdbType": "tv",
+      "posterPath": "/nIcIwVTYcZnW1BDzexGfFO7KmX1.jpg"
+    }
   },
   "tree-of-life-film": {
     "title": "Tree of Life",
@@ -3099,7 +4451,13 @@
     "wikiTitle": "The Tree of Life (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Tree_of_Life_(film)",
     "annualViews": 527004,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 8967,
+      "tmdbType": "movie",
+      "posterPath": "/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg"
+    }
   },
   "trishul-film": {
     "title": "Trishul",
@@ -3107,7 +4465,13 @@
     "wikiTitle": "Trishul (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Trishul_(film)",
     "annualViews": 118210,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 108016,
+      "tmdbType": "movie",
+      "posterPath": "/tmxAyMFJRYDambW54HnSs5lqfpY.jpg"
+    }
   },
   "troy-story-film": {
     "title": "Troy Story",
@@ -3115,7 +4479,13 @@
     "wikiTitle": "Toy Story",
     "wikiUrl": "https://en.wikipedia.org/wiki/Toy_Story",
     "annualViews": 1409642,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1598820,
+      "tmdbType": "movie",
+      "posterPath": "/fW1casJbxfTEWBCQUjs2x5s5Wrg.jpg"
+    }
   },
   "tuesdays-with-stories-podcast": {
     "title": "Tuesday's With Stories",
@@ -3148,7 +4518,13 @@
     "wikiTitle": "Udta Punjab",
     "wikiUrl": "https://en.wikipedia.org/wiki/Udta_Punjab",
     "annualViews": 242560,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 398535,
+      "tmdbType": "movie",
+      "posterPath": "/c7BXGhHwvK1AfDCmfPTtw5LsuIU.jpg"
+    }
   },
   "ugly-film": {
     "title": "Ugly",
@@ -3156,7 +4532,13 @@
     "wikiTitle": "Ugly (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/Ugly_(film)",
     "annualViews": 224970,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 6282,
+      "tmdbType": "movie",
+      "posterPath": "/xYM0laKrEqjiRSQNvqRrXPXN3iL.jpg"
+    }
   },
   "united-93-film": {
     "title": "United 93",
@@ -3164,7 +4546,13 @@
     "wikiTitle": "United 93 (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/United_93_(film)",
     "annualViews": 228316,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 9829,
+      "tmdbType": "movie",
+      "posterPath": "/r3mdSgsnpoi4UiUufdybhjha68t.jpg"
+    }
   },
   "untouchables-film": {
     "title": "Untouchables",
@@ -3172,7 +4560,13 @@
     "wikiTitle": "The Untouchables (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_Untouchables_(film)",
     "annualViews": 639378,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 117,
+      "tmdbType": "movie",
+      "posterPath": "/tPq0R4jTO4Ey8ZspFaWK9wGA4Ls.jpg"
+    }
   },
   "varun-grover-other": {
     "title": "Varun Grover",
@@ -3180,10 +4574,14 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 45,
     "llmReason": "Varun Grover — popular Indian comedian and lyricist, recognizable in Indian comedy.",
-    "image": null
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1505913,
+      "profilePath": "/sMDpSHcidPWWkLbYogzLb2XcyzH.jpg"
+    }
   },
   "vinod-kumar-shukla-documentary-film": {
     "title": "Vinod Kumar Shukla documentary",
@@ -3193,7 +4591,8 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 92,
-    "llmReason": "Documentary about poet Vinod Kumar Shukla — very niche literary-circle film."
+    "llmReason": "Documentary about poet Vinod Kumar Shukla — very niche literary-circle film.",
+    "image": null
   },
   "wandavision-tv": {
     "title": "WandaVision",
@@ -3201,7 +4600,13 @@
     "wikiTitle": "WandaVision",
     "wikiUrl": "https://en.wikipedia.org/wiki/WandaVision",
     "annualViews": 544270,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 85271,
+      "tmdbType": "tv",
+      "posterPath": "/frobUz2X5Pc8OiVZU8Oo5K3NKMM.jpg"
+    }
   },
   "war-2-film": {
     "title": "War 2",
@@ -3209,7 +4614,13 @@
     "wikiTitle": "War 2 (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/War_2_(film)",
     "annualViews": 6184108,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 1109086,
+      "tmdbType": "movie",
+      "posterPath": "/fxxVbjhIOl8ZPS69dH8xeeuxvmh.jpg"
+    }
   },
   "war-of-the-roses-film": {
     "title": "War of the Roses",
@@ -3217,7 +4628,13 @@
     "wikiTitle": "The War of the Roses (film)",
     "wikiUrl": "https://en.wikipedia.org/wiki/The_War_of_the_Roses_(film)",
     "annualViews": 770439,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 249,
+      "tmdbType": "movie",
+      "posterPath": "/9VWwYsuXhRImUtrJGvN6bYJB2He.jpg"
+    }
   },
   "water-film": {
     "title": "Water",
@@ -3225,7 +4642,13 @@
     "wikiTitle": "Water",
     "wikiUrl": "https://en.wikipedia.org/wiki/Water",
     "annualViews": 1486757,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 619979,
+      "tmdbType": "movie",
+      "posterPath": "/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg"
+    }
   },
   "welcome-film": {
     "title": "Welcome",
@@ -3233,7 +4656,13 @@
     "wikiTitle": "Welcome",
     "wikiUrl": "https://en.wikipedia.org/wiki/Welcome",
     "annualViews": 154419,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 353486,
+      "tmdbType": "movie",
+      "posterPath": "/pSgXKPU5h6U89ipF7HBYajvYt7j.jpg"
+    }
   },
   "when-harry-met-sally-film": {
     "title": "When Harry Met Sally...",
@@ -3241,7 +4670,13 @@
     "wikiTitle": "When Harry Met Sally...",
     "wikiUrl": "https://en.wikipedia.org/wiki/When_Harry_Met_Sally...",
     "annualViews": 1102872,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 639,
+      "tmdbType": "movie",
+      "posterPath": "/rFOiFUhTMtDetqCGClC9PIgnC1P.jpg"
+    }
   },
   "whiplash-film": {
     "title": "Whiplash",
@@ -3251,7 +4686,13 @@
     "annualViews": null,
     "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 22,
-    "llmReason": "Damien Chazelle's Whiplash (2014) — widely acclaimed, easily recognizable globally."
+    "llmReason": "Damien Chazelle's Whiplash (2014) — widely acclaimed, easily recognizable globally.",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 244786,
+      "tmdbType": "movie",
+      "posterPath": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+    }
   },
   "woody-allen-other": {
     "title": "Woody Allen",
@@ -3260,7 +4701,11 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Woody_Allen",
     "annualViews": 3620812,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1243,
+      "profilePath": "/wcPQgZLDibuej1RwNTy1R2U2ZJw.jpg"
+    }
   },
   "woody-allen-movies-film": {
     "title": "Woody Allen movies",
@@ -3268,7 +4713,8 @@
     "wikiTitle": "Woody Allen filmography",
     "wikiUrl": "https://en.wikipedia.org/wiki/Woody_Allen_filmography",
     "annualViews": 374186,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": null
   },
   "working-it-out-podcast": {
     "title": "Working It Out",
@@ -3277,7 +4723,12 @@
     "wikiUrl": "https://en.wikipedia.org/wiki/Working_It_Out",
     "annualViews": 5391,
     "fetchedAt": "2026-04-30T18:29:03.210Z",
-    "image": null
+    "image": {
+      "source": "itunes",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/4b/3e/56/4b3e563b-6e83-6af5-ca2f-430fd8c09571/mza_3631494530465339963.jpg/600x600bb.jpg",
+      "w": 600,
+      "h": 600
+    }
   },
   "young-frankenstein-film": {
     "title": "Young Frankenstein",
@@ -3285,7 +4736,13 @@
     "wikiTitle": "Young Frankenstein",
     "wikiUrl": "https://en.wikipedia.org/wiki/Young_Frankenstein",
     "annualViews": 455151,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 3034,
+      "tmdbType": "movie",
+      "posterPath": "/3BvvVKPg9yucChlSvQtJxAbLmj9.jpg"
+    }
   },
   "yuva-film": {
     "title": "Yuva",
@@ -3293,7 +4750,13 @@
     "wikiTitle": "Yuva",
     "wikiUrl": "https://en.wikipedia.org/wiki/Yuva",
     "annualViews": 207313,
-    "fetchedAt": "2026-04-30T18:29:03.210Z"
+    "fetchedAt": "2026-04-30T18:29:03.210Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 43410,
+      "tmdbType": "movie",
+      "posterPath": "/8cMCIsULa0IrZq0KkCLejMINWmq.jpg"
+    }
   },
   "zakir-khan-other": {
     "title": "Zakir Khan",
@@ -3301,10 +4764,14 @@
     "wikiTitle": null,
     "wikiUrl": null,
     "annualViews": null,
-    "fetchedAt": "2026-05-01T07:52:34.154Z",
     "llmScore": 25,
     "llmReason": "Zakir Khan — one of the most popular Indian standup comedians, very mainstream in India.",
-    "image": null
+    "fetchedAt": "2026-05-31T16:14:14.644Z",
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 1835237,
+      "profilePath": "/eKhj8gb45jNDOG9Gpv4l7wZZ2dW.jpg"
+    }
   },
   "zen-in-the-art-of-standup-comedy-book": {
     "title": "Zen in the Art of Standup Comedy",
@@ -3325,7 +4792,13 @@
     "annualViews": 29995,
     "llmScore": null,
     "llmReason": null,
-    "fetchedAt": "2026-05-01T07:08:12.560Z"
+    "fetchedAt": "2026-05-01T07:08:12.560Z",
+    "image": {
+      "source": "tmdb",
+      "tmdbId": 7524,
+      "tmdbType": "tv",
+      "posterPath": "/at2l4lvMpo5fYAVE3ue5RDqf5L0.jpg"
+    }
   },
   "aakash-gupta-other": {
     "title": "Aakash Gupta",
@@ -3336,7 +4809,11 @@
     "llmScore": null,
     "llmReason": null,
     "fetchedAt": "2026-05-01T07:08:12.560Z",
-    "image": null
+    "image": {
+      "source": "tmdb-person",
+      "tmdbId": 3073847,
+      "profilePath": "/qzaaRwwh7XqwafojmZiUx2nAo4I.jpg"
+    }
   },
   "piers-morgan-podcast-podcast": {
     "title": "Piers Morgan Podcast",
@@ -3369,6 +4846,11 @@
     "llmScore": 85,
     "llmReason": "Niche film-history podcast about the making of The Godfather.",
     "fetchedAt": "2026-05-01T07:52:34.154Z",
-    "image": null
+    "image": {
+      "source": "itunes",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/27/77/20/277720b4-a52a-70b8-d75e-cda3126db8f6/mza_12474442221286348526.jpeg/600x600bb.jpg",
+      "w": 600,
+      "h": 600
+    }
   }
 }
