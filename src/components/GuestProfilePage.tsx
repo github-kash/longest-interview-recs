@@ -6,6 +6,7 @@ import { motion } from "motion/react";
 import { useIsSaved, useToggleSaved } from "../lib/savedStore";
 import { useViewMode } from "../lib/viewMode";
 import { RecThumb } from "./RecThumb";
+import { ReadMoreQuote } from "./ReadMoreQuote";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 
@@ -53,9 +54,9 @@ function MentionCardSkeleton() {
   return (
     <div className="bg-paper-soft border border-rule rounded-lg overflow-hidden animate-pulse">
       <div className="aspect-[2/3] bg-rule-soft" />
-      <div className="p-6 sm:p-7 space-y-3">
-        <div className="h-3 bg-rule-soft rounded w-16" />
-        <div className="h-7 bg-rule-soft rounded w-3/4" />
+      <div className="p-4 sm:p-5 space-y-2.5">
+        <div className="h-3 bg-rule-soft rounded w-12" />
+        <div className="h-5 bg-rule-soft rounded w-3/4" />
         <div className="h-4 bg-rule-soft rounded w-1/3" />
       </div>
     </div>
@@ -81,7 +82,7 @@ export default function GuestProfilePage() {
     return (
       <div className="max-w-6xl mx-auto px-5 sm:px-8 pt-8 sm:pt-16">
         <HeroSkeleton />
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
           {Array.from({ length: 3 }).map((_, i) => <MentionCardSkeleton key={i} />)}
         </div>
       </div>
@@ -230,7 +231,7 @@ export default function GuestProfilePage() {
           <p className="text-sm text-ink-faint">Check back soon.</p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
           {guest.mentions.map((m: any, i: number) => (
             <MentionCard key={m.id} mention={m} index={i} />
           ))}
@@ -262,18 +263,18 @@ function MentionCard({ mention: m, index = 0 }: any) {
         <RecThumb title={m.work?.title || ""} mediaType={m.work?.mediaType} image={m.work?.image} googleUrl={googleUrl} />
       )}
 
-      <div className="p-6 sm:p-7 flex flex-col flex-grow">
-        <div className="flex items-center justify-between mb-4">
+      <div className="p-4 sm:p-5 flex flex-col flex-grow">
+        <div className="flex items-center justify-between mb-2.5 -mr-1.5">
           <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.22em] text-ink-muted">
             <MediaTypeIcon type={m.work?.mediaType} className="w-3 h-3" />
             {m.work?.mediaType}
           </span>
-          <div className="flex items-center gap-1 -mr-2">
+          <div className="flex items-center gap-0.5">
             <button
               type="button"
               onClick={() => toggleSaved(m.id)}
               className={cn(
-                "p-2 transition-colors",
+                "p-1.5 transition-colors",
                 saved ? "text-accent" : "text-ink-faint hover:text-accent"
               )}
               aria-label={saved ? "Remove from saved" : "Save for later"}
@@ -281,7 +282,7 @@ function MentionCard({ mention: m, index = 0 }: any) {
               title={saved ? "Saved" : "Save for later"}
             >
               <Heart
-                className="w-4 h-4"
+                className="w-3.5 h-3.5"
                 fill={saved ? "currentColor" : "none"}
                 strokeWidth={saved ? 0 : 2}
               />
@@ -290,41 +291,37 @@ function MentionCard({ mention: m, index = 0 }: any) {
               href={googleUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-ink-faint hover:text-accent transition-colors"
+              className="p-1.5 text-ink-faint hover:text-accent transition-colors"
               aria-label="Search Google"
               title="Search on Google"
             >
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
             {youtubeUrl && (
               <a
                 href={youtubeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 text-ink-faint hover:text-[#c4302b] transition-colors"
+                className="p-1.5 text-ink-faint hover:text-[#c4302b] transition-colors"
                 aria-label="Watch the episode on YouTube"
                 title="Watch episode"
               >
-                <Youtube className="w-4 h-4" />
+                <Youtube className="w-3.5 h-3.5" />
               </a>
             )}
           </div>
         </div>
 
-        <h3 className="font-serif text-2xl leading-[1.15] text-ink font-medium mb-1.5">
+        <h3 className="font-serif text-lg sm:text-xl leading-snug text-ink font-medium mb-1">
           {m.work?.title}
         </h3>
         {m.work?.creator && (
-          <p className="font-sans italic text-ink-muted text-sm mb-5">
+          <p className="font-sans italic text-ink-muted text-[13px] mb-3">
             {m.work.creator}
           </p>
         )}
 
-        {m.evidenceSnippet && (
-          <blockquote className="font-serif italic text-ink-muted text-base leading-relaxed border-l-2 border-accent/40 pl-4 mb-6">
-            {m.evidenceSnippet}
-          </blockquote>
-        )}
+        {m.evidenceSnippet && <ReadMoreQuote text={m.evidenceSnippet} />}
 
         {m.episode?.title && (
           <div className="mt-auto pt-4 border-t border-rule-soft">
