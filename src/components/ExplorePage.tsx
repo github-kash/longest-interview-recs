@@ -8,6 +8,7 @@ import { twMerge } from "tailwind-merge";
 import { motion } from "motion/react";
 import { useIsSaved, useSavedCount, useSavedIds, useToggleSaved } from "../lib/savedStore";
 import { useViewMode } from "../lib/viewMode";
+import { ReadMoreQuote } from "./ReadMoreQuote";
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -45,18 +46,16 @@ function CardSkeleton() {
   return (
     <div className="bg-paper-soft border border-rule rounded-lg overflow-hidden animate-pulse">
       <div className="aspect-[2/3] bg-rule-soft" />
-      <div className="p-6 sm:p-7 space-y-3">
-        <div className="h-3 bg-rule-soft rounded w-16" />
-        <div className="h-7 bg-rule-soft rounded w-3/4" />
-        <div className="h-4 bg-rule-soft rounded w-1/3" />
-        <div className="space-y-2 pt-3">
+      <div className="p-4 sm:p-5 space-y-2.5">
+        <div className="h-3 bg-rule-soft rounded w-12" />
+        <div className="h-5 bg-rule-soft rounded w-3/4" />
+        <div className="space-y-2 pt-1">
           <div className="h-3 bg-rule-soft rounded w-full" />
           <div className="h-3 bg-rule-soft rounded w-5/6" />
         </div>
-        <div className="h-px bg-rule-soft w-full mt-4" />
-        <div className="flex items-center gap-2 pt-2">
-          <div className="w-6 h-6 bg-rule-soft rounded-full" />
-          <div className="h-4 bg-rule-soft rounded w-32" />
+        <div className="h-px bg-rule-soft w-full mt-3" />
+        <div className="flex items-center gap-2 pt-1">
+          <div className="h-4 bg-rule-soft rounded w-24" />
         </div>
       </div>
     </div>
@@ -235,7 +234,7 @@ export default function ExplorePage() {
 
       {/* Grid */}
       {loading ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
           {Array.from({ length: 6 }).map((_, i) => <CardSkeleton key={i} />)}
         </div>
       ) : filteredMentions.length === 0 ? (
@@ -250,7 +249,7 @@ export default function ExplorePage() {
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
           {filteredMentions.map((m, i) => (
             <RecommendationCard key={m.id} mention={m} index={i} showThumb={view === "cards"} />
           ))}
@@ -275,7 +274,7 @@ function RecommendedBy({ mention: m }: { mention: any }) {
       <p className="text-[10px] uppercase tracking-[0.22em] text-ink-faint mb-1.5">
         Recommended by
       </p>
-      <p className="font-serif text-base text-ink leading-snug">
+      <p className="font-serif text-sm text-ink leading-snug">
         {visible.map((s, i) => (
           <React.Fragment key={i}>
             {i > 0 && <span className="text-ink-faint">, </span>}
@@ -325,18 +324,18 @@ function RecommendationCard({ mention: m, index = 0, showThumb = true }: any) {
       )}
 
       {/* Body */}
-      <div className="p-6 sm:p-7 flex flex-col flex-grow">
-        <div className="flex items-center justify-between mb-4">
+      <div className="p-4 sm:p-5 flex flex-col flex-grow">
+        <div className="flex items-center justify-between mb-2.5 -mr-1.5">
           <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.22em] text-ink-muted">
             <MediaTypeIcon type={m.work?.mediaType} className="w-3 h-3" />
             {m.work?.mediaType}
           </span>
-          <div className="flex items-center gap-1 -mr-2">
+          <div className="flex items-center gap-0.5">
             <button
               type="button"
               onClick={() => toggleSaved(m.id)}
               className={cn(
-                "p-2 transition-colors",
+                "p-1.5 transition-colors",
                 saved ? "text-accent" : "text-ink-faint hover:text-accent"
               )}
               aria-label={saved ? "Remove from saved" : "Save for later"}
@@ -344,7 +343,7 @@ function RecommendationCard({ mention: m, index = 0, showThumb = true }: any) {
               title={saved ? "Saved" : "Save for later"}
             >
               <Heart
-                className="w-4 h-4"
+                className="w-3.5 h-3.5"
                 fill={saved ? "currentColor" : "none"}
                 strokeWidth={saved ? 0 : 2}
               />
@@ -353,43 +352,39 @@ function RecommendationCard({ mention: m, index = 0, showThumb = true }: any) {
               href={googleUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-ink-faint hover:text-accent transition-colors"
+              className="p-1.5 text-ink-faint hover:text-accent transition-colors"
               aria-label="Search Google"
               title="Search on Google"
             >
-              <ExternalLink className="w-4 h-4" />
+              <ExternalLink className="w-3.5 h-3.5" />
             </a>
             {youtubeUrl && (
               <a
                 href={youtubeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 text-ink-faint hover:text-[#c4302b] transition-colors"
+                className="p-1.5 text-ink-faint hover:text-[#c4302b] transition-colors"
                 aria-label="Watch the episode on YouTube"
                 title="Watch episode"
               >
-                <Youtube className="w-4 h-4" />
+                <Youtube className="w-3.5 h-3.5" />
               </a>
             )}
           </div>
         </div>
 
-        <h2 className="font-serif text-2xl sm:text-[1.7rem] leading-[1.15] text-ink font-medium mb-1.5">
+        <h2 className="font-serif text-lg sm:text-xl leading-snug text-ink font-medium mb-1">
           {m.work?.title}
         </h2>
         {m.work?.creator && (
-          <p className="font-sans italic text-ink-muted text-sm mb-5">
+          <p className="font-sans italic text-ink-muted text-[13px] mb-3">
             {m.work.creator}
           </p>
         )}
 
-        {m.evidenceSnippet && (
-          <blockquote className="font-serif italic text-ink-muted text-base leading-relaxed border-l-2 border-accent/40 pl-4 mb-6">
-            {m.evidenceSnippet}
-          </blockquote>
-        )}
+        {m.evidenceSnippet && <ReadMoreQuote text={m.evidenceSnippet} />}
 
-        <div className="mt-auto pt-5 border-t border-rule-soft">
+        <div className="mt-auto pt-4 border-t border-rule-soft">
           <RecommendedBy mention={m} />
         </div>
       </div>
