@@ -34,7 +34,9 @@ const UA = "longest-interview-recs/1.0 (https://longest-interview-recs.vercel.ap
 // `null` means "processed, no image found" (so re-runs skip it).
 type WorkImage =
   | { source: "tmdb"; tmdbId: number; tmdbType: "movie" | "tv"; posterPath: string }
+  | { source: "tmdb-person"; tmdbId: number; profilePath: string }
   | { source: "wikipedia"; url: string; w: number; h: number }
+  | { source: "itunes"; url: string; w: number; h: number }
   | null;
 
 interface Enriched {
@@ -57,7 +59,7 @@ interface Enriched {
 // instead of "KBC (TV channel)". Two forms:
 //   "kbc-tv": "Kaun Banega Crorepati"
 //   "tarang-harkay-other": { "annualViews": 1000, "note": "estimated" }
-type OverrideValue = string | { wikiTitle?: string; annualViews?: number; note?: string; image?: { tmdbId?: number } | null };
+type OverrideValue = string | { wikiTitle?: string; annualViews?: number; note?: string; image?: { tmdbId?: number; tmdbPersonId?: number } | null };
 async function readOverrides(): Promise<Record<string, OverrideValue>> {
   try {
     return JSON.parse(await fs.readFile(OVERRIDES_PATH, "utf-8"));
@@ -223,12 +225,104 @@ async function tmdbPosterById(id: number, mediaType: string, key: string): Promi
   return data.poster_path ? { source: "tmdb", tmdbId: id, tmdbType: type, posterPath: data.poster_path } : null;
 }
 
-// Book covers reuse the Wikipedia summary thumbnail we already resolve for views.
-async function bookImageFromWiki(wikiTitle: string | null): Promise<WorkImage> {
+// Wikipedia summary thumbnail (the page's lead image). Used for book covers and
+// as the fallback headshot for people TMDB doesn't have.
+async function wikiThumbImage(wikiTitle: string | null): Promise<WorkImage> {
   if (!wikiTitle) return null;
   const s = await getSummary(wikiTitle);
   const th = s?.thumbnail;
   return th?.source ? { source: "wikipedia", url: th.source, w: th.width, h: th.height } : null;
+}
+
+// ── Person detection + headshot (for "other" entries that are people) ───────
+// Normalize a name/title for conservative equality (lowercase, strip diacritics
+// + punctuation, drop a trailing "(disambiguator)", collapse whitespace).
+function normName(s: string): string {
+  return (s || "")
+    .replace(/\(.*?\)/g, " ")
+    .normalize("NFKD").replace(/[̀-ͯ]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+// Resolve a name-matched Wikipedia page for an "other" title (existing wikiTitle
+// or a fresh search), then classify it via Wikidata P31 (instance of). The
+// name-match guard rejects wrong-page hits like "Hollywood" → "Hollywood
+// Smothers". Returns the page title (null when no name-matched page exists) and
+// whether the subject is a human (Q5). THROWS on Wikidata network failure so the
+// caller leaves the entry unprocessed for a retry.
+async function classifyOther(title: string, wikiTitle: string | null): Promise<{ page: string | null; human: boolean }> {
+  const page = wikiTitle || (await openSearchTop(title));
+  if (!page) return { page: null, human: false };
+  if (normName(page) !== normName(title)) return { page: null, human: false }; // name-match guard
+
+  const ppUrl = `https://en.wikipedia.org/w/api.php?action=query&prop=pageprops&ppprop=wikibase_item&redirects=1&format=json&titles=${encodeURIComponent(page)}`;
+  const ppRes = await fetch(ppUrl, { headers: { "User-Agent": UA, Accept: "application/json" } });
+  if (!ppRes.ok) throw new Error(`wiki pageprops HTTP ${ppRes.status}`);
+  const pp: any = await ppRes.json();
+  const qid = (Object.values(pp?.query?.pages || {})[0] as any)?.pageprops?.wikibase_item;
+  if (!qid) return { page, human: false };
+
+  const wdUrl = `https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${qid}&property=P31&format=json`;
+  const wdRes = await fetch(wdUrl, { headers: { "User-Agent": UA, Accept: "application/json" } });
+  if (!wdRes.ok) throw new Error(`wikidata HTTP ${wdRes.status}`);
+  const wd: any = await wdRes.json();
+  const human = (wd?.claims?.P31 || []).some((c: any) => c?.mainsnak?.datavalue?.value?.id === "Q5");
+  return { page, human };
+}
+
+// TMDB person search → top result that has a headshot and a matching name.
+async function searchTmdbPerson(name: string, key: string): Promise<WorkImage> {
+  const res = await fetch(
+    `${TMDB_BASE}/search/person?api_key=${key}&query=${encodeURIComponent(name)}&include_adult=false`,
+    { headers: { Accept: "application/json" } }
+  );
+  if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
+  const data: any = await res.json();
+  const hit = (data.results || []).find((r: any) => r.profile_path && normName(r.name) === normName(name));
+  return hit ? { source: "tmdb-person", tmdbId: hit.id, profilePath: hit.profile_path } : null;
+}
+
+// Override path: a specific TMDB person id's headshot.
+async function tmdbPersonById(id: number, key: string): Promise<WorkImage> {
+  const res = await fetch(`${TMDB_BASE}/person/${id}?api_key=${key}`, { headers: { Accept: "application/json" } });
+  if (!res.ok) throw new Error(`TMDB HTTP ${res.status}`);
+  const data: any = await res.json();
+  return data.profile_path ? { source: "tmdb-person", tmdbId: id, profilePath: data.profile_path } : null;
+}
+
+// Image for an "other" entry. A person → TMDB headshot → Wikipedia lead photo.
+// A non-person with a name-matched Wikipedia page (place, institution, brand) →
+// that page's lead image. Otherwise null (monogram). `tmdbKey` is null when TMDB
+// is unreachable (people then fall straight to their Wikipedia photo). classifyOther
+// THROWS on network failure (→ entry left pending); a TMDB headshot error degrades
+// gracefully to the Wikipedia fallback.
+async function resolveOtherImage(title: string, wikiTitle: string | null, tmdbKey: string | null): Promise<WorkImage> {
+  const { page, human } = await classifyOther(title, wikiTitle);
+  if (!page) return null; // no name-matched Wikipedia page → monogram
+  if (human && tmdbKey) {
+    try {
+      const headshot = await searchTmdbPerson(title, tmdbKey);
+      if (headshot) return headshot;
+    } catch { /* fall through to Wikipedia lead image */ }
+  }
+  return await wikiThumbImage(page);
+}
+
+// Podcast cover art via the free iTunes Search API (no key). Conservative
+// name-match on the collection name. Returns 600px square artwork or null.
+async function itunesPodcastImage(title: string): Promise<WorkImage> {
+  const res = await fetch(
+    `https://itunes.apple.com/search?term=${encodeURIComponent(title)}&entity=podcast&limit=5`,
+    { headers: { Accept: "application/json" } }
+  );
+  if (!res.ok) throw new Error(`iTunes HTTP ${res.status}`);
+  const data: any = await res.json();
+  const hit = (data.results || []).find(
+    (r: any) => (r.artworkUrl600 || r.artworkUrl100) && normName(r.collectionName) === normName(title)
+  );
+  if (!hit) return null;
+  const url = (hit.artworkUrl600 || hit.artworkUrl100).replace(/\/\d+x\d+bb\.(jpg|png)/, "/600x600bb.$1");
+  return { source: "itunes", url, w: 600, h: 600 };
 }
 
 async function rateWithLLM(
@@ -499,7 +593,7 @@ async function main() {
   // leave those works UNPROCESSED (no `image` key) rather than timing out on all
   // ~190 and poisoning the cache with nulls. A re-run on a good network fills them.
   let tmdbOk = false;
-  const needTmdb = imgTargets.some((e) => e.mediaType === "film" || e.mediaType === "tv");
+  const needTmdb = imgTargets.some((e) => e.mediaType === "film" || e.mediaType === "tv" || e.mediaType === "other");
   if (!NO_IMAGES && tmdbKey && needTmdb) {
     try {
       const probe = await fetch(`${TMDB_BASE}/configuration?api_key=${tmdbKey}`, { headers: { Accept: "application/json" } });
@@ -517,9 +611,18 @@ async function main() {
       const ov = getOverride(overrides, id);
       process.stdout.write(`  [${e.mediaType.padEnd(7)}] ${e.title.slice(0, 38).padEnd(38)} `);
 
-      // Explicit image override: force a TMDB id, or force the monogram with null.
+      // Explicit image override: force a TMDB poster id, a TMDB person id, or
+      // the monogram with null.
       if (ov && typeof ov === "object" && "image" in ov) {
-        if (ov.image && ov.image.tmdbId != null) {
+        if (ov.image && ov.image.tmdbPersonId != null) {
+          if (!tmdbOk) { imgPending++; console.log("· TMDB unavailable — override pending"); continue; }
+          try {
+            e.image = await tmdbPersonById(ov.image.tmdbPersonId, tmdbKey!);
+            if (e.image) { imgTmdb++; console.log(`✎ override person #${ov.image.tmdbPersonId}`); }
+            else { imgNone++; console.log(`✎ override person #${ov.image.tmdbPersonId} (no headshot)`); }
+          } catch { imgPending++; console.log("✗ TMDB error — pending"); continue; }
+          await new Promise((r) => setTimeout(r, 250));
+        } else if (ov.image && ov.image.tmdbId != null) {
           if (!tmdbOk) { imgPending++; console.log("· TMDB unavailable — override pending"); continue; }
           try {
             e.image = await tmdbPosterById(ov.image.tmdbId, e.mediaType, tmdbKey!);
@@ -543,12 +646,29 @@ async function main() {
         } catch { imgPending++; console.log("✗ TMDB error — pending"); continue; }
         await new Promise((r) => setTimeout(r, 250));
       } else if (e.mediaType === "book") {
-        e.image = await bookImageFromWiki(e.wikiTitle);
+        e.image = await wikiThumbImage(e.wikiTitle);
         if (e.image && e.image.source === "wikipedia") { imgWiki++; console.log(`✓ wiki cover ${e.image.w}×${e.image.h}`); }
         else { imgNone++; console.log("— no Wikipedia cover"); }
         await new Promise((r) => setTimeout(r, 200));
+      } else if (e.mediaType === "other") {
+        // People → headshot (TMDB → Wikipedia); other name-matched subjects
+        // (places, institutions, brands) → Wikipedia lead image; else monogram.
+        try {
+          e.image = await resolveOtherImage(e.title, e.wikiTitle, tmdbOk ? tmdbKey! : null);
+          if (e.image && e.image.source === "tmdb-person") { imgTmdb++; console.log(`✓ person tmdb ${e.image.profilePath}`); }
+          else if (e.image && e.image.source === "wikipedia") { imgWiki++; console.log(`✓ wiki image ${e.image.w}×${e.image.h}`); }
+          else { imgNone++; console.log("· monogram (no name-matched subject)"); }
+        } catch { imgPending++; console.log("✗ other lookup error — pending"); continue; }
+        await new Promise((r) => setTimeout(r, 200));
+      } else if (e.mediaType === "podcast") {
+        try {
+          e.image = await itunesPodcastImage(e.title);
+          if (e.image && e.image.source === "itunes") { imgWiki++; console.log(`✓ itunes art`); }
+          else { imgNone++; console.log("· monogram (no iTunes match)"); }
+        } catch { imgPending++; console.log("✗ iTunes error — pending"); continue; }
+        await new Promise((r) => setTimeout(r, 200));
       } else {
-        e.image = null; imgNone++; console.log("· monogram (no image source)");
+        e.image = null; imgNone++; console.log("· monogram (no image source)"); // music
       }
       await fs.writeFile(OUT_PATH, JSON.stringify(out, null, 2));
     }

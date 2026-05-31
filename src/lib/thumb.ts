@@ -25,6 +25,8 @@ export type ThumbTreatment = "fullbleed" | "fill" | "mono";
 export function pickThumbTreatment(image?: WorkImage): ThumbTreatment {
   if (!image) return "mono";
   if (image.source === "tmdb") return "fullbleed";
+  if (image.source === "tmdb-person") return "fullbleed"; // TMDB profiles are 2:3
+  if (image.source === "itunes") return "fill"; // podcast art is square → centered on tint
   if (image.source === "wikipedia") return image.w >= FULLBLEED_MIN_W ? "fullbleed" : "fill";
   return "mono";
 }
@@ -33,4 +35,14 @@ export function pickThumbTreatment(image?: WorkImage): ThumbTreatment {
 // resolution. `sizes` is supplied at the call site to match the card column.
 export function tmdbSrcSet(posterPath: string): string {
   return ["w342", "w500", "w780"].map((w) => `${TMDB_IMG}/${w}${posterPath} ${w.slice(1)}w`).join(", ");
+}
+
+// Same idea for TMDB *profile* images, which use a different set of size
+// buckets than posters. `h632` is ~421px wide (2:3), so its width descriptor
+// is 421w; `original` has no intrinsic width, so it's omitted from srcset.
+export function tmdbProfileSrcSet(profilePath: string): string {
+  return [
+    `${TMDB_IMG}/w185${profilePath} 185w`,
+    `${TMDB_IMG}/h632${profilePath} 421w`,
+  ].join(", ");
 }

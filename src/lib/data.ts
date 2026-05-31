@@ -26,10 +26,13 @@ export interface Mention {
 }
 
 // Poster/cover art resolved by enrich-works.ts (see public/data/works.json):
-// TMDB for film/tv, Wikipedia thumbnail for books, null → monogram fallback.
+// TMDB posters for film/tv, TMDB headshots for people in "other", Wikipedia
+// thumbnail for books (and for people TMDB doesn't know), null → monogram.
 export type WorkImage =
   | { source: "tmdb"; tmdbId: number; tmdbType: "movie" | "tv"; posterPath: string }
+  | { source: "tmdb-person"; tmdbId: number; profilePath: string }
   | { source: "wikipedia"; url: string; w: number; h: number }
+  | { source: "itunes"; url: string; w: number; h: number }
   | null;
 
 interface Work { id: string; title: string; mediaType: string; creator: string; image?: WorkImage; }

@@ -3,7 +3,7 @@ import { ExternalLink } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import type { WorkImage } from "../lib/data";
-import { pickThumbTreatment, tmdbSrcSet, TMDB_IMG, STRONG_MASK, LIGHT_MASK } from "../lib/thumb";
+import { pickThumbTreatment, tmdbSrcSet, tmdbProfileSrcSet, TMDB_IMG, STRONG_MASK, LIGHT_MASK } from "../lib/thumb";
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -60,6 +60,17 @@ export function RecThumb({ title, mediaType, image, googleUrl }: { title: string
             onError={() => setFailed(true)}
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover/thumb:scale-[1.03]"
           />
+        ) : image.source === "tmdb-person" ? (
+          <img
+            src={`${TMDB_IMG}/h632${image.profilePath}`}
+            srcSet={tmdbProfileSrcSet(image.profilePath)}
+            sizes="(min-width: 1024px) 360px, (min-width: 640px) 45vw, 90vw"
+            alt=""
+            loading="lazy"
+            decoding="async"
+            onError={() => setFailed(true)}
+            className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-500 group-hover/thumb:scale-[1.03]"
+          />
         ) : (
           <img
             src={image.url}
@@ -73,8 +84,9 @@ export function RecThumb({ title, mediaType, image, googleUrl }: { title: string
         <div className="absolute inset-0 pointer-events-none" style={{ background: STRONG_MASK }} />
       </>
     );
-  } else if (treatment === "fill" && image && image.source === "wikipedia") {
-    // Under-sized cover: native size (never upscaled), centered on the tint.
+  } else if (treatment === "fill" && image && (image.source === "wikipedia" || image.source === "itunes")) {
+    // Under-sized cover or square podcast art: native size (never upscaled,
+    // capped at 160px), centered on the tint.
     body = (
       <div className={cn("absolute inset-0 flex items-center justify-center bg-gradient-to-br", tint)}>
         <img

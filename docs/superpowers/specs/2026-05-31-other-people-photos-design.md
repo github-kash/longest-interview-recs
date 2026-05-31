@@ -1,6 +1,6 @@
 # Photos for people in the "other" category — design
 
-_Date: 2026-05-31 · Status: approved design, pre-implementation_
+_Date: 2026-05-31 · Status: SHIPPED 2026-05-31 (extended to places/brands + podcasts during implementation — see note at end)_
 
 ## Summary
 
@@ -121,3 +121,16 @@ After the enrichment run (mirroring the film/tv match audit):
 - `src/lib/thumb.test.ts` — new cases.
 - `public/data/works.json` — repopulated `image` for person entries (generated).
 - `CLAUDE.md` — Decisions/Gotchas note.
+
+---
+
+## Shipped extension (2026-05-31): places/brands + podcasts
+
+During implementation, image coverage for the `other` bucket was broadened (per owner's call) and `podcast` was added:
+
+- **Non-person `other`** — instead of monogram-only, any `other` entry with a name-matched Wikipedia page now uses that page's **lead image**. This covers places (Rome, Cherrapunji, Shillong, New Zealand→flag), institutions (Film Heritage Foundation), concepts (Cryotherapy), and **brand logos** (Airbnb, Audible) and game covers (Half-Life 2). Implemented by generalizing `detectPerson` → `classifyOther` (returns `{ page, human }`) and `resolvePersonImage` → `resolveOtherImage` (person → headshot; else the page's lead image).
+- **Podcasts** — new `{ source: "itunes"; url; w; h }` variant, sourced from the free **iTunes Search API** (`itunes.apple.com/search?entity=podcast`, no key), conservative name-match, 600px square art rendered via the "fill" treatment. `itunesPodcastImage()` in `enrich-works.ts`.
+- **People miscategorized as `film`** — directors recommended as people but tagged `film` (Anurag Kashyap, Sofia Coppola, David Fincher, Billy Wilder) were getting movie posters; fixed with `{"image":{"tmdbPersonId":N}}` overrides.
+- **Conservative misses fixed via override** — Zakir Khan, Varun Grover, Pawan Malhotra, Tim Dillon (disambiguation-page / transliteration cases).
+
+**Known gaps (parked):** podcasts whose iTunes title carries a suffix (Hot Ones → "Hot Ones with Sean Evans", The Comedian's Comedian, Piers Morgan) miss the exact name-match; and people absent from both TMDB and Wikipedia (Tarang Hardikar, Mahip Singh, S.B. Strong) have no free source. See CLAUDE.md Pipeline.
